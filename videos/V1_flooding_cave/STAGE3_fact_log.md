@@ -33,7 +33,7 @@ _2026-11-30. Every anchor and every number picture (CHANNEL_BIBLE 2.8) as it wil
 | 3 ft high | Kitchen-counter height | Counters ~36 in (common knowledge, not sourced) | — | Medium. Fallback: "waist high" |
 | 15 ft drop | A story and a half | ~10 ft per story (rule of thumb) | — | Medium; it's a rough picture, keep "about" |
 | 40 ft dome | A four-story building | same rule of thumb | — | Medium; keep "about" |
-| 1 ft every 4 min | A bathtub's depth every five minutes | Tubs 14–16 in deep; 5 min = 15 in | https://www.thisoldhouse.com/bathrooms/standard-bathtub-sizes | High |
+| Water rises 1 ft a minute (story number; MDC: flash floods can be rapid and fill passages) | One story every ten minutes | 10 ft per story; 40 min = 40 ft = the 4-story dome | MDC karst page (A5) | Medium-high (rate is a story number; rapid filling is sourced) |
 | Storm ~1 mile north | Out of sight behind the ridge | — | — | Story fact (see A5) |
 | 600 ft³ | A small bedroom | 9 × 8.5 × 8 ft ≈ 612 ft³ | arithmetic | High |
 | 15 L CO2 per hour | Eight 2-liter soda bottles | 15 / 2 = 7.5 | A7 | High |
@@ -57,6 +57,13 @@ _2026-11-30. Every anchor and every number picture (CHANNEL_BIBLE 2.8) as it wil
 - **Forgotten thing reworded:** you checked the forecast for the town, not for the ridge a mile north whose sinkholes drain into the cave. Blue sky over you, a storm over the ridge.
 - **Dog CO2:** no on-screen number (no source found). Spoken: "Pilot breathes too. Less than you. It adds up."
 - **No swim speed** is spoken anywhere.
+
+## C2. Added in Stage 4
+
+| Claim | Source | Confidence |
+|---|---|---|
+| "In 1972, a French scientist lived six months in a Texas cave. His body drifted toward forty-eight-hour days." | https://en.wikipedia.org/wiki/Michel_Siffre ("adjusted to a 48-hour rather than a 24-hour cycle") | High |
+| "Dogs don't hold their breath on purpose." | No source; soft claim | Medium: cut if challenged |
 
 ## D. Real people, real events, synthetic-content flag
 

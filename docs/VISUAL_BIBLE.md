@@ -1,6 +1,6 @@
 # VISUAL_BIBLE.md
 
-_Version 0.1 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing._
+_Version 0.2 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing._
 
 ## 1. Style
 
@@ -10,24 +10,27 @@ _Version 0.1 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 - Threats get their own simplified, desaturated design per world. No gore.
 - All visuals are code-drawn SVG (React components in Remotion). ElevenLabs is used for voice only.
 
-## 2. Protagonist "you" — hero G2 (APPROVED 2026-11-30)
+## 2. Protagonist "you" — hero G3 (APPROVED 2026-11-30)
 
-**Source files:** `channel/hero/hero_G2_sheet.html` (turnaround + expressions), `channel/hero/hero_G2_concept.html` (first concept, animated idle).
+**Source files:** `channel/hero/hero_G3_sheet.html` (turnaround, idle animation, 8 expressions). Head art is drawn in a 1024-unit avatar space (head center 515,505) and placed on the 200×380 body at scale 0.165. Matching avatar: `channel/channel-page/avatar_v2_code.html`.
 
 | Part | Spec | Hex |
 | --- | --- | --- |
-| Head | Large blank round head, scale 1.35 (head radius 28 units × 1.35 on a 380-unit figure) | #FBFAF6 |
-| Beanie | Charcoal, ribbed, lighter folded band; sits high so brows stay visible | #4A4D52 (band #53565C, ribs #37393D) |
-| Hair | Small brown tufts above the ears | #5A3A26 |
-| Face | Two dot eyes, short brows (#2A211C), light under-eye lines, short mouth line | #1E1B18 |
-| Parka | Smooth (non-puffy) hooded parka, center zipper, two slanted pocket slits, white shirt collar point | #A63A35 |
-| Parka shade | Hood on the shoulders, hem line | #7E2A27 |
+| Head | Blank round head, ellipse 470×410 avatar units, no ears, soft shading lower right | #F5F3EE (shade #E4E0D8) |
+| Beanie | Smooth dome with a small highlight, ribbed cuff (rounded band, vertical ribs) | dome #4D5058, cuff #5A5D66, ribs #3C3F46, highlight #9EA1A8 |
+| Hair | Brown tufts under the cuff at both sides; back view shows a hair band under the cuff | #8A5232 |
+| Brows | Thick rounded bars with ink outline; angle carries the emotion | #7A4A30 |
+| Eyes | Black dots; under-eye bags in light grey | #1E1B18, bags #D9D5CD |
+| Mouth | Short straight line; small chin shadow | #1E1B18, shadow #DAD6CE |
+| Hood | Puffy roll around the neck, highlight on the left lump | #7E2A27 (highlight #93352F) |
+| Collar | V lapels, white shirt point | lapels #8E302C, shirt #EFECE5 |
+| Parka | Smooth, non-puffy, zipper, shoulder highlight, two fold lines | #A63A35 (highlight #B8483F) |
 | Mittens | Black | #1E1B18 |
 | Legs | Slim, dark navy (far leg #212942) | #2B3550 |
 | Boots | Big, dark grey | #2E3238 |
-| Line | Ink, about 2.6 px at 380-unit figure height | #1E1B18 |
+| Line | Ink; about 2.6 px on the body, 16 avatar units on the head | #1E1B18 |
 
-**Turnaround:** front, three-quarter (facing right), side (facing right), back. Shared ground line and height guides: beanie top, chin, hem, ground.
+**Turnaround:** front, three-quarter (facing right), side (facing right), back, on one ground line with guides (beanie top, chin, hem, ground).
 
 **Expressions (8):**
 
@@ -42,9 +45,9 @@ _Version 0.1 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 | exhausted | Late day stamps |
 | focused | Working, building, aiming (eyes look right) |
 
-**Rig plan (Remotion):** separate components for head, beanie, eyes, brows, mouth, torso, hood, each arm, each mitten, each leg, each boot. Idle = breathing (torso scaleY ±1.2%), blink every ~3.4 s, slight head sway, occasional glance.
+**Rig plan (Remotion):** separate components for head, beanie, brows, eyes, under-eyes, mouth, hood, collar, torso, each arm, each mitten, each leg, each boot. Idle = breathing (torso scaleY ±1.2%), blink every ~3.6 s, slight head sway.
 
-**Owner decision:** the beanie and blank round head follow the niche look on purpose. Identity comes from the brick-red parka, the large-head proportion and our HUD and devices.
+**Owner decision:** the beanie and blank round head follow the niche look on purpose.
 
 ## 3. Brand palette
 
@@ -84,6 +87,7 @@ _Version 0.1 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 
 | ID | Asset | Status | File |
 | --- | --- | --- | --- |
-| CHR-001 | Hero G2: turnaround, 8 expressions | Approved concept, rig not built | channel/hero/hero_G2_sheet.html |
-| BRD-001 | Channel avatar 800×800 | Draft, awaiting approval | channel/channel-page/avatar_800x800.png |
-| BRD-002 | Channel banner 2560×1440 | Draft, awaiting approval | channel/channel-page/banner_2560x1440.png |
+| CHR-001 | Hero G3: turnaround, idle, 8 expressions | Approved, rig not built | channel/hero/hero_G3_sheet.html |
+| CHR-000 | Hero G2 (superseded) | Archive | channel/hero/hero_G2_sheet.html |
+| BRD-001 | Channel avatar (G3 style, code-drawn) | Preferred candidate | channel/channel-page/avatar_v2_code_1024.png |
+| BRD-002 | Channel banner 2560×1440 (still G2, redraw with G3) | Draft | channel/channel-page/banner_2560x1440.png |

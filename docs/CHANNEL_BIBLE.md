@@ -1,6 +1,6 @@
 # CHANNEL_BIBLE.md
 
-_Version 0.8 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TBD are not decided yet._
+_Version 0.9 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TBD are not decided yet._
 
 ## 1. Identity — DECIDED 2026-11-30
 
@@ -37,17 +37,14 @@ Test sample: 30-second submarine cold open (same text for all three), model elev
 
 **Budget note:** eleven_v4 costs about 1 credit per character. A 25-minute script (about 4,000 words) is about 22,000 characters, so one video needs about 22,000–25,000 credits including retakes. Weekly videos need roughly 100,000 credits per month.
 
-### 2.2 Protagonist ("you") — DECIDED 2026-11-30 (concept G2)
+### 2.2 Protagonist ("you") — DECIDED 2026-11-30 (hero G3)
 
-Owner decision: a minimal style close to the niche look (beanie, blank round head) is accepted on purpose. Identity comes from the jacket color, proportions and details. Approved turnaround and expressions: channel/hero/hero_G2_sheet.html. Full visual spec lives in VISUAL_BIBLE.md.
+Owner decision: a minimal style close to the niche look (beanie, blank round head) is accepted on purpose. Identity comes from the brick-red parka, proportions and details. Approved sheet: `channel/hero/hero_G3_sheet.html`. Full visual spec lives in VISUAL_BIBLE.md.
 
-- **Head:** large blank round head, 1.35× the round-3 size (chibi-leaning proportion), paper-white fill #FBFAF6, ink outline. Two dot eyes, short brows, light under-eye lines, a short mouth line. Small brown hair tufts (#5A3A26) peek out above the ears.
-- **Beanie:** charcoal #4A4D52, ribbed, with a lighter folded band. Sits high so the brows stay visible.
-- **Jacket:** smooth (non-puffy) hooded parka in brick red #A63A35, darker shade #7E2A27 for the hood resting on the shoulders and the hem line. Center zipper, two slanted pocket slits, a white shirt collar point at the neck.
-- **Hands, legs, feet:** black mittens, slim dark-navy legs (#2B3550), big dark boots (#2E3238).
-- **Line:** ink #1E1B18, about 2.6 px at 1080p figure height of 380 units.
-- **Expressions (sheet to build: 8):** calm, worried, determined, shock, small smile, plus squint, exhausted, focused.
-- Must stay readable at 160 px wide on a thumbnail.
+- Large blank round head (slightly wide), no ears, soft face shading, two dot eyes, thick rounded brown brows, tired under-eyes, short mouth line.
+- Charcoal beanie with a highlight and a ribbed cuff; brown hair tufts at the sides.
+- Brick-red (#A63A35) smooth parka with a puffy dark-red hood around the neck, V-collar, white shirt point, zipper, black mittens, slim navy legs, big dark boots.
+- Eight base expressions: calm, worried, determined, shock, small smile, squint, exhausted, focused.
 
 ### 2.3 Palette (brand constants; each story world adds its own environment and danger hues)
 
@@ -136,8 +133,8 @@ All three keep the shared rules: a countdown number in the first 30 seconds, exa
 
 Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar_800x800.png`, source `channel/channel-page/channel_page_kit.html`.
 
-- **Avatar (800×800):** hero G2 head (calm) with beanie, brick-red parka shoulders, three teal breath arcs, night gradient background. Checked at 98, 48 and 32 px.
-- **Banner (2560×1440):** inside the 1546×423 safe area: hero G2 (determined), "STILL BREATHING" in Anton, the line "Impossible situations. Real science. One way out.", "NEW SURVIVAL STORY EVERY FRIDAY" in air teal, and a Breath Ledger HUD panel (air, water, food, day). Outside the safe area (TV only): night sky and four world silhouettes (ice, sea, ash town, desert wreck).
+- **Avatar:** preferred candidate `channel/channel-page/avatar_v2_code_1024.png` (code-drawn replica of the owner's Nano Banana image, matches hero G3). Earlier G2 version: `avatar_800x800.png`. Final pick pending.
+- **Banner (2560×1440):** inside the 1546×423 safe area: hero G2 (determined; to be redrawn with G3), "STILL BREATHING" in Anton, the line "Impossible situations. Real science. One way out.", "NEW SURVIVAL STORY EVERY FRIDAY" in air teal, and a Breath Ledger HUD panel (air, water, food, day). Outside the safe area (TV only): night sky and four world silhouettes (ice, sea, ash town, desert wreck).
 - **About (first two lines carry the search phrases):**
 
   > Animated survival stories where you're the one stuck. How long would you survive at the bottom of the ocean, in a frozen cave, or after the grid goes dark?

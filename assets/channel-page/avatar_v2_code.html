@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Breathing avatar v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600&family=Barlow:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a single proof print, calm
+   IDEA: the avatar pinned next to its own small-size checks
+   PICTURE: the code-drawn replica, large and animated, with real-size crops
+   COLOUR and TYPE: the avatar's own night slate, brick red, teal; Anton title, Barlow body
+   LAYOUT: title, big avatar, size row */
+:root{color-scheme:light dark;--bg:light-dark(#EDE6D8,#1b2129);--ink:light-dark(#1E1B18,#EDE6D8);--mute:light-dark(#5b544c,#b9b2a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif}
+body.raw{background:#1F2A38}body.raw>*:not(#raw){display:none}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1100px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 Anton,Impact,sans-serif;margin:0 0 10px}
+.lede{max-width:66ch;margin:0 0 22px;color:var(--mute)}
+.big svg{width:min(100%,560px);height:auto;display:block;border-radius:16px}
+.row{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-end;margin-top:22px}
+.row figure{margin:0;text-align:center;font:600 14px "Barlow Condensed",sans-serif;color:var(--mute)}
+.row svg{display:block;border-radius:50%;margin:0 auto 6px}
+</style></head><body>
+<header class="band" style="padding-bottom:0"><h1>Avatar v2: code-drawn replica</h1>
+<p class="lede">Your Nano Banana image redrawn as code-built SVG: same round head and ears, smooth beanie with a ribbed cuff, brown side hair, thick brows, tired under-eyes, puffy hood and brick-red parka, teal breath. It blinks and breathes, so the same drawing can move in Remotion.</p></header>
+<main class="band" style="padding-top:0"><div class="big" id="big"></div>
+<div class="row" id="row"></div></main>
+<div id="raw"></div>
+<script>
+{
+const K={ink:'#1E1B18',skin:'#F5F3EE',skinS:'#E4E0D8',bean:'#4D5058',cuff:'#5A5D66',rib:'#3C3F46',hair:'#8A5232',brow:'#7A4A30',red:'#A63A35',redL:'#B8483F',redD:'#7E2A27',teal:'#4FB3BF'};
+const st=w=>`stroke="${K.ink}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+let n=0;
+function av(size,t){
+ const id='c'+(n++),blink=(t%3.6)<.13,br=Math.sin(t*1.7),ey=blink?.1:1,puff=(t*0.6)%1;
+ const dy=br*3;
+ const ribs=Array.from({length:11},(_,i)=>{const x=300+i*42;return `<path d="M${x} 272 Q${x+3} 330 ${x} 388" fill="none" stroke="${K.rib}" stroke-width="5"/>`}).join('');
+ const breath=[[0,`M676 596 l44 16`],[.15,`M748 584 q18 -10 34 -2`],[.3,`M812 552 q12 -9 24 -1`],[.2,`M790 600 q16 4 28 -6`],[.35,`M760 640 q14 6 26 -4`]].map(([d,p])=>`<path d="${p}" fill="none" stroke="${K.teal}" stroke-width="10" stroke-linecap="round" opacity="${.35+.65*Math.abs(Math.sin((puff+d)*Math.PI))}"/>`).join('');
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="${size}" height="${size}" role="img" aria-label="Still Breathing avatar">
+ <defs><radialGradient id="g${id}" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#3A4E61"/><stop offset="1" stop-color="#22303F"/></radialGradient>
+ <clipPath id="k${id}"><circle cx="512" cy="512" r="462"/></clipPath><clipPath id="h${id}"><ellipse cx="515" cy="505" rx="235" ry="205"/></clipPath></defs>
+ <rect width="1024" height="1024" fill="#1C2633"/><circle cx="512" cy="512" r="462" fill="url(#g${id})"/>
+ <g clip-path="url(#k${id})"><g transform="translate(0 ${dy})">
+  <path d="M190 1024 Q200 760 330 700 L700 700 Q830 760 840 1024Z" fill="${K.red}" ${st(9)}/>
+  <path d="M215 860 Q240 740 340 712" fill="none" stroke="${K.redL}" stroke-width="22" stroke-linecap="round" opacity=".8"/>
+  <path d="M360 870 l-12 80 M690 860 l12 80" ${st(6)}/>
+  <path d="M250 780 Q230 640 360 618 L670 618 Q800 640 780 780 Q720 712 620 700 L410 700 Q310 712 250 780Z" fill="${K.redD}" ${st(9)}/>
+  <path d="M300 720 Q330 660 400 650" fill="none" stroke="#93352F" stroke-width="16" stroke-linecap="round"/>
+  <path d="M425 690 L540 800 L650 690Z" fill="#EFECE5" ${st(7)}/>
+  <path d="M320 730 Q430 690 540 800 L540 830 Q430 770 320 760Z" fill="#8E302C" ${st(8)}/><path d="M760 730 Q650 690 540 800 L540 830 Q650 770 760 760Z" fill="#8E302C" ${st(8)}/>
+  <path d="M540 830 L548 1000" ${st(7)}/>
+ </g></g>
+ <g transform="translate(0 ${dy*.6})">
+  <circle cx="284" cy="505" r="44" fill="${K.skin}" ${st(9)}/><path d="M276 488 q-12 18 4 34" fill="none" stroke="${K.skinS}" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="748" cy="505" r="44" fill="${K.skin}" ${st(9)}/><path d="M756 488 q12 18 -4 34" fill="none" stroke="${K.skinS}" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="515" cy="505" rx="235" ry="205" fill="${K.skin}"/>
+  <g clip-path="url(#h${id})"><ellipse cx="600" cy="600" rx="230" ry="190" fill="${K.skinS}" opacity=".35"/><ellipse cx="480" cy="460" rx="220" ry="180" fill="${K.skin}"/></g>
+  <ellipse cx="515" cy="505" rx="235" ry="205" fill="none" ${st(9)}/>
+  <path d="M304 388 Q266 398 268 444 Q286 434 292 456 Q302 432 320 448 L326 392Z" fill="${K.hair}" ${st(7)}/>
+  <path d="M726 388 Q764 398 762 444 Q744 434 738 456 Q728 432 710 448 L704 392Z" fill="${K.hair}" ${st(7)}/>
+  <path d="M300 330 Q300 148 506 144 Q712 148 716 330Z" fill="${K.bean}" ${st(9)}/>
+  <path d="M640 182 q30 14 44 46" fill="none" stroke="#6A6D75" stroke-width="14" stroke-linecap="round"/><circle cx="628" cy="196" r="11" fill="#9EA1A8"/>
+  <rect x="266" y="266" width="492" height="128" rx="56" fill="${K.cuff}" ${st(9)}/><g clip-path="url(#k${id})">${ribs}</g>
+  <rect x="266" y="266" width="492" height="128" rx="56" fill="none" ${st(9)}/>
+  <rect x="404" y="410" width="84" height="24" rx="12" fill="${K.brow}" ${st(6)}/><rect x="594" y="410" width="84" height="24" rx="12" fill="${K.brow}" ${st(6)}/>
+  <ellipse cx="448" cy="470" rx="21" ry="${21*ey}" fill="${K.ink}"/><ellipse cx="632" cy="470" rx="21" ry="${21*ey}" fill="${K.ink}"/>
+  <path d="M418 500 q30 18 60 0 q-30 8 -60 0Z M602 500 q30 18 60 0 q-30 8 -60 0Z" fill="#D9D5CD" stroke="#A9A49B" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M500 560 h82" ${st(7)}/><ellipse cx="545" cy="586" rx="20" ry="5" fill="#DAD6CE"/>
+ </g>
+ ${breath}</svg>`;
+}
+const h=location.hash.slice(1);
+if(h==='raw'){document.body.classList.add('raw');document.getElementById('raw').innerHTML=av(1024,1)}
+else{
+ const big=document.getElementById('big'),row=document.getElementById('row');
+ row.innerHTML=[[98,'Channel page, 98 px'],[48,'Comments, 48 px'],[32,'Watch page, 32 px']].map(([s,l])=>`<figure>${av(s,1)}${l}</figure>`).join('');
+ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches,t0=performance.now();
+ const loop=now=>{big.innerHTML=av(1024,(now-t0)/1000);if(!rm)requestAnimationFrame(loop)};
+ big.innerHTML=av(1024,1);if(!rm)requestAnimationFrame(loop);
+}
+}
+</script></body></html>

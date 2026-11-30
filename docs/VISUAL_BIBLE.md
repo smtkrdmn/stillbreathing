@@ -55,7 +55,7 @@ _Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 | --- | --- |
 | Ink | #1E1B18 |
 | Paper (UI panels, cards) | #EDE6D8 |
-| Brand accent: brick red (hero parka, caption key word, thumbnail key word) | #A63A35 |
+| Brand accent: brick red (hero parka, caption key word, thumbnail key-word box) | #A63A35 |
 | Air / breath (HUD air, gains) | #4FB3BF |
 | Danger: hazard yellow with ink stripes (alarms, losses) | #F2C230 |
 | Night base | #2C3A47 |
@@ -81,7 +81,7 @@ _Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 
 ## 6. Thumbnails
 
-1280×720. Hero face at least a quarter of the frame height with one clear emotion, one visible danger, 2–4 words in Anton (white, ink outline, key word in brick red), readable at 160 px wide. Warm light against a cool world.
+1280×720. Hero face at least a quarter of the frame height with one clear emotion, one visible danger, 2–4 words in Anton on two lines (white, ink outline; the key word in white on a solid brick-red box with a thick ink border, tilted about −2°; decided 2026-11-30, see CHANNEL_BIBLE 2.7), readable at 160 px wide. Warm light against a cool world.
 
 ## 7. Asset library index
 

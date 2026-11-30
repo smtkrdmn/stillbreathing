@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Breathing thumbnail sample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a packaging proof, direct
+   IDEA: the thumbnail as it will sit in a YouTube feed, big and at real size
+   PICTURE: the flooded-cave thumbnail, plus 160 px and 320 px feed sizes beside a fake title line
+   COLOUR and TYPE: the thumbnail's own cave darks, teal water, warm torch, brick red; Anton
+   LAYOUT: title, big proof, feed-size row */
+:root{color-scheme:light dark;--bg:light-dark(#EDE6D8,#1b2129);--ink:light-dark(#1E1B18,#EDE6D8);--mute:light-dark(#5b544c,#b9b2a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif}
+body.raw{background:#000}body.raw>*:not(#raw){display:none}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1{font:400 clamp(32px,5vw,48px)/1.05 Anton,Impact,sans-serif;margin:0 0 10px}
+.lede{max-width:70ch;margin:0 0 20px;color:var(--mute)}
+.big svg{width:100%;height:auto;display:block;border-radius:12px}
+.feed{display:flex;flex-wrap:wrap;gap:28px;margin-top:22px;align-items:flex-start}
+.feed figure{margin:0;max-width:340px}.feed svg{display:block;border-radius:8px}
+.feed b{display:block;font-size:15px;line-height:1.3;margin-top:8px}.feed span{font-size:13px;color:var(--mute)}
+</style></head><body>
+<header class="band" style="padding-bottom:0"><h1>Thumbnail sample: the flooding cave</h1>
+<p class="lede">Example title: "Could You Survive a Flooding Cave With 40 Minutes of Air?" The thumbnail adds the crisis the title does not say: the only exit is underwater. Hero G3 in shock, warm torch against cold water, our air tag in the corner.</p></header>
+<main class="band" style="padding-top:0"><div class="big" id="big"></div><div class="feed" id="feed"></div></main>
+<div id="raw"></div>
+<script>
+{
+const C={ink:'#1E1B18',red:'#A63A35',redL:'#B8483F',redD:'#7E2A27',redM:'#8E302C',skin:'#F5F3EE',skinS:'#E4E0D8',bean:'#4D5058',cuff:'#5A5D66',rib:'#3C3F46',hair:'#8A5232',brow:'#7A4A30',navy:'#2B3550',navyD:'#212942',boot:'#2E3238',teal:'#4FB3BF',shirt:'#EFECE5'};
+const S=w=>`stroke="${C.ink}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+const HW=16;let uid=0;
+function face(e,dx,side){
+ const out=[];const L=448+dx,R=632+dx,EY=470;
+ const rot={calm:[0,0,0],worried:[-12,12,-6],determined:[14,-14,4],shock:[0,0,-12],smile:[0,0,-2],squint:[6,-6,8],exhausted:[-9,9,4],focused:[4,-4,6]}[e];
+ const brow=(cx,r)=>`<rect x="${cx-42}" y="${410+rot[2]}" width="84" height="26" rx="13" fill="${C.brow}" ${S(10)} transform="rotate(${r} ${cx} ${423+rot[2]})"/>`;
+ const eyesX=side?[R+40]:[L,R];
+ const bL=side?[]:[[L,rot[0]]];const bR=[[side?R+40:R,rot[1]]];
+ [...bL,...bR].forEach(([x,r])=>out.push(brow(x,r)));
+ eyesX.forEach(x=>{
+  const fx=e==='focused'?x+10:x;
+  if(e==='shock')out.push(`<circle cx="${x}" cy="${EY}" r="30" fill="#fff" ${S(9)}/><circle cx="${x}" cy="${EY}" r="12" fill="${C.ink}"/>`);
+  else if(e==='squint')out.push(`<path d="M${x-26} ${EY+4} q26 -18 52 0" fill="none" ${S(11)}/>`);
+  else if(e==='exhausted')out.push(`<path d="M${x-21} ${EY} a21 21 0 0 0 42 0Z" fill="${C.ink}"/><path d="M${x-28} ${EY-1} h56" ${S(9)}/>`);
+  else if(e==='determined')out.push(`<ellipse cx="${x}" cy="${EY+2}" rx="21" ry="15" fill="${C.ink}"/>`);
+  else out.push(`<circle cx="${fx}" cy="${EY}" r="21" fill="${C.ink}"/>`);
+  if(e!=='shock'&&e!=='squint'){const d=(e==='worried'||e==='exhausted');out.push(`<path d="M${x-30} 500 q30 18 60 0 q-30 8 -60 0Z" fill="${d?'#CFC9BE':'#D9D5CD'}" stroke="${d?'#968f85':'#A9A49B'}" stroke-width="6" stroke-linejoin="round"/>`)}
+ });
+ const mx=side?dx+150:dx;
+ const M={calm:`M${500+mx} 560 h82`,worried:`M${500+mx} 572 q41 -22 82 0`,determined:`M${508+mx} 562 h66`,smile:`M${496+mx} 552 q45 30 90 0`,squint:`M${502+mx} 562 q20 -8 40 0 q20 8 38 0`,exhausted:`M${500+mx} 574 q41 -16 82 0`,focused:`M${530+mx} 560 h56`};
+ if(e==='shock')out.push(`<ellipse cx="${545+mx}" cy="580" rx="20" ry="28" fill="${C.ink}"/>`);
+ else out.push(`<path d="${side?M[e].replace(/h82|h66|h56/,'h40'):M[e]}" fill="none" ${S(e==='determined'?12:10)}/>`);
+ if(!side)out.push(`<ellipse cx="${545+mx}" cy="${e==='shock'?622:590}" rx="20" ry="5" fill="#DAD6CE"/>`);
+ return out.join('');
+}
+function head(view,e){
+ const id='h'+(uid++);
+ const dx={front:0,tq:60,side:0,back:0}[view];
+ const ribOff={front:0,tq:22,side:40,back:0}[view];
+ const ribs=Array.from({length:14},(_,i)=>{const x=258+i*42+ribOff;return `<path d="M${x} 272 Q${x+3} 330 ${x} 388" fill="none" stroke="${C.rib}" stroke-width="6"/>`}).join('');
+ const shade=view==='back'?'':`<g clip-path="url(#s${id})"><ellipse cx="${600+dx}" cy="600" rx="230" ry="190" fill="${C.skinS}" opacity=".4"/><ellipse cx="${480+dx}" cy="460" rx="220" ry="180" fill="${C.skin}"/></g>`;
+ const tuftL=`<path d="M304 388 Q266 398 268 444 Q286 434 292 456 Q302 432 320 448 L326 392Z" fill="${C.hair}" ${S(10)}/>`;
+ const tuftR=`<path d="M726 388 Q764 398 762 444 Q744 434 738 456 Q728 432 710 448 L704 392Z" fill="${C.hair}" ${S(10)}/>`;
+ const hairBack=`<path d="M290 386 Q300 470 330 500 Q360 470 380 510 Q420 480 450 520 Q480 490 515 525 Q550 490 580 520 Q610 480 650 510 Q670 470 700 500 Q730 470 740 386Z" fill="${C.hair}" ${S(10)}/>`;
+ const hairSide=`<path d="M290 386 Q270 420 284 470 Q300 450 310 480 Q330 450 350 470 L360 392Z" fill="${C.hair}" ${S(10)}/>`;
+ let hair='',feat='';
+ if(view==='front'){hair=tuftL+tuftR;feat=face(e,0,false)}
+ if(view==='tq'){hair=tuftL;feat=face(e,dx,false)+`<path d="M738 392 Q752 410 748 436 Q738 428 730 440 L716 394Z" fill="${C.hair}" ${S(10)}/>`}
+ if(view==='side'){hair=hairSide;feat=face(e,40,true)}
+ if(view==='back'){hair=''}
+ return `<defs><clipPath id="s${id}"><ellipse cx="515" cy="505" rx="235" ry="205"/></clipPath><clipPath id="c${id}"><rect x="266" y="266" width="492" height="128" rx="56"/></clipPath></defs>
+ <ellipse cx="515" cy="505" rx="235" ry="205" fill="${C.skin}"/>${shade}${view==='back'?`<g clip-path="url(#s${id})">${hairBack}</g>`:''}<ellipse cx="515" cy="505" rx="235" ry="205" fill="none" ${S(HW)}/>
+ ${hair}
+ <path d="M300 330 Q300 148 506 144 Q712 148 716 330Z" fill="${C.bean}" ${S(HW)}/>
+ ${view==='back'?'':`<path d="${view==='side'?'M680 190 q26 16 36 50':'M640 182 q30 14 44 46'}" fill="none" stroke="#6A6D75" stroke-width="16" stroke-linecap="round"/><circle cx="${view==='side'?668:628}" cy="${view==='side'?206:196}" r="12" fill="#9EA1A8"/>`}
+ <rect x="266" y="266" width="492" height="128" rx="56" fill="${C.cuff}"/><g clip-path="url(#c${id})">${ribs}</g><rect x="266" y="266" width="492" height="128" rx="56" fill="none" ${S(HW)}/>
+ ${feat}`;
+}
+const F=.165,HY=66;
+const H=(x,inner)=>`<g transform="translate(${x} ${HY}) scale(${F}) translate(-515 -505)">${inner}</g>`;
+const arm=(x0,x1,x2,cx)=>`<path d="M${x0} 134 Q${x1} 172 ${x2} 228" fill="none" stroke="${C.ink}" stroke-width="18" stroke-linecap="round"/><path d="M${x0} 134 Q${x1} 172 ${x2} 228" fill="none" stroke="${C.red}" stroke-width="12" stroke-linecap="round"/><ellipse cx="${cx}" cy="236" rx="10" ry="12" fill="${C.ink}"/>`;
+const legsF=`<rect x="85" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S(2.6)}/><rect x="102" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S(2.6)}/><path d="M80 336 h22 v30 q0 6 -6 6 h-22 q-6 0 -4 -8Z M98 336 h22 l6 28 q2 8 -4 8 h-22 q-6 0 -6 -6Z" fill="${C.boot}" ${S(2.6)}/>`;
+const coatF=`<path d="M76 124 Q100 116 124 124 Q135 128 137 146 L141 246 Q100 252 59 246 L63 146 Q65 128 76 124Z" fill="${C.red}" ${S(2.6)}/><path d="M68 142 Q64 172 64 204" fill="none" stroke="${C.redL}" stroke-width="5" stroke-linecap="round"/><path d="M100 138 V249" ${S(2.4)}/><path d="M76 206 l-3 22 M124 206 l3 22" ${S(2.2)}/><path d="M60 238 Q100 244 140 238" fill="none" stroke="${C.redD}" stroke-width="2"/>`;
+const hoodF=`<path d="M60 140 Q54 108 82 103 L118 103 Q146 108 140 140 Q128 122 112 120 L88 120 Q72 122 60 140Z" fill="${C.redD}" ${S(2.6)}/><path d="M66 128 Q70 112 84 108" fill="none" stroke="#93352F" stroke-width="3.5" stroke-linecap="round"/><path d="M89 117 L100 134 L111 117Z" fill="${C.shirt}" ${S(2.2)}/><path d="M74 124 Q90 120 100 134 L100 140 Q88 130 72 130Z" fill="${C.redM}" ${S(2.2)}/><path d="M126 124 Q110 120 100 134 L100 140 Q112 130 128 130Z" fill="${C.redM}" ${S(2.2)}/>`;
+function front(e,b){b=b||0;return `${legsF}<g transform="translate(100 250) scale(1 ${1+b}) translate(-100 -250)">${arm(66,50,52,52)}${arm(134,150,148,148)}${coatF}<rect x="93" y="88" width="14" height="32" rx="5" fill="${C.skin}" ${S(2.6)}/><g transform="translate(100 140) scale(1.04 1.12) translate(-100 -140)">${hoodF}</g></g>${H(100,head('front',e))}`}
+function tq(){return `<rect x="104" y="244" width="13" height="94" rx="4" fill="${C.navyD}" ${S(2.6)}/><path d="M100 334 h22 l14 24 q2 8 -6 8 h-26 q-6 0 -6 -6Z" fill="${C.boot}" ${S(2.6)}/><rect x="86" y="244" width="14" height="96" rx="4" fill="${C.navy}" ${S(2.6)}/><path d="M80 336 h24 l14 26 q2 8 -6 8 h-30 q-6 0 -4 -8Z" fill="${C.boot}" ${S(2.6)}/>
+${arm(130,142,138,138)}<path d="M72 124 Q96 116 118 124 Q128 128 130 146 L134 246 Q98 252 60 246 L64 146 Q66 128 72 124Z" fill="${C.red}" ${S(2.6)}/><path d="M68 142 Q64 172 64 204" fill="none" stroke="${C.redL}" stroke-width="5" stroke-linecap="round"/><path d="M110 138 Q112 190 114 250" fill="none" ${S(2.4)}/><path d="M122 206 l-3 20 M74 206 l-2 20" ${S(2.2)}/><path d="M61 238 Q98 244 133 238" fill="none" stroke="${C.redD}" stroke-width="2"/>
+<rect x="97" y="88" width="14" height="32" rx="5" fill="${C.skin}" ${S(2.6)}/><path d="M56 140 Q50 104 80 98 L114 98 Q138 104 132 138 Q120 122 106 120 L86 120 Q68 122 56 140Z" fill="${C.redD}" ${S(2.6)}/><path d="M100 117 L110 134 L119 117Z" fill="${C.shirt}" ${S(2.2)}/><path d="M80 124 Q98 120 110 134 L110 140 Q96 130 78 130Z" fill="${C.redM}" ${S(2.2)}/><path d="M128 124 Q118 120 110 134 L110 140 Q120 130 130 130Z" fill="${C.redM}" ${S(2.2)}/>
+${arm(74,62,66,66)}${H(104,head('tq','calm'))}`}
+function side(){return `<rect x="96" y="244" width="13" height="94" rx="4" fill="${C.navyD}" ${S(2.6)}/><path d="M92 334 h20 l16 24 q2 8 -6 8 h-26 q-6 0 -6 -6Z" fill="${C.boot}" ${S(2.6)}/><rect x="90" y="244" width="14" height="96" rx="4" fill="${C.navy}" ${S(2.6)}/><path d="M84 336 h22 l16 26 q2 8 -6 8 h-30 q-6 0 -4 -8Z" fill="${C.boot}" ${S(2.6)}/>
+<path d="M84 124 Q100 118 112 124 Q121 130 122 146 L126 246 Q100 251 76 246 L80 146 Q80 128 84 124Z" fill="${C.red}" ${S(2.6)}/><path d="M120 132 Q122 190 125 246" fill="none" stroke="${C.redD}" stroke-width="2"/><path d="M77 238 Q100 243 125 238" fill="none" stroke="${C.redD}" stroke-width="2"/>
+<rect x="95" y="86" width="14" height="40" rx="5" fill="${C.skin}" ${S(2.6)}/><path d="M76 102 Q64 118 72 148 Q80 136 92 128 L92 106Z" fill="${C.redD}" ${S(2.6)}/><path d="M80 106 Q100 96 118 106 L120 132 Q100 122 80 134Z" fill="${C.redD}" ${S(2.6)}/><path d="M112 114 L118 126" ${S(2)}/>
+${arm(100,106,104,104)}${H(102,head('side','calm'))}`}
+function back(){return `${legsF.replace(/M80 336.*?Z M98 336.*?Z/,'M78 336 h24 v30 q0 6 -6 6 h-20 q-6 0 -4 -8Z M98 336 h24 l2 28 q0 8 -6 8 h-20 q-6 0 -4 -6Z')}${arm(66,50,52,52)}${arm(134,150,148,148)}
+<path d="M76 124 Q100 116 124 124 Q135 128 137 146 L141 246 Q100 252 59 246 L63 146 Q65 128 76 124Z" fill="${C.red}" ${S(2.6)}/><path d="M60 238 Q100 244 140 238" fill="none" stroke="${C.redD}" stroke-width="2"/><path d="M100 188 V248" stroke="${C.redD}" stroke-width="2"/>
+<rect x="93" y="86" width="14" height="36" rx="5" fill="${C.skin}" ${S(2.6)}/><path d="M66 128 Q62 96 100 94 Q138 96 134 128 L128 176 Q100 192 72 176Z" fill="${C.redD}" ${S(2.6)}/><path d="M76 124 Q100 110 124 124" fill="none" stroke="${C.ink}" stroke-width="2"/><path d="M100 114 V184" stroke="${C.ink}" stroke-width="1.6"/><path d="M74 132 Q72 150 76 168" fill="none" stroke="#93352F" stroke-width="3.5" stroke-linecap="round"/>${H(100,head('back','calm'))}`}
+
+function thumb(w){
+ const W=1280,Hh=720,WL=452;
+ const stal=Array.from({length:14},(_,i)=>{const x=i*96+20,h=40+(i*37)%70;return `<path d="M${x} 0 L${x+44} 0 L${x+22} ${h}Z" fill="#2a2622"/>`}).join('');
+ const rocks=`<path d="M0 0 H1280 V90 Q1100 150 900 110 Q700 70 520 120 Q300 170 0 110Z" fill="#332e29"/>${stal}`;
+ const glow=`<radialGradient id="ex${w}" cx="50%" cy="55%" r="55%"><stop offset="0" stop-color="#d9fbff" stop-opacity=".95"/><stop offset=".5" stop-color="#7fd3dc" stop-opacity=".5"/><stop offset="1" stop-color="#7fd3dc" stop-opacity="0"/></radialGradient>`;
+ const beam=`<linearGradient id="bm${w}" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></linearGradient>`;
+ const water=`<linearGradient id="wt${w}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b7b86" stop-opacity=".88"/><stop offset="1" stop-color="#0d2c33" stop-opacity=".97"/></linearGradient>`;
+ const bubbles=[[300,600,9],[330,560,6],[352,520,5],[620,640,7],[700,610,5]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#bff1f6" stroke-width="3" opacity=".8"/>`).join('');
+ const body=`<g transform="translate(395 ${WL-60}) scale(2.2) translate(-100 -110)">${coatF.replace(/<path d="M76 206.*?\/>/,'')}<g transform="translate(100 140) scale(1.04 1.12) translate(-100 -140)">${hoodF}</g></g>`;
+ const torch=`<path d="M520 405 L1280 120 L1280 330Z" fill="url(#bm${w})"/><g transform="rotate(-20 520 410)"><rect x="470" y="398" width="58" height="22" rx="6" fill="#3d4148" stroke="${C.ink}" stroke-width="5"/><rect x="522" y="394" width="14" height="30" rx="4" fill="#ffe3a3" stroke="${C.ink}" stroke-width="5"/></g><ellipse cx="478" cy="418" rx="26" ry="30" fill="${C.ink}"/>`;
+ const head_=`<g transform="translate(395 250) scale(.62) translate(-515 -505)">${head('front','shock')}</g>`;
+ const text=`<text x="1238" y="168" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="96" fill="#fff" stroke="${C.ink}" stroke-width="14" paint-order="stroke">THE EXIT IS</text><text x="1238" y="300" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="128" fill="${C.red}" stroke="#fff" stroke-width="12" paint-order="stroke">UNDERWATER</text>`;
+ const tag=`<g transform="translate(36 610)"><rect width="250" height="74" rx="10" fill="#EDE6D8" stroke="${C.ink}" stroke-width="5"/><path d="M40 20 q-18 4 -18 26 q0 14 12 14 q10 0 10 -12 V20Z M52 20 q18 4 18 26 q0 14 -12 14 q-10 0 -10 -12 V20Z" fill="#4FB3BF" stroke="${C.ink}" stroke-width="3"/><text x="86" y="50" font-family="Special Elite,monospace" font-size="30" fill="${C.ink}">AIR 40:00</text></g>`;
+ const arrow=`<path d="M520 610 Q720 690 930 600" fill="none" stroke="#d9fbff" stroke-width="8" stroke-dasharray="4 22" stroke-linecap="round" opacity=".9"/><path d="M915 582 l26 16 l-28 12" fill="none" stroke="#d9fbff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${Hh}" width="${w}" height="${w*Hh/W}" role="img" aria-label="Thumbnail: hero in a flooding cave, the exit is underwater"><defs>${glow}${beam}${water}</defs>
+ <rect width="${W}" height="${Hh}" fill="#1d252c"/><ellipse cx="700" cy="380" rx="700" ry="300" fill="#26313a"/>${rocks}${torch}${body}
+ <rect y="${WL}" width="${W}" height="${Hh-WL}" fill="url(#wt${w})"/><path d="M0 ${WL} q40 -12 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#7fd3dc" stroke-width="7"/>
+ <path d="M960 720 V560 Q975 520 1045 520 Q1115 520 1130 560 V720Z" fill="#0a1f24" stroke="#07161a" stroke-width="6"/><ellipse cx="1045" cy="625" rx="150" ry="120" fill="url(#ex${w})"/>${bubbles}${arrow}${head_}${text}${tag}</svg>`;
+}
+const h=location.hash.slice(1);
+if(h==='raw'){document.body.classList.add('raw');document.getElementById('raw').innerHTML=thumb(1280)}
+else{document.getElementById('big').innerHTML=thumb(1280);document.getElementById('feed').innerHTML=[[160,'Mobile feed, 160 px'],[320,'Desktop suggested, 320 px']].map(([w,l])=>`<figure>${thumb(w)}<b>Could You Survive a Flooding Cave With 40 Minutes of Air?</b><span>${l}</span></figure>`).join('')}
+}
+</script></body></html>

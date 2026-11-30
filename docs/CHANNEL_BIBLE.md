@@ -1,6 +1,6 @@
 # CHANNEL_BIBLE.md
 
-_Version 0.9 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TBD are not decided yet._
+_Version 0.10 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TBD are not decided yet._
 
 ## 1. Identity — DECIDED 2026-11-30
 
@@ -147,22 +147,22 @@ Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar
 - **Links:** none at launch (add a newsletter or Patreon only after the fan-funding milestone).
 - **Channel trailer:** 60–75 seconds cut from video 1's cold open, ending on its decision question and "And you're still breathing." Made after video 1.
 - **Playlists:** "Start Here" (3 strongest videos), one per pillar (Apocalypse Worlds, Extreme Places, Rules Changed, Natural Disasters, Trapped Inside, Era Survival), series playlists once a Chapter 2 exists.
-- **Dependency:** the "every Friday" lines in the banner and About depend on section 5 and 6 approval.
+- The "every Friday" lines in the banner and About are confirmed by sections 5 and 6.
 
-## 5. Cadence — DRAFT (long-form only)
+## 5. Cadence — DECIDED 2026-11-30 (long-form only)
 
 - Bank 3 finished long videos before the channel goes public.
 - Then 1 long video per week. No Shorts.
 - Community posts (when the feature is available to the channel): 1–2 per week, used for real polls on future choices and behind-the-scenes frames. They replace part of the discovery and feedback role Shorts would have played.
 - If a week slips, publish late rather than ship a weaker video.
 
-## 6. Publishing time — DRAFT hypothesis
+## 6. Publishing time — DECIDED 2026-11-30 (starting hypothesis, revisit with data)
 
 - Long videos: Friday, 1:00 PM US Eastern (21:00 Turkey time while the US is on standard time; 20:00 after US daylight saving starts on March 14, 2027). Indexed before the US evening and weekend TV peak.
 - Community posts: Tuesday, 12:00 PM US Eastern.
 - Replace with "When your viewers are on YouTube" data after about 10 videos.
 
-## 7. Monetization roadmap — DRAFT (verified 2026-11-30)
+## 7. Monetization roadmap — DECIDED 2026-11-30 (YPP rules verified 2026-11-30)
 
 **Current YPP rules (until January 31, 2027):** 1,000 subscribers plus 4,000 qualified public long-form watch hours in 12 months, or 10M qualified Shorts views in 90 days. Source: https://support.google.com/youtube/answer/72851
 

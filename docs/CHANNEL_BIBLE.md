@@ -95,7 +95,8 @@ Lower third, 1–3 words at a time, synced word by word. White text with a 6 px 
 - One idea per thumbnail: the rule, the crisis, or the number.
 - Safety and danger in the same frame whenever the story has a shelter (cross-section or split with our own divider).
 - Hero's face at least a quarter of the frame height, one clear emotion, readable at 160 px wide.
-- 2–4 words, all caps, Anton, white with an ink outline; the key word in brick red. The text adds to the title, never repeats it.
+- 2–4 words, all caps, Anton, white with an ink outline. The text adds to the title, never repeats it.
+- **Thumbnail text pattern (DECIDED 2026-11-30, from V1):** two lines. One line is plain white text with a thick ink outline. The key word sits in white (dark outline) on a solid brick-red (#A63A35) rectangular box with a thick ink border, tilted slightly (about −2°). The key word may be the first or the second line (e.g. DON'T / **EXHALE**, THEY TRACK / **THIS**, **FAKE** / BREATH). Text goes in the corner opposite the hero. Nano Banana prompts describe it as: "\"KEY\" larger, in white with a dark outline, set on a solid brick-red (#A63A35) rectangular box with a thick dark ink border, tilted slightly." Code version: `BOX()` in `videos/V1_they_hunt_your_breath/packaging/thumbnails_v1.html`.
 - Threats get a distinct design per world. No default grey-green round-headed zombies.
 - Warm light (fire, lamps) against a cool world is the default color contrast.
 - A/B test angles, not tweaks: rule vs. crisis vs. number.

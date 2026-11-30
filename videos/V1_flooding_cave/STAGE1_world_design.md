@@ -84,7 +84,7 @@ Escalation never repeats a threat type twice in a row. Midpoint shift (~45–55%
 ## 10. Cold open draft (to lock in Stage 4)
 
 ```
-The water rises one foot every four minutes.
+The water climbs one story every ten minutes.
 You are a quarter mile from the gate.
 The way out just went under.
 So you do the strangest thing a drowning person can do.
@@ -114,7 +114,7 @@ Every number in this video is spoken with its picture. Same number, same picture
 | The Dip: 3 ft high at the bottom | Kitchen-counter height | Counters are about 36 in |
 | The Dip drops 15 ft | A story and a half | ~10 ft per story |
 | The Bell's dome: 40 ft up | A four-story building | 4 × 10 ft |
-| Water rises 1 ft every 4 min | A bathtub's depth every five minutes | Tub ~14–15 in deep |
+| Water rises 1 ft a minute | One story every ten minutes | 40 min = 40 ft = the 4-story dome (resolved in Stage 4) |
 | Storm a mile north, over the sinkhole ridge | Out of sight behind the ridge | story fact |
 | 600 cubic feet of air | A small bedroom | 9 × 8.5 × 8 ft ≈ 610 ft³ |
 | You breathe out ~15 L of CO2 an hour | Eight 2-liter soda bottles an hour | 15 / 2 = 7.5 |

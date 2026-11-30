@@ -134,7 +134,7 @@ All three keep the shared rules: a countdown number in the first 30 seconds, exa
 Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar_800x800.png`, source `channel/channel-page/channel_page_kit.html`.
 
 - **Avatar:** preferred candidate `channel/channel-page/avatar_v2_code_1024.png` (code-drawn replica of the owner's Nano Banana image, matches hero G3). Earlier G2 version: `avatar_800x800.png`. Final pick pending.
-- **Banner (2560×1440):** inside the 1546×423 safe area: hero G2 (determined; to be redrawn with G3), "STILL BREATHING" in Anton, the line "Impossible situations. Real science. One way out.", "NEW SURVIVAL STORY EVERY FRIDAY" in air teal, and a Breath Ledger HUD panel (air, water, food, day). Outside the safe area (TV only): night sky and four world silhouettes (ice, sea, ash town, desert wreck).
+- **Banner (2560×1440):** inside the 1546×423 safe area: hero G3 (determined), "STILL BREATHING" in Anton, the line "Impossible situations. Real science. One way out.", "NEW SURVIVAL STORY EVERY FRIDAY" in air teal, and a Breath Ledger HUD panel (air, water, food, day). Outside the safe area (TV only): night sky and four world silhouettes (ice, sea, ash town, desert wreck).
 - **About (first two lines carry the search phrases):**
 
   > Animated survival stories where you're the one stuck. How long would you survive at the bottom of the ocean, in a frozen cave, or after the grid goes dark?

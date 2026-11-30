@@ -12,6 +12,7 @@ Production repo for **Still Breathing**, a long-form YouTube channel of 2D-anima
 | `docs/VISUAL_BIBLE.md` | Character sheet, palette, fonts, caption and HUD specs, asset index |
 | `docs/REFERENCE_NOTES.md` | Reference teardowns, for craft study only |
 | `docs/PROJECT_INSTRUCTIONS.md` | Standing production rules (story engine, narration, scene rules, pipeline) |
+| `assets/channel-page/` | Avatar, banner, channel page kit and image-model prompts |
 | `assets/hero/` | Protagonist concept and model sheets (code-drawn SVG/HTML) |
 | `references/images/` | Study images only. **Never** used as, or traced into, production assets |
 

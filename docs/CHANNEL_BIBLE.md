@@ -1,6 +1,6 @@
 # CHANNEL_BIBLE.md
 
-_Version 0.7 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TBD are not decided yet._
+_Version 0.8 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TBD are not decided yet._
 
 ## 1. Identity — DECIDED 2026-11-30
 
@@ -132,20 +132,25 @@ All three keep the shared rules: a countdown number in the first 30 seconds, exa
 
 **Standalone vs. series:** launch with standalone episodes that end on an open loop. Any video that reaches 2× the channel median views in 28 days gets a Chapter 2. Reason: browse and suggested viewers land on random videos, so every episode must work alone at first.
 
-## 4. Channel page — DRAFT
+## 4. Channel page — ASSETS READY (awaiting owner approval)
 
-- **Avatar:** the hero's head (beanie, round head) in three-quarter view, brick-red collar, on a night-base (#2C3A47) disc, one small breath puff in teal. Readable at 98 px.
-- **Banner (2560×1440, safe area 1546×423):** a cross-section strip of four worlds side by side (flooding mine, ice cave, ash-covered town, desert wreck), the hero small in each, with the Breath Ledger HUD across the top. Text: "STILL BREATHING" and "New survival story every Friday."
+Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar_800x800.png`, source `channel/channel-page/channel_page_kit.html`.
+
+- **Avatar (800×800):** hero G2 head (calm) with beanie, brick-red parka shoulders, three teal breath arcs, night gradient background. Checked at 98, 48 and 32 px.
+- **Banner (2560×1440):** inside the 1546×423 safe area: hero G2 (determined), "STILL BREATHING" in Anton, the line "Impossible situations. Real science. One way out.", "NEW SURVIVAL STORY EVERY FRIDAY" in air teal, and a Breath Ledger HUD panel (air, water, food, day). Outside the safe area (TV only): night sky and four world silhouettes (ice, sea, ash town, desert wreck).
 - **About (first two lines carry the search phrases):**
 
   > Animated survival stories where you're the one stuck. How long would you survive at the bottom of the ocean, in a frozen cave, or after the grid goes dark?
   >
-  > Every story is a chain of impossible choices, solved with real science, real numbers and real survival tricks. Every fact we use is checked and sourced in the description. New long-form story every Friday.
+  > Every story is a chain of impossible choices, solved with real science, real numbers and real survival tricks. Every fact we use is checked and sourced in the description.
+  >
+  > New long-form survival story every Friday.
 
-- **Channel keywords:** survival stories, animated survival, how long would you survive, what would you do, survival animation, survival science, apocalypse survival, ocean survival, disaster survival, survival scenarios
+- **Channel keywords:** survival stories, animated survival, how long would you survive, what would you do, survival animation, survival science, apocalypse survival, ocean survival, disaster survival, survival scenarios, could you survive, survival story animated
 - **Links:** none at launch (add a newsletter or Patreon only after the fan-funding milestone).
-- **Channel trailer:** a 60–75 second cut built from the first video's cold open, ending on the decision question and the sign-off line. Made after video 1 is finished.
-- **Playlists:** one per pillar from day one (Apocalypse Worlds, Extreme Places, Rules Changed, Natural Disasters, Trapped Inside, Era Survival), plus a "Start Here" playlist of the 3 strongest videos. Series playlists are added when a Chapter 2 exists.
+- **Channel trailer:** 60–75 seconds cut from video 1's cold open, ending on its decision question and "And you're still breathing." Made after video 1.
+- **Playlists:** "Start Here" (3 strongest videos), one per pillar (Apocalypse Worlds, Extreme Places, Rules Changed, Natural Disasters, Trapped Inside, Era Survival), series playlists once a Chapter 2 exists.
+- **Dependency:** the "every Friday" lines in the banner and About depend on section 5 and 6 approval.
 
 ## 5. Cadence — DRAFT (long-form only)
 

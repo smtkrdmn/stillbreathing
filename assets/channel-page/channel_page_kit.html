@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Breathing channel page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&family=IBM+Plex+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: launch kit, practical and exact
+   IDEA: the channel's own storefront laid out like a print proof with crop marks
+   PICTURE: the full banner with switchable crop zones, the avatar at real sizes
+   COLOUR and TYPE: night #2C3A47, paper, brick red #A63A35, air teal; Anton, Barlow Condensed, IBM Plex Mono for HUD
+   LAYOUT: banner proof, avatar row, copy blocks with Copy buttons */
+:root{color-scheme:light dark;--bg:light-dark(#EDE6D8,#1b2129);--card:light-dark(#F6F1E7,#232b35);--ink:light-dark(#1E1B18,#EDE6D8);--mute:light-dark(#5b544c,#b9b2a6);--line:light-dark(#d8cfbf,#3a4552)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+body.raw{background:#2C3A47}body.raw>*:not(#raw){display:none}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1{font:400 clamp(34px,5vw,52px)/1.05 Anton,Impact,sans-serif;margin:0 0 10px;text-wrap:balance}
+h2{font:400 28px/1.05 Anton,Impact,sans-serif;margin:0 0 12px}
+.lede{max-width:70ch;margin:0;color:var(--mute)}
+.card{background:var(--card);border-radius:14px;padding:18px;margin-top:22px;box-shadow:0 10px 30px -18px rgba(0,0,0,.45)}
+.proof{position:relative}.proof svg{display:block;width:100%;height:auto;border-radius:8px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.bar button,.copy{font:600 16px/1 "Barlow Condensed",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.bar button[aria-pressed=true]{background:#A63A35;border-color:#A63A35;color:#fff}
+button:focus-visible{outline:3px solid #4FB3BF;outline-offset:2px}
+.av{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-end}
+.av figure{margin:0;text-align:center;font:600 14px/1.3 "Barlow Condensed",sans-serif;color:var(--mute)}
+.av svg{display:block;border-radius:50%;margin:0 auto 6px}
+pre{white-space:pre-wrap;background:light-dark(#EDE6D8,#1b2129);border-radius:10px;padding:14px;font:15px/1.55 Barlow,sans-serif;margin:8px 0 0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.cnt{color:var(--mute);font-size:14px}
+ul{margin:6px 0 0;padding-left:20px}
+</style></head><body>
+<header class="band"><h1>Still Breathing: channel page kit</h1>
+<p class="lede">Banner, avatar and the text fields for the YouTube channel page, all built around hero G2. Switch the crop zones to see what each device shows. The PNG files ready for upload are in the project folder.</p></header>
+<main class="band" style="padding-top:0">
+<section class="card"><h2>Banner, 2560 × 1440</h2>
+<div class="bar" role="group" aria-label="Crop zone"><button data-z="tv" aria-pressed="true">TV (full image)</button><button data-z="desk" aria-pressed="false">Desktop (2560 × 423)</button><button data-z="safe" aria-pressed="false">Safe area on all devices (1546 × 423)</button></div>
+<div class="proof" id="bannerBox"></div></section>
+<section class="card"><h2>Avatar, 800 × 800</h2><div class="av" id="avs"></div></section>
+<section class="card"><div class="row"><h2>About</h2><button class="copy" data-c="about">Copy</button></div><span class="cnt" id="aboutCnt"></span><pre id="about">Animated survival stories where you're the one stuck. How long would you survive at the bottom of the ocean, in a frozen cave, or after the grid goes dark?
+
+Every story is a chain of impossible choices, solved with real science, real numbers and real survival tricks. Every fact we use is checked and sourced in the description.
+
+New long-form survival story every Friday.</pre></section>
+<section class="card"><div class="row"><h2>Channel keywords</h2><button class="copy" data-c="kw">Copy</button></div><pre id="kw">survival stories, animated survival, how long would you survive, what would you do, survival animation, survival science, apocalypse survival, ocean survival, disaster survival, survival scenarios, could you survive, survival story animated</pre></section>
+<section class="card"><h2>Playlists and trailer</h2><ul>
+<li><b>Start Here:</b> the 3 strongest videos (filled after launch).</li>
+<li><b>One playlist per pillar:</b> Apocalypse Worlds, Extreme Places, Rules Changed, Natural Disasters, Trapped Inside, Era Survival.</li>
+<li><b>Series playlists:</b> added when a Chapter 2 exists.</li>
+<li><b>Channel trailer:</b> 60–75 seconds cut from video 1's cold open, ending on its decision question and the line "And you're still breathing." Made after video 1 is finished.</li>
+<li><b>Links:</b> none at launch.</li></ul></section>
+</main>
+<div id="raw"></div>
+<script>
+{
+const C={ink:'#1E1B18',red:'#A63A35',redD:'#7E2A27',bean:'#4A4D52',beanL:'#53565c',beanD:'#37393d',navy:'#2B3550',navyD:'#212942',boot:'#2E3238',skin:'#FBFAF6',hair:'#5A3A26',brow:'#2A211C'};
+const S=w=>`stroke="${C.ink}" stroke-width="${w||2.6}" stroke-linejoin="round" stroke-linecap="round"`;
+const HS=1.35,HY=69.5;
+let bid=0;
+function beanie(off){off=off||0;const id='bc'+(bid++),dome='M-30 -6 Q-32 -44 0 -46 Q32 -44 30 -6 Z';return `<g transform="translate(0 -9)"><clipPath id="${id}"><path d="${dome}"/></clipPath><path d="${dome}" fill="${C.bean}" ${S()}/><g clip-path="url(#${id})"><path d="M${-24+off} -50 v40 M${-12+off} -50 v40 M${off} -50 v40 M${12+off} -50 v40 M${24+off} -50 v40 M${36+off} -50 v40" stroke="${C.beanD}" stroke-width="2"/></g><path d="${dome}" fill="none" ${S()}/><rect x="-32" y="-14" width="64" height="12" rx="6" fill="${C.beanL}" ${S()}/></g>`}
+function eyesBrows(e,dx){
+ dx=dx||0;const ey=4,ex=10,L=-ex+dx,R=ex+dx;
+ const dot=(x,ry)=>`<ellipse cx="${x}" cy="${ey}" rx="2.9" ry="${ry||2.9}" fill="${C.ink}"/>`;
+ const brow=(a,b)=>`<path d="M${-4+dx} ${a} L${-13+dx} ${b} M${4+dx} ${a} L${13+dx} ${b}" stroke="${C.brow}" stroke-width="3" stroke-linecap="round"/>`;
+ const bags=(c,w)=>`<path d="M${L-3} ${ey+6} q3 2 6 0 M${R-3} ${ey+6} q3 2 6 0" fill="none" stroke="${c||'#a79c92'}" stroke-width="${w||1.3}"/>`;
+ const mouth=d=>`<path d="${d}" fill="none" ${S(2.2)} transform="translate(${dx} 0)"/>`;
+ switch(e){
+  case 'calm':return dot(L)+dot(R)+bags()+brow(-6,-6)+mouth('M-4 18 h8');
+  case 'worried':return dot(L)+dot(R)+bags('#8d8279',1.6)+brow(-10,-4)+mouth('M-5 19 q5 -4 10 0');
+  case 'determined':return dot(L,2)+dot(R,2)+brow(-2,-8)+mouth('M-5 18 h10');
+  case 'shock':return [L,R].map(x=>`<circle cx="${x}" cy="${ey}" r="4.6" fill="#fff" ${S(2)}/><circle cx="${x}" cy="${ey}" r="1.7" fill="${C.ink}"/>`).join('')+brow(-13,-12)+`<ellipse cx="${dx}" cy="19" rx="3.2" ry="4.2" fill="${C.ink}"/>`;
+  case 'smile':return dot(L)+dot(R)+bags()+brow(-7,-6)+mouth('M-6 16 q6 5 12 0');
+  case 'squint':return `<path d="M${L-4} ${ey} q4 -3 8 0 M${R-4} ${ey} q4 -3 8 0" fill="none" ${S(2.4)}/>`+brow(-3,-5)+mouth('M-4 18 q4 2 8 0');
+  case 'exhausted':return [L,R].map(x=>`<ellipse cx="${x}" cy="${ey+1}" rx="2.9" ry="1.8" fill="${C.ink}"/><path d="M${x-5} ${ey-1} h10" ${S(2)}/>`).join('')+bags('#7d7269',2)+brow(-5,-2)+mouth('M-5 20 q5 -3 10 0');
+  case 'focused':return `<ellipse cx="${L+2}" cy="${ey}" rx="2.6" ry="2.9" fill="${C.ink}"/><ellipse cx="${R+2}" cy="${ey}" rx="2.6" ry="2.9" fill="${C.ink}"/>`+brow(-5,-7)+mouth('M-1 18 h7');
+ }
+}
+const tufts=`<path d="M-26 -8 q-6 -2 -4 -10 q4 3 7 1 M26 -8 q6 -2 4 -10 q-4 3 -7 1" fill="${C.hair}" ${S(2)}/>`;
+const headFront=e=>tufts+`<circle r="28" fill="${C.skin}" ${S()}/>`+beanie()+eyesBrows(e);
+const head34=e=>`<path d="M-26 -8 q-6 -2 -4 -10 q4 3 7 1" fill="${C.hair}" ${S(2)}/><circle r="28" fill="${C.skin}" ${S()}/>`+beanie(5)+eyesBrows(e,7);
+const headSide=()=>`<path d="M-24 -8 q-7 -1 -6 -10 q4 3 8 1" fill="${C.hair}" ${S(2)}/><circle r="28" fill="${C.skin}" ${S()}/>`+beanie(10)+`<ellipse cx="17" cy="4" rx="2.9" ry="2.9" fill="${C.ink}"/><path d="M13 -2 L22 -2" stroke="${C.brow}" stroke-width="3" stroke-linecap="round"/><path d="M19 18 h5" ${S(2.2)}/>`;
+const headBack=()=>`<circle r="28" fill="${C.skin}" ${S()}/>`+tufts+beanie();
+const H=(x,inner)=>`<g transform="translate(${x} ${HY}) scale(${HS})">${inner}</g>`;
+const arm=(x0,x1,x2,cx)=>`<path d="M${x0} 132 Q${x1} 170 ${x2} 228" fill="none" stroke="${C.ink}" stroke-width="18" stroke-linecap="round"/><path d="M${x0} 132 Q${x1} 170 ${x2} 228" fill="none" stroke="${C.red}" stroke-width="12" stroke-linecap="round"/><ellipse cx="${cx}" cy="236" rx="10" ry="12" fill="${C.ink}"/>`;
+const bootsF=`<path d="M80 336 h22 v30 q0 6 -6 6 h-22 q-6 0 -4 -8Z M98 336 h22 l6 28 q2 8 -4 8 h-22 q-6 0 -6 -6Z" fill="${C.boot}" ${S()}/>`;
+function front(e){return `<rect x="85" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S()}/><rect x="102" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S()}/>${bootsF}
+<path d="M70 134 Q60 104 100 102 Q140 104 130 134 Q100 126 70 134Z" fill="${C.redD}" ${S()}/>${arm(66,50,52,52)}${arm(134,150,148,148)}
+<path d="M76 124 Q100 116 124 124 Q135 128 137 146 L141 246 Q100 252 59 246 L63 146 Q65 128 76 124Z" fill="${C.red}" ${S()}/><path d="M100 124 V249" ${S(2.4)}/><path d="M72 196 l9 20 M128 196 l-9 20" ${S(2.4)}/><path d="M60 236 Q100 242 140 236" fill="none" stroke="${C.redD}" stroke-width="2"/>
+<path d="M92 118 L100 128 L108 118" fill="#fff" ${S(2)}/>${H(100,headFront(e||'calm'))}`}
+function threeQ(){return `<rect x="104" y="244" width="13" height="94" rx="4" fill="${C.navyD}" ${S()}/><path d="M100 334 h22 l14 24 q2 8 -6 8 h-26 q-6 0 -6 -6Z" fill="${C.boot}" ${S()}/>
+<rect x="86" y="244" width="14" height="96" rx="4" fill="${C.navy}" ${S()}/><path d="M80 336 h24 l14 26 q2 8 -6 8 h-30 q-6 0 -4 -8Z" fill="${C.boot}" ${S()}/>
+${arm(130,142,138,138)}<path d="M62 134 Q54 106 92 102 Q126 104 122 132 Q96 124 62 134Z" fill="${C.redD}" ${S()}/>
+<path d="M72 124 Q96 116 118 124 Q128 128 130 146 L134 246 Q98 252 60 246 L64 146 Q66 128 72 124Z" fill="${C.red}" ${S()}/><path d="M110 122 Q112 190 114 250" fill="none" ${S(2.4)}/><path d="M122 196 l-7 20 M74 198 l7 18" ${S(2.4)}/><path d="M61 236 Q98 242 133 236" fill="none" stroke="${C.redD}" stroke-width="2"/>
+${arm(74,62,66,66)}<path d="M104 118 L111 128 L117 118" fill="#fff" ${S(2)}/>${H(104,head34('calm'))}`}
+function side(){return `<rect x="96" y="244" width="13" height="94" rx="4" fill="${C.navyD}" ${S()}/><path d="M92 334 h20 l16 24 q2 8 -6 8 h-26 q-6 0 -6 -6Z" fill="${C.boot}" ${S()}/>
+<rect x="90" y="244" width="14" height="96" rx="4" fill="${C.navy}" ${S()}/><path d="M84 336 h22 l16 26 q2 8 -6 8 h-30 q-6 0 -4 -8Z" fill="${C.boot}" ${S()}/>
+
+<path d="M84 124 Q100 118 112 124 Q121 130 122 146 L126 246 Q100 251 76 246 L80 146 Q80 128 84 124Z" fill="${C.red}" ${S()}/><path d="M120 128 Q122 190 125 246" fill="none" stroke="${C.redD}" stroke-width="2"/><path d="M77 236 Q100 241 125 236" fill="none" stroke="${C.redD}" stroke-width="2"/>
+<rect x="95" y="98" width="14" height="30" rx="5" fill="${C.skin}" ${S()}/><path d="M78 112 Q74 132 82 146 Q86 132 92 126 Z" fill="${C.redD}" ${S()}/><path d="M84 112 Q100 104 116 112 L118 130 Q100 122 82 132 Z" fill="${C.redD}" ${S()}/>${arm(100,106,104,104)}${H(102,headSide())}`}
+function back(){return `<rect x="85" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S()}/><rect x="102" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S()}/><path d="M78 336 h24 v30 q0 6 -6 6 h-20 q-6 0 -4 -8Z M98 336 h24 l2 28 q0 8 -6 8 h-20 q-6 0 -4 -6Z" fill="${C.boot}" ${S()}/>
+${arm(66,50,52,52)}${arm(134,150,148,148)}
+<path d="M76 124 Q100 116 124 124 Q135 128 137 146 L141 246 Q100 252 59 246 L63 146 Q65 128 76 124Z" fill="${C.red}" ${S()}/><path d="M60 236 Q100 242 140 236" fill="none" stroke="${C.redD}" stroke-width="2"/><path d="M100 186 V248" stroke="${C.redD}" stroke-width="2"/>
+<rect x="93" y="98" width="14" height="24" rx="5" fill="${C.skin}" ${S()}/><path d="M70 126 Q66 104 100 104 Q134 104 130 126 L126 172 Q100 188 74 172Z" fill="${C.redD}" ${S()}/><path d="M78 122 Q100 110 122 122" fill="none" stroke="${C.ink}" stroke-width="2"/><path d="M100 112 V180" stroke="${C.ink}" stroke-width="1.6"/>${H(100,headBack())}`}
+
+const T={teal:'#4FB3BF',night:'#2C3A47',paper:'#EDE6D8',yellow:'#F2C230'};
+function heroFig(x,y,s,e){return `<g transform="translate(${x} ${y}) scale(${s})">${front(e)}</g>`}
+function banner(){
+ const W=2560,H=1440;
+ const stars=Array.from({length:90},(_,i)=>{const sx=(i*373)%W,sy=(i*197)%420+20;return `<circle cx="${sx}" cy="${sy}" r="${1+(i%3)}" fill="#EDE6D8" opacity="${.25+(i%4)*.15}"/>`}).join('');
+ const ice=`<path d="M0 1440 V1120 L120 1010 L210 1090 L330 960 L460 1100 L560 1040 L640 1440Z" fill="#7d93a3"/><path d="M330 960 L380 1020 L350 1030 L300 1000Z M120 1010 L160 1050 L100 1050Z" fill="#c9d6de"/>`;
+ const sea=`<rect x="640" y="1150" width="660" height="290" fill="#1f4f5c"/>`+[0,1,2,3].map(i=>`<path d="M640 ${1160+i*60} q40 -20 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t20 0" fill="none" stroke="${T.teal}" stroke-width="5" opacity="${.8-i*.15}"/>`).join('');
+ const town=`<path d="M1300 1440 V1120 h70 v-60 h50 v90 h60 v-140 h80 v110 h40 v-50 h70 v80 h60 v-120 h50 v130 h40 V1440Z" fill="#4a4f55"/>`+Array.from({length:40},(_,i)=>`<circle cx="${1300+(i*61)%620}" cy="${980+(i*37)%160}" r="3" fill="#b9b2a6" opacity=".55"/>`).join('');
+ const desert=`<path d="M1920 1440 V1200 Q2060 1120 2200 1190 Q2360 1110 2560 1180 V1440Z" fill="#b8865a"/><path d="M2200 1190 l120 -120 l30 0 l-60 120Z" fill="#8a8f96" stroke="${C.ink}" stroke-width="4"/><path d="M2330 1060 q20 -60 0 -120" fill="none" stroke="#9a9a9a" stroke-width="10" opacity=".5" stroke-linecap="round"/>`;
+ const hud=`<g transform="translate(1716 566)"><rect width="320" height="300" rx="22" fill="${T.paper}" stroke="${C.ink}" stroke-width="5"/>`+
+ [['AIR','06:00 h',T.teal,.7],['WATER','0.5 gal',T.teal,.25],['FOOD','9 cans','#B89B6E',.6],['DAY','14',T.yellow,.45]].map(([k,v,c,p],i)=>`<g transform="translate(26 ${34+i*66})"><text y="22" font-family="Barlow Condensed" font-weight="800" font-size="30" fill="${C.ink}">${k}</text><text x="268" y="22" text-anchor="end" font-family="IBM Plex Mono" font-weight="600" font-size="30" fill="${C.ink}">${v}</text><rect y="34" width="268" height="10" rx="5" fill="#d8cfbf"/><rect y="34" width="${268*p}" height="10" rx="5" fill="${c}"/></g>`).join('')+`</g>`;
+ const title=`<text x="810" y="690" font-family="Anton,Impact,sans-serif" font-size="128" fill="${T.paper}" stroke="${C.ink}" stroke-width="10" paint-order="stroke">STILL BREATHING</text>
+ <text x="814" y="766" font-family="Barlow Condensed" font-weight="800" font-size="46" fill="${T.paper}">Impossible situations. Real science. One way out.</text>
+ <text x="814" y="830" font-family="Barlow Condensed" font-weight="800" font-size="38" fill="${T.teal}">NEW SURVIVAL STORY EVERY FRIDAY</text>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><defs><radialGradient id="bg" cx="35%" cy="45%" r="75%"><stop offset="0" stop-color="#3f5466"/><stop offset="1" stop-color="#1c2631"/></radialGradient></defs><rect width="${W}" height="${H}" fill="url(#bg)"/>${stars}${ice}${sea}${town}${desert}<ellipse cx="660" cy="922" rx="120" ry="16" fill="#000" opacity=".3"/>${heroFig(555,520,1.05,'determined')}${title}${hud}<g id="zones"></g></svg>`;
+}
+function avatar(sz){
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="${sz}" height="${sz}"><defs><radialGradient id="ag" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#3f5466"/><stop offset="1" stop-color="#1c2631"/></radialGradient></defs><rect width="800" height="800" fill="url(#ag)"/><path d="M110 800 Q130 620 400 600 Q670 620 690 800Z" fill="${C.red}" stroke="${C.ink}" stroke-width="14"/><path d="M250 640 Q400 560 550 640 Q400 610 250 640Z" fill="${C.redD}" stroke="${C.ink}" stroke-width="12"/><g transform="translate(400 420) scale(6.2)">${headFront('calm')}</g><g fill="none" stroke="${T.teal}" stroke-width="12" stroke-linecap="round"><path d="M560 520 q30 -14 60 0"/><path d="M590 470 q30 -14 60 0" opacity=".7"/><path d="M620 420 q30 -14 60 0" opacity=".45"/></g></svg>`;
+}
+const zones={tv:'',desk:`<rect x="0" y="508" width="2560" height="423" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="24 14"/><path d="M0 0 H2560 V508 H0Z M0 931 H2560 V1440 H0Z" fill="#000" opacity=".55"/>`,safe:`<path fill-rule="evenodd" d="M0 0 H2560 V1440 H0Z M507 508 H2053 V931 H507Z" fill="#000" opacity=".6"/><rect x="507" y="508" width="1546" height="423" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="24 14"/>`};
+const h=location.hash.slice(1);
+if(h==='banner'||h==='avatar'){document.body.classList.add('raw');document.getElementById('raw').innerHTML=h==='banner'?banner():avatar(800);document.body.style.margin='0'}
+else{
+ const box=document.getElementById('bannerBox');box.innerHTML=banner();
+ const setZ=z=>{box.querySelector('#zones').innerHTML=zones[z];document.querySelectorAll('[data-z]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.z===z)))};
+ document.querySelectorAll('[data-z]').forEach(b=>b.addEventListener('click',()=>setZ(b.dataset.z)));
+ document.getElementById('avs').innerHTML=[[240,'Preview'],[98,'Channel page, 98 px'],[48,'Comments, 48 px'],[32,'Watch page, 32 px']].map(([s,l])=>`<figure>${avatar(s)}${l}</figure>`).join('');
+ const a=document.getElementById('about');document.getElementById('aboutCnt').textContent=a.textContent.length+' / 1,000 characters';
+ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.c).textContent);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',1800)}));
+}
+}
+</script></body></html>

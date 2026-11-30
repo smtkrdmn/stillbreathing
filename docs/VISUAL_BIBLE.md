@@ -85,3 +85,5 @@ _Version 0.1 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 | ID | Asset | Status | File |
 | --- | --- | --- | --- |
 | CHR-001 | Hero G2: turnaround, 8 expressions | Approved concept, rig not built | channel/hero/hero_G2_sheet.html |
+| BRD-001 | Channel avatar 800×800 | Draft, awaiting approval | channel/channel-page/avatar_800x800.png |
+| BRD-002 | Channel banner 2560×1440 | Draft, awaiting approval | channel/channel-page/banner_2560x1440.png |

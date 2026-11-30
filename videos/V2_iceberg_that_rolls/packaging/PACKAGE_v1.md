@@ -63,3 +63,5 @@ Same prompts, but replace the text part with: "Leave the [upper right / lower ri
 ## Production rule carried into later stages (owner, 2026-11-30, channel-wide)
 
 Every number in the story comes with a real-world comparison a US viewer can picture, e.g. "600 cubic feet, about a small bedroom". Applies to the ledger, science anchors and on-screen numbers. Planned examples for V2, to verify in Stage 3: berg height above water 70 ft (about a seven-story building); 22 oz of stove fuel (about a large soda bottle); 3,000 calories (about two fast-food meals).
+
+**Formula on screen, threat in the voice (CHANNEL_BIBLE 2.8, owner 2026-11-30):** at most two numbers in a row in narration; the math goes on screen (fact cards, gauges, visual comparisons) and the voice says what it does to you. Explanatory science runs about 20–25% leaner than a first draft would. For V2 this means the width-to-height capsize math lives in a DIAGRAM shot (the T3 visual), and the narration says what it means for where you can stand.

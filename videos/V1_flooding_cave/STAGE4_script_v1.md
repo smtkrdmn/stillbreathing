@@ -4,6 +4,8 @@ _2026-11-30. Status: draft for owner approval (checkpoint ⏸). Built on approve
 
 **Layout:** one line = one scene (13 words max, about 5 seconds). Beat headers `### Bxx`.
 **TTS:** every line is already written TTS-ready: all numbers, units and times are spelled out as Russ should say them ("fifty-six degrees", "ten twelve"). There are no symbols to convert, so the display line and the TTS line are the same. Captions turn spoken numbers back into figures in the scene JSON (Stage 5), e.g. "fifty-six degrees" → 56°F.
+**Rev 2 (owner note, 2026-11-30):** B04 rewritten. Spoken science cut by about 34% (202 → 134 words); the numbers (600 ft³, 15 L/h, 0.04%, 4%) moved to visuals and fact cards, marked `> VISUAL:`. The voice carries the threat, the screen carries the formula. `> VISUAL:` lines are direction, not narration.
+
 **Changes from the beat sheet:** one new beat, B09 "The second surge" (nature), added for runtime and to break up two human beats in a row (Reyes arrives in B07; the tank decision moves to B10). The cold-open rise rate is now "one story every ten minutes": 40 minutes × 1 ft/min = 40 ft = the four-story dome, so the numbers finally agree.
 
 ---
@@ -124,27 +126,26 @@ And then it stops.
 It doesn't drain. It doesn't rise. It just stops.
 Turn a glass upside down. Push it into a sink.
 The water can't get in. The air has nowhere to go.
+> VISUAL: DIAGRAM. A glass pushed into a sink, water stopping at the rim of trapped air. Match-cut to the same shape: the Bell in cross-section.
 That's what you're sitting in.
 Cavers call it an air bell.
-A pocket of air trapped between the water and the roof.
-The flood squeezes it a little. Then it can't.
-The dome's top is sealed rock. The air stays.
-So the water stays down.
-You've got about six hundred cubic feet of air.
-A small bedroom.
+You've got one small bedroom of air.
+Sealed. No window. No door.
+> VISUAL: XSEC. A ghosted bedroom (bed, dresser) fades in inside the dome, same size, then fades out. Fact card: "About 600 cubic feet."
+Pilot curls up against your leg. You start to relax.
+Then you hear it.
+Your own breathing.
+Every breath you let out stays in this room.
+> VISUAL: each exhale is a faint teal puff that rises and hangs under the dome. The puffs never leave. HUD: the CO2 lung gauge appears and ticks.
+Nothing takes it away. Nowhere for it to go.
+Pilot breathes too.
+It adds up.
+> VISUAL: TIMELAPSE. Two-liter soda bottles appear one by one in a corner of the cross-section, eight per hour, as the hour counter spins. No narration over it.
+Somewhere up there is a line.
+Cross it, and this air stops keeping you alive.
+> VISUAL: the gauge's red zone lights at 4%. Fact card: "4% CO2: immediately dangerous to life. 100× outside air. Source: NIOSH."
 The flood can't reach you here.
 Your breath can.
-Every time you breathe out, you add carbon dioxide.
-Fresh air has almost none. About four hundredths of a percent.
-At rest, you breathe out about fifteen liters of it an hour.
-Eight two-liter soda bottles, every hour.
-Nothing takes it away. It just builds.
-Pilot breathes too. Less than you.
-It adds up.
-Federal safety experts draw a line at four percent.
-One hundred times the air outside.
-Above it, the air is immediately dangerous to life.
-In a small bedroom, that's a big chest freezer of the stuff.
 The math says you have more than a day.
 The math hasn't met your morning yet.
 
@@ -504,7 +505,7 @@ Would you have let Reyes take the tank alone?
 
 | Check | Result |
 | --- | --- |
-| Word count | ~2,980 narrated words, 454 lines (scenes) |
+| Word count | ~2,920 narrated words (after the B04 rewrite) |
 | Estimated runtime | 17:30 at 170 wpm; **about 18:30–19:00 with Russ** (measured ~162 wpm) plus decision pauses. **Below the 22–26 min target** (see the decision below) |
 | Longest line | 13 words. No sentence over 15 words; average sentence ~5.5 words |
 | First line | "The water climbs one story every ten minutes." 8 words: number + threat + action. Twist stated by line 7 (~0:15): "Because water can't fill a room if the air can't leave." |

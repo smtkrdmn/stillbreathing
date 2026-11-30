@@ -111,6 +111,7 @@ Every number the viewer hears or sees (distance, height, volume, weight, tempera
 - The comparison must be true within about 10–15%. It goes into the fact log with the number, and the math is shown there.
 - One picture per number, not two. If a number repeats, reuse the same picture (it becomes a callback), or change it only to show the change ("now a closet").
 - Thumbnails are exempt (2–4 words), but a title may use the picture instead of the number when it hits harder.
+- **Formula on screen, threat in the voice (owner, 2026-11-30):** never stack more than two numbers in a row in the narration. When a beat needs a calculation (rates, percentages, volumes), the narration says what it does to you; the numbers go to the HUD, fact cards and diagrams. Teach how the formula threatens your life, not the formula.
 
 ## 3. Content pillars and rotation — DECIDED 2026-11-30
 

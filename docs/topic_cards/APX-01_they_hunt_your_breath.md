@@ -1,6 +1,6 @@
 # Topic Card — APX-01 "They Hunt Your Breath"
 
-_Status: proposed for launch slot V1 (2026-11-30). Pillar: APX. Format: Decision Chain, 22–30 min._
+_Status: approved by owner 2026-11-30 for launch slot V1. Pillar: APX. Format: Decision Chain, 22–30 min._
 
 **Working title:** They Hunt Your Breath
 

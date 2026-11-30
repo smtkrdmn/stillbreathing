@@ -1,6 +1,6 @@
 # Topic Card — EXT-01 "The Iceberg That Rolls"
 
-_Status: proposed for launch slot V2 (2026-11-30). Pillar: EXT. Format: Real-World Survival, 15–20 min._
+_Status: approved by owner 2026-11-30 for launch slot V2. Pillar: EXT. Format: Real-World Survival, 15–20 min._
 
 **Working title:** The Iceberg That Rolls
 

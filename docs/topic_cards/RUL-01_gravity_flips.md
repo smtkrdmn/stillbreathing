@@ -1,6 +1,6 @@
 # Topic Card — RUL-01 "Gravity Flips Every Hour"
 
-_Status: proposed for launch slot V3 (2026-11-30). Pillar: RUL. Format: Haven Arc, 15–20 min (exception: CHANNEL_BIBLE 3.1 lists Haven for APX/EXT/DIS; this is a shelter story, so the engine fits)._
+_Status: approved by owner 2026-11-30 for launch slot V3. Pillar: RUL. Format: Haven Arc, 15–20 min (exception: CHANNEL_BIBLE 3.1 lists Haven for APX/EXT/DIS; this is a shelter story, so the engine fits)._
 
 **Working title:** Gravity Flips Every Hour
 

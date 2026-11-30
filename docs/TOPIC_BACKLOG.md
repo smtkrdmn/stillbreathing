@@ -10,11 +10,11 @@ Launch order from CHANNEL_BIBLE 3: APX → EXT → RUL. Format rotation: Decisio
 
 | Slot | ID | Working title | Pillar | Format | Status |
 |---|---|---|---|---|---|
-| V1 | APX-01 | They Hunt Your Breath | APX | Decision Chain (22–30 min) | proposed, Topic Card drafted |
-| V2 | EXT-01 | The Iceberg That Rolls | EXT | Real-World (15–20 min) | proposed, Topic Card drafted |
-| V3 | RUL-01 | Gravity Flips Every Hour | RUL | Haven Arc (15–20 min) | proposed, Topic Card drafted |
+| V1 | APX-01 | They Hunt Your Breath | APX | Decision Chain (22–30 min) | approved 2026-11-30, Topic Card ready |
+| V2 | EXT-01 | The Iceberg That Rolls | EXT | Real-World (15–20 min) | approved 2026-11-30, Topic Card ready |
+| V3 | RUL-01 | Gravity Flips Every Hour | RUL | Haven Arc (15–20 min) | approved 2026-11-30, Topic Card ready |
 
-Note: the format table in CHANNEL_BIBLE 3.1 lists Haven Arc for APX/EXT/DIS, not RUL. RUL-01 is built as a shelter story, so the Haven engine fits; record this as an allowed exception if approved.
+Note: the format table in CHANNEL_BIBLE 3.1 lists Haven Arc for APX/EXT/DIS, not RUL. RUL-01 is built as a shelter story, so the Haven engine fits; approved as an allowed exception (owner, 2026-11-30).
 
 Topic Cards: `docs/topic_cards/` in the repo, `topics/` in project files.
 
@@ -28,9 +28,9 @@ Demand evidence is weak for every premise at this stage: the channel has no data
 
 | ID | Premise (situation + twist) | Hk | Tw | Dc | Vi | De | Or | Se | Co | Sa | Total | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| APX-01 | A new swarm insect hunts anything that exhales CO2. You survive by hiding your own breath, and by faking other people's with fermenting yeast. | 5 | 5 | 5 | 4 | 3 | 5 | 5 | 4 | 5 | **41** | proposed (V1) |
-| RUL-01 | Every hour, gravity reverses for 3 seconds. Anything under open sky is thrown about 290 feet up, then falls back. Safety is a low ceiling. | 5 | 4 | 5 | 5 | 4 | 4 | 5 | 3 | 5 | **40** | proposed (V3) |
-| EXT-01 | You're stranded on a melting iceberg off Greenland. As it melts it gets taller than it is wide, and it is going to roll over. | 5 | 5 | 4 | 5 | 3 | 5 | 3 | 4 | 5 | **39** | proposed (V2) |
+| APX-01 | A new swarm insect hunts anything that exhales CO2. You survive by hiding your own breath, and by faking other people's with fermenting yeast. | 5 | 5 | 5 | 4 | 3 | 5 | 5 | 4 | 5 | **41** | approved (V1) |
+| RUL-01 | Every hour, gravity reverses for 3 seconds. Anything under open sky is thrown about 290 feet up, then falls back. Safety is a low ceiling. | 5 | 4 | 5 | 5 | 4 | 4 | 5 | 3 | 5 | **40** | approved (V3) |
+| EXT-01 | You're stranded on a melting iceberg off Greenland. As it melts it gets taller than it is wide, and it is going to roll over. | 5 | 5 | 4 | 5 | 3 | 5 | 3 | 4 | 5 | **39** | approved (V2) |
 | RUL-02 | Earth's air loses oxygen, about 1% of its share a week. Everyone climbs to flee the cities. You go down a deep mine, where thicker air buys you time. | 5 | 5 | 4 | 4 | 3 | 5 | 4 | 4 | 5 | **39** | idea. Hold: too close to APX-01's breath theme for the launch slate |
 | DIS-01 | Cascadia earthquake on the Oregon coast: the shaking stops, and you have about 15 minutes to reach high ground before the wave. | 5 | 5 | 4 | 4 | 4 | 4 | 3 | 4 | 4 | **37** | idea. Strong V4 (DIS slot) |
 | DIS-02 | California's "ARkStorm": 40+ days of rain turn the Central Valley into a 300-mile lake, as it did in 1862. | 4 | 5 | 4 | 4 | 3 | 5 | 3 | 4 | 5 | **37** | idea |

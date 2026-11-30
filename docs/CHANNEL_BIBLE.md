@@ -39,7 +39,7 @@ Test sample: 30-second submarine cold open (same text for all three), model elev
 
 ### 2.2 Protagonist ("you") — DECIDED 2026-11-30 (concept G2)
 
-Owner decision: a minimal style close to the niche look (beanie, blank round head) is accepted on purpose. Identity comes from the jacket color, proportions and details. Source drawing: channel/hero/hero_G2_concept.html (code-drawn SVG, column "G2").
+Owner decision: a minimal style close to the niche look (beanie, blank round head) is accepted on purpose. Identity comes from the jacket color, proportions and details. Approved turnaround and expressions: channel/hero/hero_G2_sheet.html. Full visual spec lives in VISUAL_BIBLE.md.
 
 - **Head:** large blank round head, 1.35× the round-3 size (chibi-leaning proportion), paper-white fill #FBFAF6, ink outline. Two dot eyes, short brows, light under-eye lines, a short mouth line. Small brown hair tufts (#5A3A26) peek out above the ears.
 - **Beanie:** charcoal #4A4D52, ribbed, with a lighter folded band. Sits high so the brows stay visible.

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Breathing hero round 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: production model sheet, calm and exact
+   IDEA: a minimal-style character lineup that moves, like a rig test pinned beside the storyboard
+   PICTURE: three minimal heroes, live idle animation (breathing, blinking, glancing), expressions and a real-size thumbnail
+   COLOUR and TYPE: paper + ink, rescue red #C9283A as the one accent, night for thumbnails; Anton, Barlow Condensed, Barlow
+   LAYOUT: title band, head-tone switch, three columns that stack under 900px */
+:root{color-scheme:light dark;--bg:light-dark(#EDE6D8,#1b2129);--card:#F6F1E7;--ink:light-dark(#1E1B18,#EDE6D8);--cink:#1E1B18;--mute:light-dark(#5b544c,#b9b2a6);--red:#C9283A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1{font:400 clamp(34px,5vw,52px)/1.05 Anton,Impact,sans-serif;margin:0 0 10px;text-wrap:balance}
+h2{font:400 30px/1.05 Anton,Impact,sans-serif;margin:0}
+.lede{max-width:70ch;margin:0;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px;font:600 15px/1.2 "Barlow Condensed",sans-serif}
+.bar button{font:600 16px/1 "Barlow Condensed",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.bar .mo[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bar button:focus-visible{outline:3px solid #4FB3BF;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.card{background:var(--card);color:var(--cink);border-radius:14px;padding:18px 18px 20px;box-shadow:0 10px 30px -18px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:14px}
+.head{display:flex;align-items:baseline;gap:12px}
+.tag{font:800 15px/1 "Barlow Condensed",sans-serif;background:var(--cink);color:#EDE6D8;border-radius:6px;padding:6px 9px}
+.stage{background:linear-gradient(#DCE3E6 0 78%,#8C8F8E 78%);border-radius:10px;display:grid;place-items:center;padding:10px 8px 0;overflow:hidden}
+.stage svg{width:min(100%,210px);height:auto;display:block}
+.note{margin:0;font-size:15.5px}
+.lbl{font:600 14px/1.2 "Barlow Condensed",sans-serif;color:#5b544c;margin:0 0 6px}
+.faces{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.faces figure{margin:0;text-align:center}
+.faces svg{width:100%;height:auto;background:#EDE6D8;border-radius:8px}
+.faces figcaption,.thumbs span{font:600 13px/1.3 "Barlow Condensed",sans-serif;color:#5b544c}
+.thumbs{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
+.thumbs svg{display:block;border-radius:6px}.t160{width:160px;height:90px}.t320{width:min(100%,300px);height:auto}
+.foot{color:var(--mute);font-size:14px;margin-top:22px;max-width:80ch}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="band">
+<h1>Still Breathing: hero G, round 4</h1>
+<p class="lede">Your pick: G, brick-red jacket (#A63A35), charcoal beanie (#4A4D52). Changes: a bigger head and a smooth, non-puffy parka. Two head sizes are shown next to the round 3 version so you can compare.</p>
+<div class="bar" role="group" aria-label="Animation"><span>Animation:</span><button id="mo" class="mo" aria-pressed="true">Motion on</button></div>
+</header>
+<main class="band" style="padding-top:0">
+<div class="grid" id="grid"></div>
+<p class="foot">Beanie and round head follow the niche look on purpose (owner decision, 2026-11-30). Code-drawn SVG. In Remotion each part (head, eyes, brows, arms, legs) becomes a React component whose position is set per frame, so poses, blinks and walk cycles come from the same parts. Thumbnail text is a placeholder example.</p>
+</main>
+<script>
+{
+const C={ink:'#1E1B18',red:'#A63A35',redD:'#7E2A27',bean:'#4A4D52',navy:'#2B3550',hair:'#2A211C',teal:'#4FB3BF',night:'#2C3A47',metal:'#8A8F96',tan:'#B89B6E'};
+let tone='#FBFAF6';
+const shade=(h,f)=>'#'+[1,3,5].map(i=>Math.round(parseInt(h.substr(i,2),16)*f).toString(16).padStart(2,'0')).join('');
+const S=w=>`stroke="${C.ink}" stroke-width="${w||2.6}" stroke-linejoin="round" stroke-linecap="round"`;
+const V=[
+ {id:'R3',name:'Round 3 (before)',k:'parka',hs:1,note:'The round 3 version for comparison: puffy parka, original head size.'},
+ {id:'G1',name:'Head 1.2×, smooth parka',k:'smooth',hs:1.2,note:'Head 20% bigger. Smooth hooded parka with straight sides, hood resting on the shoulders, zipper and two pocket slits. No quilting.'},
+ {id:'G2',name:'Head 1.35×, smooth parka',k:'smooth',hs:1.35,note:'Head 35% bigger, closer to a chibi proportion. Faces read more clearly in wide shots; the body looks a little younger.'}];
+function face(e,blink){
+ const ey=4,sy=blink?.12:1,ex=10;
+ const B={calm:[-8,-8],worried:[-12,-6],determined:[-4,-10],shock:[-15,-14],smile:[-9,-8]}[e];
+ const eye=x=>e==='shock'?`<g transform="translate(${x} ${ey}) scale(1 ${sy})"><circle r="4.6" fill="#fff" ${S(2)}/><circle r="1.7" fill="${C.ink}"/></g>`:`<ellipse cx="${x}" cy="${ey}" rx="2.9" ry="${(e==='determined'?2:2.9)*sy}" fill="${C.ink}"/>`;
+ const bags=(e==='worried'||e==='calm')?`<path d="M${-ex-3} ${ey+6} q3 2 6 0 M${ex-3} ${ey+6} q3 2 6 0" fill="none" stroke="#9a8f86" stroke-width="1.4"/>`:'';
+ const m={calm:`M-4 18 h8`,worried:`M-5 19 q5 -4 10 0`,determined:`M-5 18 h10`,smile:`M-6 16 q6 5 12 0`}[e];
+ return eye(-ex)+eye(ex)+bags+`<path d="M-4 ${B[0]+ey-6} L-13 ${B[1]+ey-6} M4 ${B[0]+ey-6} L13 ${B[1]+ey-6}" stroke="${C.hair}" stroke-width="3" stroke-linecap="round"/>`+(e==='shock'?`<ellipse cx="0" cy="19" rx="3.2" ry="4.2" fill="${C.ink}"/>`:`<path d="${m}" fill="none" ${S(2.2)}/>`);
+}
+function head(v,e,blink){
+ const hairT=`<path d="M-26 -8 q-6 -2 -4 -10 q4 3 7 1 M26 -8 q6 -2 4 -10 q-4 3 -7 1" fill="#5A3A26" ${S(2)}/>`;
+ const f=`<circle r="28" fill="${tone}" ${S()}/>`;
+ const bean=`<g transform="translate(0 -9)"><path d="M-30 -6 Q-32 -44 0 -46 Q32 -44 30 -6 Z" fill="${C.bean}" ${S()}/><path d="M-12 -40 v26 M0 -44 v30 M12 -40 v26 M-22 -32 v18 M22 -32 v18" stroke="${shade(C.bean,.75)}" stroke-width="2"/><rect x="-32" y="-14" width="64" height="12" rx="6" fill="${shade(C.bean,1.12)}" ${S()}/></g>`;
+ return hairT+f+bean+face(e,blink);
+}
+function bodyParts(v){
+ const parka=v.k!=='field',smooth=v.k==='smooth';
+ const legs=parka?`<rect x="85" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S()}/><rect x="102" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S()}/><path d="M80 336 h22 v30 q0 6 -6 6 h-22 q-6 0 -4 -8Z M98 336 h22 l6 28 q2 8 -4 8 h-22 q-6 0 -6 -6Z" fill="#2E3238" ${S()}/>`
+  :`<path d="M92 242 L90 344 M108 242 L110 344" stroke="${C.ink}" stroke-width="6" stroke-linecap="round"/><path d="M78 340 h20 v14 h-24 q-2 -14 4 -14Z M102 340 h20 q6 0 4 14 h-24Z" fill="${C.ink}"/>`;
+ const coat=smooth?`<path d="M70 134 Q60 104 100 102 Q140 104 130 134 Q100 126 70 134Z" fill="${C.redD}" ${S()}/><path d="M76 124 Q100 116 124 124 Q135 128 137 146 L141 246 Q100 252 59 246 L63 146 Q65 128 76 124Z" fill="${C.red}" ${S()}/><path d="M100 124 V249" ${S(2.4)}/><path d="M72 196 l9 20 M128 196 l-9 20" ${S(2.4)}/><path d="M60 236 Q100 242 140 236" fill="none" stroke="${C.redD}" stroke-width="2"/>`:parka?`<path d="M74 124 Q100 112 126 124 Q140 130 142 150 L146 248 Q100 258 54 248 L58 150 Q60 130 74 124Z" fill="${C.red}" ${S()}/><path d="M100 124 V252" ${S(2.4)}/><path d="M57 180 Q100 188 143 180 M56 216 Q100 224 144 216" fill="none" stroke="${C.redD}" stroke-width="2"/>`
+  :`<path d="M76 124 Q100 116 124 124 Q134 130 136 146 L138 246 L62 246 L64 146 Q66 130 76 124Z" fill="${C.red}" ${S()}/><path d="M100 126 V246" ${S(2.2)}/><rect x="70" y="176" width="22" height="20" rx="3" fill="${C.redD}" ${S(2)}/><rect x="108" y="176" width="22" height="20" rx="3" fill="${C.redD}" ${S(2)}/><rect x="72" y="146" width="16" height="12" rx="2" fill="${C.redD}" ${S(2)}/><path d="M64 222 H136" stroke="${C.redD}" stroke-width="2.5"/>`;
+ const hand=parka?`fill="${C.ink}"`:`fill="${tone}" ${S()}`;
+ const armL=`<g class="armL"><path d="M66 132 Q50 170 52 228" fill="none" stroke="${C.ink}" stroke-width="${smooth?18:parka?22:18}" stroke-linecap="round"/><path d="M66 132 Q50 170 52 228" fill="none" stroke="${C.red}" stroke-width="${smooth?12:parka?16:12}" stroke-linecap="round"/><ellipse cx="52" cy="236" rx="${parka?10:8}" ry="${parka?12:9}" ${hand}/></g>`;
+ const armR=`<g class="armR"><path d="M134 132 Q150 170 148 228" fill="none" stroke="${C.ink}" stroke-width="${smooth?18:parka?22:18}" stroke-linecap="round"/><path d="M134 132 Q150 170 148 228" fill="none" stroke="${C.red}" stroke-width="${smooth?12:parka?16:12}" stroke-linecap="round"/><ellipse cx="148" cy="236" rx="${parka?10:8}" ry="${parka?12:9}" ${hand}/></g>`;
+ const collar=(parka&&!smooth?`<path d="M70 128 Q64 108 100 106 Q136 108 130 128 Q100 120 70 128Z" fill="${C.redD}" ${S()}/>`:``)+`<path d="M92 118 L100 128 L108 118" fill="${tone}" ${S(2)}/>`+(v.k==='scarf'?`<path d="M74 122 Q100 134 126 122 L126 132 Q100 144 74 132Z" fill="#E8DCC2" ${S()}/><path class="tail" d="M112 132 L118 168 L106 170 L104 136Z" fill="#E8DCC2" ${S()}/>`:``);
+ return {legs,coat,armL,armR,collar};
+}
+function figure(v,t){
+ const p=bodyParts(v),br=1+.012*Math.sin(t*1.6),sway=3*Math.sin(t*.45),glance=Math.sin(t*.3)>.85?4:Math.sin(t*.3)<-.85?-4:0;
+ const blink=(t%3.4)<.12;
+ return `<svg viewBox="0 0 200 380" role="img" aria-label="Hero ${v.id}, ${v.name}, idle animation">${p.legs}<g transform="translate(100 250) scale(1 ${br}) translate(-100 -250)">${p.armL}${p.armR}${p.coat}${p.collar}</g><g transform="translate(${100+glance} ${80-(v.hs-1)*30-(br-1)*120}) rotate(${sway}) scale(${v.hs})">${head(v,'calm',blink)}</g></svg>`;
+}
+const faceSvg=(v,e)=>`<svg viewBox="-48 -50 96 96" role="img" aria-label="${v.name} ${e}">${head(v,e,false)}</svg>`;
+function thumb(v,cls){
+ return `<svg class="${cls}" viewBox="0 0 320 180" role="img" aria-label="Thumbnail test for ${v.name}"><rect width="320" height="180" fill="${C.night}"/><circle cx="70" cy="60" r="90" fill="#3b4c5c"/><rect y="134" width="320" height="46" fill="#1f2a35"/><path d="M0 134 Q40 126 80 134 T160 134 T240 134 T320 134" fill="none" stroke="${C.teal}" stroke-width="3"/><path d="M40 180 Q44 132 92 128 Q140 132 144 180Z" fill="${C.red}" ${S()}/><g transform="translate(92 84) scale(1.55)">${head(v,'shock',false)}</g><text x="304" y="74" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="44" fill="#fff" stroke="${C.ink}" stroke-width="6" paint-order="stroke">6 HOURS</text><text x="304" y="114" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="30" fill="${C.red}" stroke="#fff" stroke-width="5" paint-order="stroke">OF AIR</text></svg>`;
+}
+const E=[['calm','Calm'],['worried','Worried'],['determined','Determined'],['shock','Shock'],['smile','Small smile']];
+function render(){
+ document.getElementById('grid').innerHTML=V.map(v=>`<article class="card"><div class="head"><span class="tag">${v.id}</span><h2>${v.name}</h2></div><div class="stage" id="st${v.id}">${figure(v,0)}</div><p class="note">${v.note}</p><div><p class="lbl">Expression range</p><div class="faces">${E.map(([e,n])=>`<figure>${faceSvg(v,e)}<figcaption>${n}</figcaption></figure>`).join('')}</div></div><div><p class="lbl">Thumbnail test</p><div class="thumbs"><div>${thumb(v,'t160')}<span>Real size, 160 px</span></div><div>${thumb(v,'t320')}<span>Enlarged</span></div></div></div></article>`).join('');
+}
+render();
+const rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let on=!rm,t0=performance.now(),raf;
+const mo=document.getElementById('mo');mo.setAttribute('aria-pressed',String(on));mo.textContent=on?'Motion on':'Motion off';
+function loop(now){const t=(now-t0)/1000;V.forEach((v,i)=>{const el=document.getElementById('st'+v.id);if(el)el.innerHTML=figure(v,t+i*1.3)});raf=requestAnimationFrame(loop)}
+if(on)raf=requestAnimationFrame(loop);
+mo.addEventListener('click',()=>{on=!on;mo.setAttribute('aria-pressed',String(on));mo.textContent=on?'Motion on':'Motion off';if(on){raf=requestAnimationFrame(loop)}else{cancelAnimationFrame(raf)}});
+}
+</script></body></html>

@@ -20,7 +20,7 @@ h2{font:400 clamp(24px,3vw,34px)/1.1 Anton,Impact,sans-serif;margin:36px 0 8px}
 .note{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:14px;max-width:80ch}
 .tag{font:13px 'Special Elite',monospace;color:var(--mute);letter-spacing:.04em}
 </style></head><body>
-<header class="band" style="padding-bottom:0"><p class="tag">STILL BREATHING · V1 · APX-01 · PACKAGE BOARD v1</p><h1>They Hunt You by Your Breath</h1>
+<header class="band" style="padding-bottom:0"><p class="tag">STILL BREATHING · V1 · APX-01 · PACKAGE BOARD v2</p><h1>They Hunt You by Your Breath</h1>
 <p class="lede">Three thumbnail angles for YouTube's built-in A/B test: the rule (T1), the number (T2) and the twist (T3). Each is shown at full size, then at real feed sizes next to the title it pairs with.</p></header>
 <main class="band" style="padding-top:0" id="main"></main>
 <div id="raw"></div>
@@ -111,6 +111,7 @@ function fly(x,y,s,r,a){return `<g transform="translate(${x.toFixed(1)} ${y.toFi
 // a swarm: n flies scattered around (cx,cy) with spread, pulled toward a target heading
 function swarm(seed,cx,cy,rx,ry,n,heading,sMin,sMax){const R=rng(seed);let out='';for(let i=0;i<n;i++){const t=R()*Math.PI*2,d=Math.pow(R(),.6);const x=cx+Math.cos(t)*rx*d,y=cy+Math.sin(t)*ry*d;const s=sMin+(sMax-sMin)*R();out+=fly(x,y,s,heading+(R()-.5)*70,.55+.45*(1-d*.6))}return out}
 const T=(x,y,size,fill,stroke,sw,txt,anchor)=>`<text x="${x}" y="${y}" text-anchor="${anchor||'end'}" font-family="Anton,Impact,sans-serif" font-size="${size}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" paint-order="stroke" letter-spacing="1">${txt}</text>`;
+const BOX=(xEnd,y,size,txt,w)=>{const h=size*.83;return `<g transform="rotate(-2 ${xEnd} ${y})"><rect x="${xEnd-w-28}" y="${y-h-20}" width="${w+42}" height="${h+40}" rx="6" fill="${C.red}" stroke="${C.ink}" stroke-width="9"/>${T(xEnd-7,y,size,'#fff',C.ink,10,txt)}</g>`};
 const lung=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M40 20 q-18 4 -18 26 q0 14 12 14 q10 0 10 -12 V20Z M52 20 q18 4 18 26 q0 14 -12 14 q-10 0 -10 -12 V20Z" fill="#4FB3BF" stroke="${C.ink}" stroke-width="3"/></g>`;
 const paperTag=(x,y,w,txt)=>`<g transform="translate(${x} ${y})"><rect width="${w}" height="74" rx="10" fill="#EDE6D8" stroke="${C.ink}" stroke-width="5"/>${lung(0,0,1)}<text x="86" y="50" font-family="Special Elite,monospace" font-size="30" fill="${C.ink}">${txt}</text></g>`;
 const bust=(x,y,sc,e,extra)=>`<g transform="translate(${x} ${y}) scale(${sc}) translate(-100 -110)">${coatF.replace(/<path d="M76 206.*?\/>/,'')}<g transform="translate(100 140) scale(1.04 1.12) translate(-100 -140)">${hoodF}</g>${extra||''}</g>`;
@@ -132,7 +133,7 @@ function t1(w){
  <rect width="1280" height="720" fill="#3b2a20"/><rect width="1280" height="720" fill="url(#lp${id})"/>
  ${win}
  ${bust(330,478,2.5,'hold')}${headAt(330,330,.7,'hold')}
- ${T(1225,185,112,'#fff',C.ink,16,"DON'T")}${T(1225,330,150,C.red,'#fff',14,'EXHALE')}
+ ${T(1225,185,112,'#fff',C.ink,16,"DON'T")}${BOX(1225,335,150,'EXHALE',405)}
  </svg>`;
 }
 
@@ -151,7 +152,7 @@ function t2(w){
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="${w}" height="${w*720/1280}" role="img" aria-label="T2: hero exhales a teal CO2 plume that the swarm follows. Text THEY TRACK THIS, tag CO2 2 LB A DAY"><defs>${sky}${door}${plumeG}${haze}</defs>
  <rect width="1280" height="720" fill="url(#sk${id})"/>${ground}${wall}${sw}${plume}
  ${bust(320,478,2.5,'blow')}${headAt(320,330,.7,'blow')}
- ${T(1235,160,104,'#fff',C.ink,16,'THEY TRACK')}${T(1235,300,150,C.red,'#fff',14,'THIS')}${arrow}
+ ${T(1235,160,104,'#fff',C.ink,16,'THEY TRACK')}${BOX(1235,305,150,'THIS',232)}${arrow}
  ${paperTag(870,612,360,'CO2: 2 LB/DAY')}
  </svg>`;
 }
@@ -175,7 +176,7 @@ function t3(w){
  ${left}${right}
  ${bust(285,488,2.5,'shh')}<g transform="translate(285 340) scale(.7) translate(-515 -505)">${head('front','shh')}</g>${mitt}
  ${divider}
- ${T(1240,500,130,C.red,'#fff',14,'FAKE')}${T(1240,640,130,'#fff',C.ink,16,'BREATH')}
+ ${BOX(1240,500,130,'FAKE',232)}${T(1240,640,130,'#fff',C.ink,16,'BREATH')}
  </svg>`;
 }
 

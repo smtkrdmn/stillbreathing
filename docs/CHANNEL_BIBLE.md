@@ -101,6 +101,17 @@ Lower third, 1–3 words at a time, synced word by word. White text with a 6 px 
 - Warm light (fire, lamps) against a cool world is the default color contrast.
 - A/B test angles, not tweaks: rule vs. crisis vs. number.
 
+### 2.8 Number anchors: every number gets a real-world picture — DECIDED 2026-11-30 (owner, V1 thread)
+
+Every number the viewer hears or sees (distance, height, volume, weight, temperature, time, calories, percentages) is paired with one familiar, real-world comparison a US viewer can picture instantly.
+
+- Spoken: the number, then the picture, in the next line or the same line. "600 cubic feet of air. A small bedroom."
+- On screen: the fact card or the HUD shows the comparison as a tiny icon or a one-word label next to the number.
+- Pick everyday American references: football fields, baseball bases (90 ft), a drag strip (a quarter mile), stories of a building, school buses, bathtubs, two-liter soda bottles, a bag of dog food, a cheeseburger.
+- The comparison must be true within about 10–15%. It goes into the fact log with the number, and the math is shown there.
+- One picture per number, not two. If a number repeats, reuse the same picture (it becomes a callback), or change it only to show the change ("now a closet").
+- Thumbnails are exempt (2–4 words), but a title may use the picture instead of the number when it hits harder.
+
 ## 3. Content pillars and rotation — DECIDED 2026-11-30
 
 | Code | Pillar | What it covers | Example premise shape |

@@ -59,3 +59,7 @@ YouTube thumbnail, 16:9, 1280x720. Flat 2D vector cartoon with thick dark ink ou
 ### No-text versions
 
 Same prompts, but replace the text part with: "Leave the [upper right / lower right / upper left of the right part] area clean for text added later. No text anywhere in the image."
+
+## Production rule carried into later stages (owner, 2026-11-30, channel-wide)
+
+Every number in the story comes with a real-world comparison a US viewer can picture, e.g. "600 cubic feet, about a small bedroom". Applies to the ledger, science anchors and on-screen numbers. Planned examples for V2, to verify in Stage 3: berg height above water 70 ft (about a seven-story building); 22 oz of stove fuel (about a large soda bottle); 3,000 calories (about two fast-food meals).

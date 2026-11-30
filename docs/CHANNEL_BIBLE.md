@@ -1,6 +1,6 @@
 # CHANNEL_BIBLE.md
 
-_Version 0.10 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TBD are not decided yet._
+_Version 1.0 — locked 2026-11-30 in the [CHANNEL] thread. Change only by a new decision recorded here._
 
 ## 1. Identity — DECIDED 2026-11-30
 
@@ -13,9 +13,9 @@ _Version 0.10 — started 2026-11-30 in the [CHANNEL] thread. Sections marked TB
 
 **Naming notes:** the channel name avoids "What If", "Survives" and "Odds" patterns (titles may use "What If", see 2.7).
 
-## 2. Brand — DRAFT (awaiting approval)
+## 2. Brand — DECIDED 2026-11-30
 
-### 2.1 Narrator voice — DECIDED
+### 2.1 Narrator voice
 
 Test sample: 30-second submarine cold open (same text for all three), model eleven_v4.
 
@@ -37,7 +37,7 @@ Test sample: 30-second submarine cold open (same text for all three), model elev
 
 **Budget note:** eleven_v4 costs about 1 credit per character. A 25-minute script (about 4,000 words) is about 22,000 characters, so one video needs about 22,000–25,000 credits including retakes. Weekly videos need roughly 100,000 credits per month.
 
-### 2.2 Protagonist ("you") — DECIDED 2026-11-30 (hero G3)
+### 2.2 Protagonist ("you") — hero G3
 
 Owner decision: a minimal style close to the niche look (beanie, blank round head) is accepted on purpose. Identity comes from the brick-red parka, proportions and details. Approved sheet: `channel/hero/hero_G3_sheet.html`. Full visual spec lives in VISUAL_BIBLE.md.
 
@@ -100,7 +100,7 @@ Lower third, 1–3 words at a time, synced word by word. White text with a 6 px 
 - Warm light (fire, lamps) against a cool world is the default color contrast.
 - A/B test angles, not tweaks: rule vs. crisis vs. number.
 
-## 3. Content pillars and rotation — DRAFT (awaiting approval)
+## 3. Content pillars and rotation — DECIDED 2026-11-30
 
 | Code | Pillar | What it covers | Example premise shape |
 | --- | --- | --- | --- |
@@ -129,11 +129,11 @@ All three keep the shared rules: a countdown number in the first 30 seconds, exa
 
 **Standalone vs. series:** launch with standalone episodes that end on an open loop. Any video that reaches 2× the channel median views in 28 days gets a Chapter 2. Reason: browse and suggested viewers land on random videos, so every episode must work alone at first.
 
-## 4. Channel page — ASSETS READY (awaiting owner approval)
+## 4. Channel page — DECIDED 2026-11-30
 
 Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar_800x800.png`, source `channel/channel-page/channel_page_kit.html`.
 
-- **Avatar:** preferred candidate `channel/channel-page/avatar_v2_code_1024.png` (code-drawn replica of the owner's Nano Banana image, matches hero G3). Earlier G2 version: `avatar_800x800.png`. Final pick pending.
+- **Avatar:** `channel/channel-page/avatar_final_1024.png` (code-drawn G3 avatar, replica of the owner's Nano Banana image). Upload as is; YouTube scales it to 800×800 and crops to a circle.
 - **Banner (2560×1440):** inside the 1546×423 safe area: hero G3 (determined), "STILL BREATHING" in Anton, the line "Impossible situations. Real science. One way out.", "NEW SURVIVAL STORY EVERY FRIDAY" in air teal, and a Breath Ledger HUD panel (air, water, food, day). Outside the safe area (TV only): night sky and four world silhouettes (ice, sea, ash town, desert wreck).
 - **About (first two lines carry the search phrases):**
 

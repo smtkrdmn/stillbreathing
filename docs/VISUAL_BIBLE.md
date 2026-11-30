@@ -1,6 +1,6 @@
 # VISUAL_BIBLE.md
 
-_Version 0.2 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing._
+_Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing._
 
 ## 1. Style
 
@@ -89,5 +89,5 @@ _Version 0.2 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 | --- | --- | --- | --- |
 | CHR-001 | Hero G3: turnaround, idle, 8 expressions | Approved, rig not built | channel/hero/hero_G3_sheet.html |
 | CHR-000 | Hero G2 (superseded) | Archive | channel/hero/hero_G2_sheet.html |
-| BRD-001 | Channel avatar (G3 style, code-drawn) | Preferred candidate | channel/channel-page/avatar_v2_code_1024.png |
-| BRD-002 | Channel banner 2560×1440 (hero G3) | Draft, awaiting approval | channel/channel-page/banner_2560x1440.png |
+| BRD-001 | Channel avatar (G3, code-drawn) | Final | channel/channel-page/avatar_final_1024.png |
+| BRD-002 | Channel banner 2560×1440 (hero G3) | Final | channel/channel-page/banner_2560x1440.png |

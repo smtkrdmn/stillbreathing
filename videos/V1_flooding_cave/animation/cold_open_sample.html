@@ -1,0 +1,190 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@800&family=IBM+Plex+Mono:wght@600&family=Special+Elite&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#000}#st{width:1920px;height:1080px;overflow:hidden}</style></head><body><div id="st"></div><script>
+const C={ink:'#1E1B18',red:'#A63A35',redL:'#B8483F',redD:'#7E2A27',redM:'#8E302C',skin:'#F5F3EE',skinS:'#E4E0D8',bean:'#4D5058',cuff:'#5A5D66',rib:'#3C3F46',hair:'#8A5232',brow:'#7A4A30',navy:'#2B3550',navyD:'#212942',boot:'#2E3238',teal:'#4FB3BF',shirt:'#EFECE5'};
+const S=w=>`stroke="${C.ink}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+const HW=16;let uid=0;
+function face(e,dx,side){
+ const out=[];const L=448+dx,R=632+dx,EY=470;
+ const rot={calm:[0,0,0],worried:[-12,12,-6],determined:[14,-14,4],shock:[0,0,-12],smile:[0,0,-2],squint:[6,-6,8],exhausted:[-9,9,4],focused:[4,-4,6]}[e];
+ const brow=(cx,r)=>`<rect x="${cx-42}" y="${410+rot[2]}" width="84" height="26" rx="13" fill="${C.brow}" ${S(10)} transform="rotate(${r} ${cx} ${423+rot[2]})"/>`;
+ const eyesX=side?[R+40]:[L,R];
+ const bL=side?[]:[[L,rot[0]]];const bR=[[side?R+40:R,rot[1]]];
+ [...bL,...bR].forEach(([x,r])=>out.push(brow(x,r)));
+ eyesX.forEach(x=>{
+  const fx=e==='focused'?x+10:x;
+  if(e==='shock')out.push(`<circle cx="${x}" cy="${EY}" r="30" fill="#fff" ${S(9)}/><circle cx="${x}" cy="${EY}" r="12" fill="${C.ink}"/>`);
+  else if(e==='squint')out.push(`<path d="M${x-26} ${EY+4} q26 -18 52 0" fill="none" ${S(11)}/>`);
+  else if(e==='exhausted')out.push(`<path d="M${x-21} ${EY} a21 21 0 0 0 42 0Z" fill="${C.ink}"/><path d="M${x-28} ${EY-1} h56" ${S(9)}/>`);
+  else if(e==='determined')out.push(`<ellipse cx="${x}" cy="${EY+2}" rx="21" ry="15" fill="${C.ink}"/>`);
+  else out.push(`<circle cx="${fx}" cy="${EY}" r="21" fill="${C.ink}"/>`);
+  if(e!=='shock'&&e!=='squint'){const d=(e==='worried'||e==='exhausted');out.push(`<path d="M${x-30} 500 q30 18 60 0 q-30 8 -60 0Z" fill="${d?'#CFC9BE':'#D9D5CD'}" stroke="${d?'#968f85':'#A9A49B'}" stroke-width="6" stroke-linejoin="round"/>`)}
+ });
+ const mx=side?dx+150:dx;
+ const M={calm:`M${500+mx} 560 h82`,worried:`M${500+mx} 572 q41 -22 82 0`,determined:`M${508+mx} 562 h66`,smile:`M${496+mx} 552 q45 30 90 0`,squint:`M${502+mx} 562 q20 -8 40 0 q20 8 38 0`,exhausted:`M${500+mx} 574 q41 -16 82 0`,focused:`M${530+mx} 560 h56`};
+ if(e==='shock')out.push(`<ellipse cx="${545+mx}" cy="580" rx="20" ry="28" fill="${C.ink}"/>`);
+ else out.push(`<path d="${side?M[e].replace(/h82|h66|h56/,'h40'):M[e]}" fill="none" ${S(e==='determined'?12:10)}/>`);
+ if(!side)out.push(`<ellipse cx="${545+mx}" cy="${e==='shock'?622:590}" rx="20" ry="5" fill="#DAD6CE"/>`);
+ return out.join('');
+}
+function head(view,e){
+ const id='h'+(uid++);
+ const dx={front:0,tq:60,side:0,back:0}[view];
+ const ribOff={front:0,tq:22,side:40,back:0}[view];
+ const ribs=Array.from({length:14},(_,i)=>{const x=258+i*42+ribOff;return `<path d="M${x} 272 Q${x+3} 330 ${x} 388" fill="none" stroke="${C.rib}" stroke-width="6"/>`}).join('');
+ const shade=view==='back'?'':`<g clip-path="url(#s${id})"><ellipse cx="${600+dx}" cy="600" rx="230" ry="190" fill="${C.skinS}" opacity=".4"/><ellipse cx="${480+dx}" cy="460" rx="220" ry="180" fill="${C.skin}"/></g>`;
+ const tuftL=`<path d="M304 388 Q266 398 268 444 Q286 434 292 456 Q302 432 320 448 L326 392Z" fill="${C.hair}" ${S(10)}/>`;
+ const tuftR=`<path d="M726 388 Q764 398 762 444 Q744 434 738 456 Q728 432 710 448 L704 392Z" fill="${C.hair}" ${S(10)}/>`;
+ const hairBack=`<path d="M290 386 Q300 470 330 500 Q360 470 380 510 Q420 480 450 520 Q480 490 515 525 Q550 490 580 520 Q610 480 650 510 Q670 470 700 500 Q730 470 740 386Z" fill="${C.hair}" ${S(10)}/>`;
+ const hairSide=`<path d="M290 386 Q270 420 284 470 Q300 450 310 480 Q330 450 350 470 L360 392Z" fill="${C.hair}" ${S(10)}/>`;
+ let hair='',feat='';
+ if(view==='front'){hair=tuftL+tuftR;feat=face(e,0,false)}
+ if(view==='tq'){hair=tuftL;feat=face(e,dx,false)+`<path d="M738 392 Q752 410 748 436 Q738 428 730 440 L716 394Z" fill="${C.hair}" ${S(10)}/>`}
+ if(view==='side'){hair=hairSide;feat=face(e,40,true)}
+ if(view==='back'){hair=''}
+ return `<defs><clipPath id="s${id}"><ellipse cx="515" cy="505" rx="235" ry="205"/></clipPath><clipPath id="c${id}"><rect x="266" y="266" width="492" height="128" rx="56"/></clipPath></defs>
+ <ellipse cx="515" cy="505" rx="235" ry="205" fill="${C.skin}"/>${shade}${view==='back'?`<g clip-path="url(#s${id})">${hairBack}</g>`:''}<ellipse cx="515" cy="505" rx="235" ry="205" fill="none" ${S(HW)}/>
+ ${hair}
+ <path d="M300 330 Q300 148 506 144 Q712 148 716 330Z" fill="${C.bean}" ${S(HW)}/>
+ ${view==='back'?'':`<path d="${view==='side'?'M680 190 q26 16 36 50':'M640 182 q30 14 44 46'}" fill="none" stroke="#6A6D75" stroke-width="16" stroke-linecap="round"/><circle cx="${view==='side'?668:628}" cy="${view==='side'?206:196}" r="12" fill="#9EA1A8"/>`}
+ <rect x="266" y="266" width="492" height="128" rx="56" fill="${C.cuff}"/><g clip-path="url(#c${id})">${ribs}</g><rect x="266" y="266" width="492" height="128" rx="56" fill="none" ${S(HW)}/>
+ ${feat}`;
+}
+const F=.165,HY=66;
+const H=(x,inner)=>`<g transform="translate(${x} ${HY}) scale(${F}) translate(-515 -505)">${inner}</g>`;
+const arm=(x0,x1,x2,cx)=>`<path d="M${x0} 134 Q${x1} 172 ${x2} 228" fill="none" stroke="${C.ink}" stroke-width="18" stroke-linecap="round"/><path d="M${x0} 134 Q${x1} 172 ${x2} 228" fill="none" stroke="${C.red}" stroke-width="12" stroke-linecap="round"/><ellipse cx="${cx}" cy="236" rx="10" ry="12" fill="${C.ink}"/>`;
+const legsF=`<rect x="85" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S(2.6)}/><rect x="102" y="244" width="13" height="96" rx="4" fill="${C.navy}" ${S(2.6)}/><path d="M80 336 h22 v30 q0 6 -6 6 h-22 q-6 0 -4 -8Z M98 336 h22 l6 28 q2 8 -4 8 h-22 q-6 0 -6 -6Z" fill="${C.boot}" ${S(2.6)}/>`;
+const coatF=`<path d="M76 124 Q100 116 124 124 Q135 128 137 146 L141 246 Q100 252 59 246 L63 146 Q65 128 76 124Z" fill="${C.red}" ${S(2.6)}/><path d="M68 142 Q64 172 64 204" fill="none" stroke="${C.redL}" stroke-width="5" stroke-linecap="round"/><path d="M100 138 V249" ${S(2.4)}/><path d="M76 206 l-3 22 M124 206 l3 22" ${S(2.2)}/><path d="M60 238 Q100 244 140 238" fill="none" stroke="${C.redD}" stroke-width="2"/>`;
+const hoodF=`<path d="M60 140 Q54 108 82 103 L118 103 Q146 108 140 140 Q128 122 112 120 L88 120 Q72 122 60 140Z" fill="${C.redD}" ${S(2.6)}/><path d="M66 128 Q70 112 84 108" fill="none" stroke="#93352F" stroke-width="3.5" stroke-linecap="round"/><path d="M89 117 L100 134 L111 117Z" fill="${C.shirt}" ${S(2.2)}/><path d="M74 124 Q90 120 100 134 L100 140 Q88 130 72 130Z" fill="${C.redM}" ${S(2.2)}/><path d="M126 124 Q110 120 100 134 L100 140 Q112 130 128 130Z" fill="${C.redM}" ${S(2.2)}/>`;
+// ---- new expressions for V1 ----
+const baseFace=face;
+face=function(e,dx,side){
+ if(!['hold','blow','shh'].includes(e))return baseFace(e,dx,side);
+ const L=448,R=632,EY=470,o=[];
+ const rot={hold:[-14,14,-10],blow:[-10,10,-4],shh:[14,-14,4]}[e];
+ const brow=(cx,r)=>`<rect x="${cx-42}" y="${410+rot[2]}" width="84" height="26" rx="13" fill="${C.brow}" ${S(10)} transform="rotate(${r} ${cx} ${423+rot[2]})"/>`;
+ o.push(brow(L,rot[0]),brow(R,rot[1]));
+ [L,R].forEach(x=>{
+  if(e==='hold')o.push(`<circle cx="${x}" cy="${EY}" r="31" fill="#fff" ${S(9)}/><circle cx="${x+(x===L?6:-6)}" cy="${EY+2}" r="12" fill="${C.ink}"/>`);
+  else if(e==='shh')o.push(`<ellipse cx="${x}" cy="${EY+2}" rx="21" ry="15" fill="${C.ink}"/>`);
+  else o.push(`<circle cx="${x}" cy="${EY}" r="21" fill="${C.ink}"/>`);
+  if(e!=='hold')o.push(`<path d="M${x-30} 500 q30 18 60 0 q-30 8 -60 0Z" fill="#CFC9BE" stroke="#968f85" stroke-width="6" stroke-linejoin="round"/>`);
+ });
+ if(e==='hold'){
+  [[300,1],[730,-1]].forEach(([cx,s])=>o.push(`<ellipse cx="${cx}" cy="590" rx="62" ry="66" fill="${C.skin}"/><path d="M${cx} 524 A62 66 0 0 ${s>0?0:1} ${cx} 656" fill="none" ${S(16)}/>`));
+  o.push(`<circle cx="352" cy="572" r="30" fill="#E79C90" opacity=".65"/><circle cx="678" cy="572" r="30" fill="#E79C90" opacity=".65"/>`);
+  o.push(`<path d="M520 598 q12 -6 25 0 q12 6 25 0" fill="none" ${S(12)}/><path d="M506 584 l-8 14 M584 584 l8 14" ${S(7)}/><path d="M728 330 q-16 26 0 36 q16 -10 0 -36Z" fill="#bfe6ee" ${S(6)}/>`);
+ }
+ if(e==='blow')o.push(`<ellipse cx="560" cy="588" rx="18" ry="20" fill="${C.ink}"/>`);
+ if(e==='shh')o.push(`<path d="M508 568 h66" fill="none" ${S(12)}/>`);
+ return o.join('');
+};
+const T=(x,y,size,fill,stroke,sw,txt,anchor)=>`<text x="${x}" y="${y}" text-anchor="${anchor||'end'}" font-family="Anton,Impact,sans-serif" font-size="${size}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" paint-order="stroke" letter-spacing="1">${txt}</text>`;
+const BOX=(xEnd,y,size,txt,w)=>{const h=size*.83;return `<g transform="rotate(-2 ${xEnd} ${y})"><rect x="${xEnd-w-28}" y="${y-h-20}" width="${w+42}" height="${h+40}" rx="6" fill="${C.red}" stroke="${C.ink}" stroke-width="9"/>${T(xEnd-7,y,size,'#fff',C.ink,10,txt)}</g>`};
+const lung=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M40 20 q-18 4 -18 26 q0 14 12 14 q10 0 10 -12 V20Z M52 20 q18 4 18 26 q0 14 -12 14 q-10 0 -10 -12 V20Z" fill="#4FB3BF" stroke="${C.ink}" stroke-width="3"/></g>`;
+const paperTag=(x,y,w,txt)=>`<g transform="translate(${x} ${y})"><rect width="${w}" height="74" rx="10" fill="#EDE6D8" stroke="${C.ink}" stroke-width="5"/>${lung(0,0,1)}<text x="86" y="50" font-family="Special Elite,monospace" font-size="30" fill="${C.ink}">${txt}</text></g>`;
+const bust=(x,y,sc,e,extra)=>`<g transform="translate(${x} ${y}) scale(${sc}) translate(-100 -110)">${coatF.replace(/<path d="M76 206.*?\/>/,'')}<g transform="translate(100 140) scale(1.04 1.12) translate(-100 -140)">${hoodF}</g>${extra||''}</g>`;
+const headAt=(x,y,sc,e)=>`<g transform="translate(${x} ${y}) scale(${sc}) translate(-515 -505)">${head('front',e)}</g>`;
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+const bub=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="#bff1f6" stroke-width="${Math.max(2,r/3)}" opacity=".85"/>`;
+const waveLine=(y,col,sw)=>`<path d="M0 ${y} `+Array.from({length:17},()=>'q40 -12 80 0').join(' ').replace(/q40 -12 80 0/g,(m,i)=>i?'t80 0':m)+`" fill="none" stroke="${col}" stroke-width="${sw}"/>`;
+const strata=(seed,n)=>{const R=rng(seed);let o='';for(let i=0;i<n;i++){const x=R()*1280,y=R()*720,l=60+R()*160;o+=`<path d="M${x.toFixed(0)} ${y.toFixed(0)} q${(l/2).toFixed(0)} ${(R()*16-8).toFixed(0)} ${l.toFixed(0)} 0" fill="none" stroke="#1e1a17" stroke-width="5" stroke-linecap="round" opacity=".55"/>`}return o};
+
+function front(e,b){b=b||0;return `${legsF}<g transform="translate(100 250) scale(1 ${1+b}) translate(-100 -250)">${arm(66,50,52,52)}${arm(134,150,148,148)}${coatF}<rect x="93" y="88" width="14" height="32" rx="5" fill="${C.skin}" ${S(2.6)}/><g transform="translate(100 140) scale(1.04 1.12) translate(-100 -140)">${hoodF}</g></g>${H(100,head('front',e))}`}
+
+const LINES=["The water climbs one story every ten minutes.","You are a quarter mile from daylight.","A drag strip of dark rock, end to end.","And the only way out just went under.","So you do the strangest thing a drowning person can do.","You climb into a dead end.","Because water can't fill a room if the air can't leave.","That's the plan.","It has one flaw.","You still have to breathe."];
+const KEY=["ONE STORY","QUARTER MILE","DRAG STRIP","UNDER","STRANGEST","DEAD END","AIR","PLAN","FLAW","BREATHE"];
+const TOTAL=24.48,GAP=.38;
+const wc=LINES.map(l=>l.split(' ').length);const W=wc.reduce((a,b)=>a+b,0);const per=(TOTAL-GAP*LINES.length)/W;
+let acc=.15;const SEG=LINES.map((l,i)=>{const s=acc,d=wc[i]*per;acc+=d+GAP;return {s,e:s+d,end:i<LINES.length-1?acc:TOTAL+1.5}});
+const DUR=TOTAL+1.5;
+const ease=x=>x<0?0:x>1?1:x*x*(3-2*x);
+const lerp=(a,b,x)=>a+(b-a)*x;
+// ---------- cave cross-section geometry (1920 wide world, can be panned) ----------
+function caveXsec(t,water,heroPos,opts){opts=opts||{};
+ const voidP='M60 620 L380 620 Q420 600 470 640 L560 700 Q640 760 760 760 Q880 760 950 700 L1040 640 Q1120 600 1250 610 L1400 600 Q1470 560 1480 420 Q1500 200 1640 150 Q1800 120 1850 300 Q1880 480 1860 640 Q1840 720 1700 730 L1500 720 Q1450 700 1400 690 L1250 680 L60 690Z';
+ const wy=water; // water surface y
+ const stal=Array.from({length:22},(_,i)=>`<path d="M${60+i*85} 0 l24 0 l-12 ${30+(i*29)%50}Z" fill="#2a2622"/>`).join('');
+ return `<defs><clipPath id="cv"><path d="${voidP}"/></clipPath><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b7b86"/><stop offset="1" stop-color="#0d2c33"/></linearGradient><radialGradient id="dl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff6d8"/><stop offset=".5" stop-color="#ffe3a3" stop-opacity=".6"/><stop offset="1" stop-color="#ffe3a3" stop-opacity="0"/></radialGradient></defs>
+ <rect width="1920" height="1080" fill="#3a332d"/>${strata(7,70)}
+ <rect width="1920" height="150" fill="#5c7a8a"/><path d="M0 150 Q300 110 600 140 Q900 170 1200 130 Q1500 100 1920 140 V200 H0Z" fill="#4a5a3a"/><path d="M0 150 Q300 110 600 140 Q900 170 1200 130 Q1500 100 1920 140" fill="none" stroke="${C.ink}" stroke-width="6"/>
+ <ellipse cx="60" cy="650" rx="140" ry="110" fill="url(#dl)"/>
+ <path d="${voidP}" fill="#1d252c"/><g clip-path="url(#cv)"><rect y="${wy}" width="1920" height="${1080-wy}" fill="url(#wg)" opacity=".92"/>${waveLine(wy,'#7fd3dc',6).replace('M0','M0').replace(/q40 -12 80 0/,'q40 -10 80 0')}</g>
+ <path d="${voidP}" fill="none" stroke="${C.ink}" stroke-width="9"/>
+ <rect x="40" y="600" width="18" height="96" fill="#555" stroke="${C.ink}" stroke-width="4"/>
+ ${opts.labels?`<g font-family="Special Elite" font-size="30" fill="#EDE6D8"><text x="80" y="580">GATE</text><text x="640" y="830">THE DIP</text><text x="1560" y="110" fill="#EDE6D8">THE BELL</text></g>`:''}
+ <path d="M1500 470 Q1560 440 1640 460 L1650 490 Q1560 480 1500 500Z" fill="#2a2622" stroke="${C.ink}" stroke-width="6"/>${[[1690,640,60],[1600,610,50],[1520,560,45],[1640,560,40]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.7}" fill="#4a4038" stroke="${C.ink}" stroke-width="6"/>`).join('')}${heroPos?`<g transform="translate(${heroPos[0]} ${heroPos[1]}) scale(.32)">${front('worried')}</g>`:''}`;
+}
+// ---------- HUD ----------
+function hud(t,opt){
+ const clk=opt.clock;let o='';
+ if(clk!=null){const m=Math.floor(clk),s=Math.floor((clk-m)*60);o+=`<g transform="translate(48 40)"><rect width="330" height="80" rx="10" fill="#EDE6D8" stroke="${C.ink}" stroke-width="5"/><path d="M28 24 h30 l-15 18 l15 18 h-30 l15 -18Z" fill="#4FB3BF" stroke="${C.ink}" stroke-width="3"/><text x="82" y="54" font-family="IBM Plex Mono" font-weight="600" font-size="34" fill="${C.ink}">FLOOD +${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}</text></g>`}
+ if(opt.co2!=null){const a=ease(opt.co2a);o+=`<g transform="translate(398 40)" opacity="${a}"><rect width="300" height="80" rx="10" fill="#EDE6D8" stroke="${C.ink}" stroke-width="5"/>${lung(4,8,1)}<text x="92" y="54" font-family="IBM Plex Mono" font-weight="600" font-size="34" fill="${C.ink}">CO2 ${opt.co2}</text></g>`}
+ return o;
+}
+// ---------- captions ----------
+function caption(t){
+ for(let i=0;i<SEG.length;i++){const g=SEG[i];if(t>=g.s&&t<g.end){
+  const words=LINES[i].toUpperCase().replace(/[.,]/g,'').split(' ');
+  const chunks=[];for(let j=0;j<words.length;){const n=words.length-j>4?3:(words.length-j<=3?words.length-j:2);chunks.push(words.slice(j,j+n));j+=n}
+  const cd=(g.e-g.s)/chunks.length;let k=Math.min(chunks.length-1,Math.floor((t-g.s)/cd));if(t>g.e)k=chunks.length-1;
+  const ch=chunks[k].join(' ');const key=KEY[i];
+  const hot=key.split(' ').some(w=>chunks[k].includes(w));
+  const pop=1+.06*(1-ease((t-g.s-k*cd)/.12));
+  return `<g transform="translate(960 950) scale(${pop})"><text x="0" y="0" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="92" fill="${hot?C.red:'#fff'}" stroke="${C.ink}" stroke-width="12" paint-order="stroke" letter-spacing="2">${ch}</text></g>`;}}
+ return '';
+}
+const factTag=(x,y,txt,src,a)=>`<g transform="translate(${x} ${y+ (1-a)*40})" opacity="${a}"><rect width="${txt.length*26+60}" height="${src?120:84}" rx="10" fill="#EDE6D8" stroke="${C.ink}" stroke-width="5"/><text x="30" y="56" font-family="Anton" font-size="46" fill="${C.ink}">${txt}</text>${src?`<text x="30" y="100" font-family="Special Elite" font-size="24" fill="#5b544c">${src}</text>`:''}</g>`;
+function shot(i,t){const g=SEG[i];return Math.max(0,t-g.s)}
+// ---------- shots ----------
+function frame(t){
+ let idx=SEG.findIndex(g=>t<g.end);if(idx<0)idx=SEG.length-1;const lt=shot(idx,t),sd=SEG[idx].end-SEG[idx].s,p=Math.min(1,lt/sd);
+ let svg='',hudO={clock:28+t*.35},cam=`translate(960 540) scale(${1+.03*p}) translate(-960 -540)`;
+ const shake=(a)=>`translate(${Math.sin(t*53)*a} ${Math.cos(t*47)*a})`;
+ if(idx===0){ // XSEC water rising
+   const wy=lerp(700,540,p);svg=caveXsec(t,wy,[1560,352],{labels:true});
+   svg+=`<g opacity="${ease((lt-.6)/.4)}"><path d="M1780 ${wy} V${wy-100}" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M1760 ${wy-80} l20 -26 l20 26" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/></g>`;
+   svg+=factTag(1240,820,'1 STORY / 10 MIN',null,ease((lt-1)/.4));
+ } else if(idx===1){ // pan from Bell to gate
+   const wy=560;const px=lerp(-700,500,ease(p));svg=`<g transform="translate(${px} 0) scale(1.4) translate(0 -160)">${caveXsec(t,wy,[1560,352],{labels:true})}</g>`;
+   svg+=factTag(1350,820,'¼ MILE TO DAYLIGHT',null,ease((lt-.5)/.4));
+ } else if(idx===2){ // drag strip map
+   const len=ease(p*1.3);svg=`<rect width="1920" height="1080" fill="#2C3A47"/><g transform="translate(0 0)"><rect x="160" y="470" width="1600" height="140" fill="#1d252c" stroke="${C.ink}" stroke-width="8"/><path d="M160 540 H${160+1600*len}" stroke="#F2C230" stroke-width="10" stroke-dasharray="40 30"/>
+   <g transform="translate(1700 360)"><rect x="0" y="0" width="12" height="250" fill="${C.ink}"/>${Array.from({length:4},(_,r)=>Array.from({length:4},(_,c)=>`<rect x="${12+c*24}" y="${r*24}" width="24" height="24" fill="${(r+c)%2?'#fff':C.ink}"/>`).join('')).join('')}</g>
+   <g transform="translate(120 330)">${[0,1,2].map(k=>`<circle cx="40" cy="${k*46}" r="18" fill="${p>k*.15?'#F2C230':'#555'}" stroke="${C.ink}" stroke-width="4"/>`).join('')}</g>
+   <text x="960" y="420" text-anchor="middle" font-family="Anton" font-size="84" fill="#fff" stroke="${C.ink}" stroke-width="12" paint-order="stroke">A DRAG STRIP</text>
+   <text x="960" y="700" text-anchor="middle" font-family="Special Elite" font-size="44" fill="#EDE6D8">1,320 FT · UNDER ROCK</text></g>`;
+ } else if(idx===3){ // the dip floods
+   const wy=lerp(900,470,ease(p*1.1));svg=`<rect width="1920" height="1080" fill="#3a332d"/>${strata(3,40)}<path d="M0 300 Q500 300 760 470 Q960 560 1160 470 Q1420 300 1920 300 V820 Q1420 820 1160 900 Q960 960 760 900 Q500 820 0 820Z" fill="#1d252c" stroke="${C.ink}" stroke-width="9"/>
+   <clipPath id="dp"><path d="M0 300 Q500 300 760 470 Q960 560 1160 470 Q1420 300 1920 300 V820 Q1420 820 1160 900 Q960 960 760 900 Q500 820 0 820Z"/></clipPath><g clip-path="url(#dp)"><rect y="${wy}" width="1920" height="1080" fill="#2b7b86" opacity=".9"/>${waveLine(wy,'#7fd3dc',7)}${[300,700,1100,1500].map((x,k)=>bub(x+Math.sin(t*3+k)*20,wy+60+((t*120+k*70)%200),8+k*2)).join('')}</g>`;
+   if(p>.85)svg+=`<text x="960" y="200" text-anchor="middle" font-family="Anton" font-size="70" fill="#F2C230" stroke="${C.ink}" stroke-width="10" paint-order="stroke" opacity="${ease((p-.85)/.1)}">SEALED</text>`;
+   cam=`${shake(p>.8?6:2)}`;
+ } else if(idx===4){ // MED hero in water, torch
+   const WL=640;svg=`<rect width="1920" height="1080" fill="#1d252c"/><ellipse cx="1050" cy="560" rx="1050" ry="450" fill="#26313a"/>
+   <path d="M760 600 L1920 ${300+Math.sin(t*1.5)*120} L1920 ${700+Math.sin(t*1.5)*120}Z" fill="#ffd98a" opacity=".22"/>
+   <g transform="translate(600 ${WL-90+Math.sin(t*2)*6}) scale(3.3) translate(-100 -110)">${coatF}<g transform="translate(100 140) scale(1.04 1.12) translate(-100 -140)">${hoodF}</g></g>
+   <rect y="${WL}" width="1920" height="${1080-WL}" fill="#2b7b86" opacity=".9"/>${waveLine(WL+Math.sin(t*2)*4,'#7fd3dc',8)}
+   ${headAt(600,380+Math.sin(t*2)*6,.95,'worried')}`;
+ } else if(idx===5){ // climb in XSEC zoom on bell
+   const wy=lerp(700,560,p);const hy=lerp(560,352,ease(p));svg=`<g transform="translate(-1700 -150) scale(1.9)">${caveXsec(t,wy,[lerp(1700,1580,ease(p)),hy],{})}</g>`;
+   svg+=`<path d="M1700 ${lerp(900,700,p)} Q1500 600 1300 ${lerp(500,330,p)}" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="6 22" stroke-linecap="round" opacity=".7"/>`;
+ } else if(idx===6){ // inverted glass diagram
+   const gy=lerp(60,360,ease(p*1.6));const inner=Math.min(gy+300,lerp(600,600,1));svg=`<rect width="1920" height="1080" fill="#EDE6D8"/>
+   <rect x="560" y="420" width="800" height="380" fill="#4FB3BF" opacity=".55" stroke="${C.ink}" stroke-width="8"/>${waveLine(520,C.ink,4).replace(/M0 520/,'M0 520').replace('stroke-width="4"','stroke-width="0"')}
+   <g transform="translate(0 ${gy-150})"><path d="M800 150 h320 l-20 320 h-280Z" fill="#fff" fill-opacity=".5" stroke="${C.ink}" stroke-width="8"/>${false?`<rect x="822" y="${150+ (520-gy+150)+370}" width="276" height="${Math.max(0,gy-520)*.35}" fill="#4FB3BF" opacity=".7"/>`:''}<text x="960" y="300" text-anchor="middle" font-family="Anton" font-size="64" fill="${C.ink}">AIR</text></g>
+   <text x="960" y="110" text-anchor="middle" font-family="Anton" font-size="70" fill="${C.ink}">THE AIR CAN'T LEAVE</text>
+   <text x="960" y="1020" text-anchor="middle" font-family="Special Elite" font-size="34" fill="#5b544c">SAME SHAPE AS THE BELL · AIR BELL</text>`;
+ } else { // 7,8,9 CU hero
+   const e=idx===7?'determined':idx===8?'worried':'worried';const z=idx===9?1.15:1.05;
+   svg=`<rect width="1920" height="1080" fill="#1d252c"/><radialGradient id="lp" cx="30%" cy="35%" r="60%"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".55"/><stop offset="1" stop-color="#1d252c" stop-opacity="0"/></radialGradient><rect width="1920" height="1080" fill="url(#lp)"/>
+   <path d="M0 0 H1920 V160 Q1500 260 960 200 Q400 140 0 230Z" fill="#2a2622" stroke="${C.ink}" stroke-width="8"/>
+   <g transform="translate(960 600) scale(${z+.04*p}) translate(-960 -600)"><g transform="translate(760 820) scale(3.6) translate(-100 -110)">${coatF}<g transform="translate(100 140) scale(1.04 1.12) translate(-100 -140)">${hoodF}</g></g>${headAt(760,560,1.05,e)}</g>`;
+   if(idx===9){const pf=ease((lt-.3)/1.2);svg+=`<g opacity="${pf*(1-ease((lt-2.6)/.8))}"><circle cx="${1000+pf*160}" cy="${720-pf*460}" r="${40+pf*110}" fill="#4FB3BF" opacity=".45"/><circle cx="${1080+pf*220}" cy="${700-pf*560}" r="${26+pf*70}" fill="#4FB3BF" opacity=".4"/><circle cx="${950+pf*80}" cy="${740-pf*300}" r="${20+pf*40}" fill="#bff1f6" opacity=".4"/></g>`;
+     hudO.co2='0.04%';hudO.co2a=(lt-.2)/.3;}
+   if(idx===8) cam=`translate(960 540) scale(${1.05+.05*ease(p)}) translate(-960 -540)`;
+ }
+ const end=t>TOTAL+.2?`<rect width="1920" height="1080" fill="#000" opacity="${ease((t-TOTAL-.2)/1)}"/>`:'';
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"><g transform="${cam}">${svg}</g>${hud(t,hudO)}${caption(t)}${end}</svg>`;
+}
+window.DUR=DUR;window.render=t=>{document.getElementById('st').innerHTML=frame(t)};render(0);
+</script></body></html>

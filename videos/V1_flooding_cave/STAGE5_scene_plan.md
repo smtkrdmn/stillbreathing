@@ -49,7 +49,7 @@ Known limits of this pass (filled in Stage 7, when the rig exists): character `p
 | --- | --- | --- |
 | CHR-002 | **Pilot** the dog: rig (sit, trot, scramble, curl up, whine/point nose, shake, on-shoulders), muddy variant | SVG rig |
 | CHR-003 | **Reyes** the diver: wetsuit, mask, regulator, tank, dive light, knife; blanket variant | SVG rig |
-| CHR-001b | Hero poses: crawl, climb, strip/wrap in foil, swim hand-over-hand, write on clipboard; wet-hair/no-beanie? (keep beanie) | rig poses |
+| CHR-001b | Hero poses: crawl, climb, strip/wrap in foil, swim hand-over-hand, write on clipboard (beanie stays on, wet variant) | rig poses |
 | SET-001 | Cave master cross-section, 5 zones, animated waterline layer | layered SVG |
 | SET-002 | Gate exterior (hillside, steel gate, clipboard on a nail, gravel, farm road), day | layered SVG |
 | SET-003 | Stream Walk passage with creek (clear/brown states) | layered SVG |

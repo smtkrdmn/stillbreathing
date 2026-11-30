@@ -1,6 +1,6 @@
 # V1 — The Flooding Cave · Stage 1: World design
 
-_2026-11-30. Status: **approved by owner 2026-11-30** with one addition: every number gets a real-world picture (section 13, CHANNEL_BIBLE 2.8). Package approved: launch A + T1 ("Could You Survive a Cave That Floods in 40 Minutes?" + THE EXIT IS / UNDERWATER); A/B combos B + T2, C + T3. Format: Decision Chain, target 22–26 min (~3,800–4,400 words). Numbers marked (v) get a full source check in Stage 3._
+_2026-11-30. Status: **approved by owner 2026-11-30** with one addition: every number gets a real-world picture (section 13, CHANNEL_BIBLE 2.8). Package approved: launch A + T1 ("Could You Survive a Cave That Floods in 40 Minutes?" + THE EXIT IS / UNDERWATER); A/B combos B + T2, C + T3. Format: Decision Chain, target 22–26 min (~3,800–4,400 words). All numbers checked in STAGE3_fact_log.md._
 
 ## 1. Logline and twist
 
@@ -24,26 +24,26 @@ Waterline rule: every shot of the cross-section shows the flood level across all
 
 - 10:12 time in. 11:31 the creek turns brown and starts to rise: **flood clock 40:00**.
 - The Dip seals at about minute 18. The Bell's ledge is reached at about minute 40, and the water stops, held by trapped air.
-- Then hour stamps: HOUR 3, HOUR 6 (the diver), HOUR 13, HOUR 21, HOUR 28 (the dive). Out the next afternoon.
+- Then hour stamps: HOUR 3, HOUR 6 (the diver), HOUR 17 (the crack), HOUR 20 (the tank), HOUR 28 (the dive). Out the next afternoon.
 - Runtime split: flood race 0:00–5:00, the Bell 5:00–20:00, the exit 20:00–end.
 
 ## 4. The Breath Ledger (HUD)
 
 | Slot | Start | Rate / rule |
 | --- | --- | --- |
-| 1. **CO2** in the Bell (lung gauge) | 0.04% (normal air) | +0.15% per hour with you and the dog; +0.28% per hour once the diver arrives (v). Headache at about 3%, real danger at about 5% (v) |
+| 1. **CO2** in the Bell (lung gauge) | 0.04% (normal air) | about +0.12% per hour with you and the dog; about +0.21% per hour once the diver arrives. Danger line 4% (NIOSH: immediately dangerous to life) |
 | 2. Air in the Bell | about 600 cubic feet (a small bedroom) | fixed until you open the crack |
 | 3. Light | 2 headlamps, 10 h each on low | 1 lamp at a time; lantern mode burns 2× |
-| 4. Body heat | water 56°F (v), you are soaked to the chest | 1 emergency blanket; shivering costs energy |
+| 4. Body heat | water 56°F, you are soaked to the chest | 1 emergency blanket; shivering costs energy |
 | 5. Food | 2 bars, 400 calories | shared with nobody, until the diver |
 | 6. Sump length | 0 ft → 300 ft at peak | shrinks as the flood drains: 300 → 180 → 90 ft by HOUR 28 (story numbers, tied to the water level shown) |
 
-Arithmetic check for CO2 (story model, to verify in Stage 3): a resting adult breathes out about 0.7 cubic feet of CO2 an hour (~20 liters) (v); a 40-lb dog about a third of that. 600 ft³ × 3% = 18 ft³ of CO2. You + dog alone: ~19 hours to 3%. With the diver from HOUR 6: 3% at about HOUR 13, 5% at about HOUR 21. That is the countdown that forces the dive.
+Arithmetic check for CO2 (updated after Stage 3): a resting adult breathes out about 15 liters (0.53 ft³) of CO2 an hour; Pilot ~0.2 ft³ (story estimate, never spoken). 600 ft³ × 4% = 24 ft³. You + dog alone: ~33 hours to 4%. With the diver from HOUR 6: ~3% at HOUR 17 (the crack), 4% at about HOUR 22 if sealed. That is the countdown that forces the dive.
 
 ## 5. The one rule and the forgotten thing
 
 - **One rule: never let go of the line.** You lay a guideline from the Breakdown Hall tie-off on the way in, as every careful caver does. Planted in the first minute. **Finale test:** halfway through the sump, the line is snapped. You must let go of the rule to live, and swim the last stretch on memory: the bottom rises, the ceiling goes up, follow the rising floor.
-- **Forgotten thing: the sky is blue.** You checked the forecast for the cave's town, not for the hills 10 miles north that drain into it (v: karst recharge). The storm never touches you. Its water does. It starts the 40-minute clock.
+- **Forgotten thing: the sky is blue.** You checked the forecast for the town, not for the sinkhole-dotted ridge a mile north that drains into the cave. Rain in a sinkhole can reach a cave stream in under an hour (MDC). The storm never touches you. Its water does. It starts the 40-minute clock.
 
 ## 6. Characters
 
@@ -104,28 +104,28 @@ Rise rate is a story number to check against the 40-minute clock and the 40-ft d
 
 ## 13. Number → real-world picture (CHANNEL_BIBLE 2.8)
 
-Every number in this video is spoken with its picture. Same number, same picture (callback). (v) = verify in Stage 3 with the math in the fact log.
+Every number in this video is spoken with its picture. Same number, same picture (callback). Sources and math: STAGE3_fact_log.md section B.
 
 | Number | Picture (spoken / on the fact card) | Math check |
 | --- | --- | --- |
-| A quarter mile to the Bell (1,320 ft) | A drag strip. "A drag race, end to end, underground." | A drag strip is a quarter mile (v) |
+| A quarter mile to the Bell (1,320 ft) | A drag strip. "A drag race, end to end, underground." | A drag strip is a quarter mile |
 | 550 ft to the Dip | A football field and a half | 1.5 × 360 ft = 540 ft |
 | The Dip: 300 ft long | One football field, goal line to goal line | 300 ft exactly |
 | The Dip: 3 ft high at the bottom | Kitchen-counter height | Counters are about 36 in |
 | The Dip drops 15 ft | A story and a half | ~10 ft per story |
 | The Bell's dome: 40 ft up | A four-story building | 4 × 10 ft |
-| Water rises 1 ft every 4 min | A bathtub's depth every five minutes | Tub ~14–15 in deep (v) |
-| Storm 10 miles north | 15 minutes on the highway | 10 mi at 40 mph = 15 min |
+| Water rises 1 ft every 4 min | A bathtub's depth every five minutes | Tub ~14–15 in deep |
+| Storm a mile north, over the sinkhole ridge | Out of sight behind the ridge | story fact |
 | 600 cubic feet of air | A small bedroom | 9 × 8.5 × 8 ft ≈ 610 ft³ |
-| You breathe out ~0.7 ft³ (20 L) of CO2 an hour | Ten 2-liter soda bottles an hour | 20 L / 2 L = 10 (v) |
-| Danger line: 18 ft³ of CO2 (3%) | A big chest freezer full | Chest freezers ~15–20 ft³ |
-| 3% CO2 | 75 times the air outside | 3 / 0.04 = 75 |
-| 56°F water | 25 degrees colder than a swimming pool | Pools ~80°F (v) |
+| You breathe out ~15 L of CO2 an hour | Eight 2-liter soda bottles an hour | 15 / 2 = 7.5 |
+| Danger line: 24 ft³ of CO2 (4%) | A big chest freezer full | 600 × 0.04 = 24 ft³ |
+| 4% CO2 | 100 times the air outside | 4 / 0.04 = 100 |
+| 56°F water | 25 degrees colder than a swimming pool | Pools ~80°F |
 | Pilot: 40 lb | A big bag of dog food | 40-lb bags are standard |
 | 2 headlamps × 10 h | One workday each | 10 h |
-| Food: 400 calories | Less than two candy bars | ~250 cal per bar (v) |
+| Food: 400 calories | Less than two candy bars | ~250 cal per bar |
 | HOUR 21 / HOUR 28 | Stamps only (time is its own picture) | — |
-| Sump 300 → 180 → 90 ft | Football field → home plate to second base the long way → home plate to first base | 90 ft between bases (v) |
+| Sump 300 → 180 → 90 ft | Football field → home plate to second base the long way → home plate to first base | 90 ft between bases |
 | Ledge after the water rises 2 ft | The size of a door | ~3 × 7 ft |
 
 Sump payoff: "Ninety feet. Home plate to first base. On one breath." This line is the T3 thumbnail made spoken.

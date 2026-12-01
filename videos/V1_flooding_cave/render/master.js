@@ -6,7 +6,7 @@ function placeholder(i,t,lt,d){const s=TL[i];return {b:`<rect width="1920" heigh
 function frame(t){let i=TL.findIndex(s=>t<s.start+s.dur);if(i<0)i=TL.length-1;const lt=t-TL[i].start,d=TL[i].dur;
  const r=SCN[i]?SCN[i](t,lt,d):placeholder(i,t,lt,d);let cap=caption(i,lt);
  if(r.full){return r.full.replace(/<\/svg>$/,cap+'</svg>')}
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"><defs>${DEFS(t)}${VIG(.5,.5,.55)}</defs><rect width="1920" height="1080" fill="#0f1316"/>${r.b}${r.noOver?'':OVER(t,1)}${cap}${t<.3?`<rect width="1920" height="1080" fill="#000" opacity="${1-t/.3}"/>`:''}</svg>`;
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"><defs>${DEFS(t)}${VIG(.5,.5,.55)}</defs><rect width="1920" height="1080" fill="#0f1316"/>${r.b}${r.noOver?'':OVER(t,1)}${r.noHud?'':HUD(i,lt)}${cap}${t<.3?`<rect width="1920" height="1080" fill="#000" opacity="${1-t/.3}"/>`:''}</svg>`;
 }
 const DUR=TL[TL.length-1].start+TL[TL.length-1].dur;
 window.DUR=DUR;window.render=t=>{document.getElementById('st').innerHTML=frame(t)};render(0);

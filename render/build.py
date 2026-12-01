@@ -19,7 +19,8 @@ def autocap(s):
 tl = []; t = 0.0
 for s in S:
     tl.append({'id': s['id'], 'beat': s['beat'], 'shot': s['shot'], 'set': s['set'], 'start': round(t, 3), 'dur': s['duration_sec'],
-               'speech': s['audio']['speech'], 'narration': s['narration'], 'cap': autocap(s)})
+               'speech': s['audio']['speech'], 'narration': s['narration'], 'cap': autocap(s),
+               'hud': s.get('hud', {})})
     t += s['duration_sec']
 R = f'{vid}/render'
 order = [l.strip() for l in open(f'{R}/ORDER') if l.strip() and not l.startswith('#')]

@@ -10,7 +10,7 @@ on:
         default: "videos/V1_flooding_cave"
       chunk_sec:
         description: "Seconds per parallel chunk"
-        default: "60"
+        default: "30"
       crf:
         description: "x264 CRF (lower = better, bigger)"
         default: "20"
@@ -43,7 +43,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           MSG: ${{ github.event.head_commit.message }}
         run: |
-          VIDEO="${{ inputs.video || 'videos/V1_flooding_cave' }}"; CHUNK="${{ inputs.chunk_sec || '60' }}"; CRF="${{ inputs.crf || '20' }}"; MAXS="${{ inputs.max_sec || '0' }}"
+          VIDEO="${{ inputs.video || 'videos/V1_flooding_cave' }}"; CHUNK="${{ inputs.chunk_sec || '30' }}"; CRF="${{ inputs.crf || '20' }}"; MAXS="${{ inputs.max_sec || '0' }}"
           if [ "${{ github.event_name }}" = "push" ]; then MAXS=$(python3 -c "import os,re;m=re.search(r'\[render\s*(\d+)?\]',os.environ['MSG']);print(m.group(1) or 0)"); fi
           echo "video=$VIDEO" >> "$GITHUB_OUTPUT"; echo "crf=$CRF" >> "$GITHUB_OUTPUT"
           out=$(python3 render/build.py "$VIDEO")

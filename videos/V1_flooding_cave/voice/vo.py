@@ -16,7 +16,7 @@ timing=[]
 for bi,(bname,sc) in enumerate(beats):
     parts=[]; t=0.0; sr=24000
     for j,s in enumerate(sc):
-        a,sr=k.create(s['tts_text'],voice='am_michael',speed=1.0,lang='en-us')
+        a,sr=k.create(s['tts_text'],voice='am_michael',speed=0.93,lang='en-us')
         # trim leading/trailing near-silence
         nz=np.where(np.abs(a)>0.004)[0]
         a=a[max(0,nz[0]-240):min(len(a),nz[-1]+1200)] if len(nz) else a

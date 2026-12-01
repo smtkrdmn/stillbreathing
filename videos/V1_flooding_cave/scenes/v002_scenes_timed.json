@@ -9,11 +9,11 @@
  "voice": {
   "engine": "Kokoro-82M (kokoro-onnx v1.0, Apache-2.0)",
   "voice": "am_michael",
-  "speed": 1.0,
+  "speed": 0.93,
   "gaps": {
    "line": 0.3,
    "decision_question": 0.75,
-   "beat_end": 0.9
+   "beat_end": 1.5
   }
  },
  "scenes": [
@@ -63,9 +63,9 @@
    "audio": {
     "beat_file": "B01.wav",
     "start": 0.0,
-    "speech": 2.929
+    "speech": 2.994
    },
-   "duration_sec": 3.229
+   "duration_sec": 3.294
   },
   {
    "id": "b01_s002",
@@ -109,10 +109,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 3.229,
-    "speech": 1.911
+    "start": 3.294,
+    "speech": 1.992
    },
-   "duration_sec": 2.211
+   "duration_sec": 2.292
   },
   {
    "id": "b01_s003",
@@ -157,10 +157,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 5.44,
-    "speech": 2.61
+    "start": 5.586,
+    "speech": 2.835
    },
-   "duration_sec": 2.91
+   "duration_sec": 3.135
   },
   {
    "id": "b01_s004",
@@ -205,10 +205,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 8.35,
-    "speech": 2.066
+    "start": 8.721,
+    "speech": 2.162
    },
-   "duration_sec": 2.366
+   "duration_sec": 2.462
   },
   {
    "id": "b01_s005",
@@ -254,10 +254,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 10.716,
-    "speech": 3.422
+    "start": 11.183,
+    "speech": 3.558
    },
-   "duration_sec": 3.722
+   "duration_sec": 3.858
   },
   {
    "id": "b01_s006",
@@ -301,10 +301,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 14.438,
-    "speech": 1.572
+    "start": 15.041,
+    "speech": 1.647
    },
-   "duration_sec": 1.872
+   "duration_sec": 1.947
   },
   {
    "id": "b01_s007",
@@ -352,10 +352,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 16.31,
-    "speech": 2.899
+    "start": 16.988,
+    "speech": 3.137
    },
-   "duration_sec": 3.199
+   "duration_sec": 3.437
   },
   {
    "id": "b01_s008",
@@ -398,10 +398,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 19.509,
-    "speech": 0.987
+    "start": 20.425,
+    "speech": 1.088
    },
-   "duration_sec": 1.287
+   "duration_sec": 1.388
   },
   {
    "id": "b01_s009",
@@ -445,10 +445,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 20.796,
-    "speech": 1.2
+    "start": 21.813,
+    "speech": 1.241
    },
-   "duration_sec": 1.5
+   "duration_sec": 1.541
   },
   {
    "id": "b01_s010",
@@ -492,10 +492,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 22.296,
-    "speech": 1.404
+    "start": 23.354,
+    "speech": 1.449
    },
-   "duration_sec": 2.304
+   "duration_sec": 2.949
   },
   {
    "id": "b02_s001",
@@ -539,9 +539,9 @@
    "audio": {
     "beat_file": "B02.wav",
     "start": 0.0,
-    "speech": 1.162
+    "speech": 1.222
    },
-   "duration_sec": 1.462
+   "duration_sec": 1.522
   },
   {
    "id": "b02_s002",
@@ -587,10 +587,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 1.462,
-    "speech": 3.312
+    "start": 1.522,
+    "speech": 3.531
    },
-   "duration_sec": 3.612
+   "duration_sec": 3.831
   },
   {
    "id": "b02_s003",
@@ -635,10 +635,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 5.074,
-    "speech": 2.545
+    "start": 5.353,
+    "speech": 2.606
    },
-   "duration_sec": 2.845
+   "duration_sec": 2.906
   },
   {
    "id": "b02_s004",
@@ -683,10 +683,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 7.919,
-    "speech": 2.763
+    "start": 8.259,
+    "speech": 2.967
    },
-   "duration_sec": 3.063
+   "duration_sec": 3.267
   },
   {
    "id": "b02_s005",
@@ -730,10 +730,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 10.982,
-    "speech": 2.314
+    "start": 11.526,
+    "speech": 2.463
    },
-   "duration_sec": 2.614
+   "duration_sec": 2.763
   },
   {
    "id": "b02_s006",
@@ -776,10 +776,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 13.596,
-    "speech": 1.146
+    "start": 14.289,
+    "speech": 1.194
    },
-   "duration_sec": 1.446
+   "duration_sec": 1.494
   },
   {
    "id": "b02_s007",
@@ -824,10 +824,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 15.042,
-    "speech": 1.55
+    "start": 15.783,
+    "speech": 1.593
    },
-   "duration_sec": 1.85
+   "duration_sec": 1.893
   },
   {
    "id": "b02_s008",
@@ -872,10 +872,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 16.892,
-    "speech": 3.59
+    "start": 17.676,
+    "speech": 3.746
    },
-   "duration_sec": 3.89
+   "duration_sec": 4.046
   },
   {
    "id": "b02_s009",
@@ -922,10 +922,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 20.782,
-    "speech": 3.136
+    "start": 21.722,
+    "speech": 3.384
    },
-   "duration_sec": 3.436
+   "duration_sec": 3.684
   },
   {
    "id": "b02_s010",
@@ -969,10 +969,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 24.218,
-    "speech": 1.678
+    "start": 25.406,
+    "speech": 1.741
    },
-   "duration_sec": 1.978
+   "duration_sec": 2.041
   },
   {
    "id": "b02_s011",
@@ -1021,10 +1021,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 26.196,
-    "speech": 2.645
+    "start": 27.447,
+    "speech": 2.75
    },
-   "duration_sec": 2.945
+   "duration_sec": 3.05
   },
   {
    "id": "b02_s012",
@@ -1068,10 +1068,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 29.141,
-    "speech": 2.029
+    "start": 30.497,
+    "speech": 2.219
    },
-   "duration_sec": 2.329
+   "duration_sec": 2.519
   },
   {
    "id": "b02_s013",
@@ -1121,10 +1121,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 31.47,
-    "speech": 2.519
+    "start": 33.016,
+    "speech": 2.603
    },
-   "duration_sec": 2.819
+   "duration_sec": 2.903
   },
   {
    "id": "b02_s014",
@@ -1168,10 +1168,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 34.289,
-    "speech": 1.442
+    "start": 35.919,
+    "speech": 1.488
    },
-   "duration_sec": 1.742
+   "duration_sec": 1.788
   },
   {
    "id": "b02_s015",
@@ -1219,10 +1219,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 36.031,
-    "speech": 1.667
+    "start": 37.707,
+    "speech": 1.791
    },
-   "duration_sec": 1.967
+   "duration_sec": 2.091
   },
   {
    "id": "b02_s016",
@@ -1267,10 +1267,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 37.998,
-    "speech": 1.848
+    "start": 39.798,
+    "speech": 1.91
    },
-   "duration_sec": 2.148
+   "duration_sec": 2.21
   },
   {
    "id": "b02_s017",
@@ -1319,10 +1319,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 40.146,
-    "speech": 2.19
+    "start": 42.008,
+    "speech": 2.253
    },
-   "duration_sec": 2.49
+   "duration_sec": 2.553
   },
   {
    "id": "b02_s018",
@@ -1371,10 +1371,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 42.636,
-    "speech": 1.841
+    "start": 44.561,
+    "speech": 2.006
    },
-   "duration_sec": 2.141
+   "duration_sec": 2.306
   },
   {
    "id": "b02_s019",
@@ -1422,10 +1422,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 44.777,
-    "speech": 1.154
+    "start": 46.867,
+    "speech": 1.222
    },
-   "duration_sec": 1.454
+   "duration_sec": 1.522
   },
   {
    "id": "b02_s020",
@@ -1473,10 +1473,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 46.231,
-    "speech": 2.162
+    "start": 48.389,
+    "speech": 2.238
    },
-   "duration_sec": 2.462
+   "duration_sec": 2.538
   },
   {
    "id": "b02_s021",
@@ -1521,10 +1521,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 48.693,
-    "speech": 2.903
+    "start": 50.927,
+    "speech": 3.009
    },
-   "duration_sec": 3.203
+   "duration_sec": 3.309
   },
   {
    "id": "b02_s022",
@@ -1567,10 +1567,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 51.896,
-    "speech": 1.708
+    "start": 54.236,
+    "speech": 1.865
    },
-   "duration_sec": 2.008
+   "duration_sec": 2.165
   },
   {
    "id": "b02_s023",
@@ -1614,10 +1614,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 53.904,
-    "speech": 2.84
+    "start": 56.401,
+    "speech": 2.95
    },
-   "duration_sec": 3.14
+   "duration_sec": 3.25
   },
   {
    "id": "b02_s024",
@@ -1663,10 +1663,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 57.044,
-    "speech": 3.39
+    "start": 59.651,
+    "speech": 3.515
    },
-   "duration_sec": 3.69
+   "duration_sec": 3.815
   },
   {
    "id": "b02_s025",
@@ -1712,10 +1712,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 60.734,
-    "speech": 2.956
+    "start": 63.466,
+    "speech": 3.122
    },
-   "duration_sec": 3.256
+   "duration_sec": 3.422
   },
   {
    "id": "b02_s026",
@@ -1761,10 +1761,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 63.99,
-    "speech": 3.572
+    "start": 66.888,
+    "speech": 3.723
    },
-   "duration_sec": 3.872
+   "duration_sec": 4.023
   },
   {
    "id": "b02_s027",
@@ -1811,10 +1811,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 67.862,
-    "speech": 2.187
+    "start": 70.911,
+    "speech": 2.217
    },
-   "duration_sec": 2.487
+   "duration_sec": 2.517
   },
   {
    "id": "b02_s028",
@@ -1861,10 +1861,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 70.349,
-    "speech": 2.611
+    "start": 73.428,
+    "speech": 2.754
    },
-   "duration_sec": 2.911
+   "duration_sec": 3.054
   },
   {
    "id": "b02_s029",
@@ -1911,10 +1911,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 73.26,
-    "speech": 3.065
+    "start": 76.482,
+    "speech": 3.197
    },
-   "duration_sec": 3.365
+   "duration_sec": 3.497
   },
   {
    "id": "b02_s030",
@@ -1964,10 +1964,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 76.625,
-    "speech": 1.563
+    "start": 79.979,
+    "speech": 1.666
    },
-   "duration_sec": 1.863
+   "duration_sec": 1.966
   },
   {
    "id": "b02_s031",
@@ -2015,10 +2015,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 78.488,
-    "speech": 3.645
+    "start": 81.945,
+    "speech": 3.808
    },
-   "duration_sec": 3.945
+   "duration_sec": 4.108
   },
   {
    "id": "b02_s032",
@@ -2064,10 +2064,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 82.433,
-    "speech": 3.445
+    "start": 86.053,
+    "speech": 3.664
    },
-   "duration_sec": 3.745
+   "duration_sec": 3.964
   },
   {
    "id": "b02_s033",
@@ -2112,10 +2112,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 86.178,
-    "speech": 3.208
+    "start": 90.017,
+    "speech": 3.398
    },
-   "duration_sec": 3.508
+   "duration_sec": 3.698
   },
   {
    "id": "b02_s034",
@@ -2160,10 +2160,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 89.686,
-    "speech": 2.807
+    "start": 93.715,
+    "speech": 2.993
    },
-   "duration_sec": 3.107
+   "duration_sec": 3.293
   },
   {
    "id": "b02_s035",
@@ -2207,10 +2207,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 92.793,
-    "speech": 1.49
+    "start": 97.008,
+    "speech": 1.557
    },
-   "duration_sec": 1.79
+   "duration_sec": 1.857
   },
   {
    "id": "b02_s036",
@@ -2255,10 +2255,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 94.583,
-    "speech": 2.855
+    "start": 98.865,
+    "speech": 3.058
    },
-   "duration_sec": 3.155
+   "duration_sec": 3.358
   },
   {
    "id": "b02_s037",
@@ -2302,10 +2302,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 97.738,
-    "speech": 2.366
+    "start": 102.223,
+    "speech": 2.467
    },
-   "duration_sec": 2.666
+   "duration_sec": 2.767
   },
   {
    "id": "b02_s038",
@@ -2349,10 +2349,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 100.404,
-    "speech": 1.459
+    "start": 104.99,
+    "speech": 1.601
    },
-   "duration_sec": 1.759
+   "duration_sec": 1.901
   },
   {
    "id": "b02_s039",
@@ -2396,10 +2396,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 102.163,
-    "speech": 1.645
+    "start": 106.891,
+    "speech": 1.747
    },
-   "duration_sec": 1.945
+   "duration_sec": 2.047
   },
   {
    "id": "b02_s040",
@@ -2445,10 +2445,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 104.108,
-    "speech": 2.765
+    "start": 108.938,
+    "speech": 2.917
    },
-   "duration_sec": 3.065
+   "duration_sec": 3.217
   },
   {
    "id": "b02_s041",
@@ -2493,10 +2493,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 107.173,
-    "speech": 2.974
+    "start": 112.155,
+    "speech": 3.2
    },
-   "duration_sec": 3.274
+   "duration_sec": 3.5
   },
   {
    "id": "b02_s042",
@@ -2540,10 +2540,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 110.447,
-    "speech": 1.346
+    "start": 115.655,
+    "speech": 1.456
    },
-   "duration_sec": 1.646
+   "duration_sec": 1.756
   },
   {
    "id": "b02_s043",
@@ -2600,10 +2600,10 @@
    },
    "audio": {
     "beat_file": "B02.wav",
-    "start": 112.093,
-    "speech": 2.654
+    "start": 117.411,
+    "speech": 2.737
    },
-   "duration_sec": 2.954
+   "duration_sec": 3.037
   },
   {
    "id": "b02_s044",
@@ -2648,10 +2648,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 115.047,
-    "speech": 1.813
+    "start": 120.448,
+    "speech": 1.896
    },
-   "duration_sec": 2.113
+   "duration_sec": 2.196
   },
   {
    "id": "b02_s045",
@@ -2696,10 +2696,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 117.16,
-    "speech": 1.9
+    "start": 122.644,
+    "speech": 2.013
    },
-   "duration_sec": 2.2
+   "duration_sec": 2.313
   },
   {
    "id": "b02_s046",
@@ -2743,10 +2743,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 119.36,
-    "speech": 1.725
+    "start": 124.957,
+    "speech": 1.817
    },
-   "duration_sec": 2.025
+   "duration_sec": 2.117
   },
   {
    "id": "b02_s047",
@@ -2792,10 +2792,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B02.wav",
-    "start": 121.385,
-    "speech": 2.429
+    "start": 127.074,
+    "speech": 2.595
    },
-   "duration_sec": 2.729
+   "duration_sec": 2.895
   },
   {
    "id": "b02_s048",
@@ -2844,10 +2844,10 @@
    },
    "audio": {
     "beat_file": "B02.wav",
-    "start": 124.114,
-    "speech": 1.352
+    "start": 129.969,
+    "speech": 1.395
    },
-   "duration_sec": 2.252
+   "duration_sec": 2.895
   },
   {
    "id": "b03_s001",
@@ -2906,9 +2906,9 @@
    "audio": {
     "beat_file": "B03.wav",
     "start": 0.0,
-    "speech": 1.586
+    "speech": 1.676
    },
-   "duration_sec": 1.886
+   "duration_sec": 1.976
   },
   {
    "id": "b03_s002",
@@ -2956,10 +2956,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 1.886,
-    "speech": 1.898
+    "start": 1.976,
+    "speech": 1.99
    },
-   "duration_sec": 2.198
+   "duration_sec": 2.29
   },
   {
    "id": "b03_s003",
@@ -3006,10 +3006,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 4.084,
-    "speech": 0.936
+    "start": 4.266,
+    "speech": 1.062
    },
-   "duration_sec": 1.236
+   "duration_sec": 1.362
   },
   {
    "id": "b03_s004",
@@ -3059,10 +3059,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 5.32,
-    "speech": 3.719
+    "start": 5.628,
+    "speech": 3.917
    },
-   "duration_sec": 4.019
+   "duration_sec": 4.217
   },
   {
    "id": "b03_s005",
@@ -3112,10 +3112,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 9.339,
-    "speech": 3.02
+    "start": 9.845,
+    "speech": 3.213
    },
-   "duration_sec": 3.32
+   "duration_sec": 3.513
   },
   {
    "id": "b03_s006",
@@ -3163,10 +3163,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 12.659,
-    "speech": 1.161
+    "start": 13.358,
+    "speech": 1.189
    },
-   "duration_sec": 1.461
+   "duration_sec": 1.489
   },
   {
    "id": "b03_s007",
@@ -3214,10 +3214,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 14.12,
-    "speech": 1.903
+    "start": 14.847,
+    "speech": 1.958
    },
-   "duration_sec": 2.203
+   "duration_sec": 2.258
   },
   {
    "id": "b03_s008",
@@ -3267,10 +3267,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 16.323,
-    "speech": 3.464
+    "start": 17.105,
+    "speech": 3.592
    },
-   "duration_sec": 3.764
+   "duration_sec": 3.892
   },
   {
    "id": "b03_s009",
@@ -3318,10 +3318,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 20.087,
-    "speech": 1.864
+    "start": 20.997,
+    "speech": 1.954
    },
-   "duration_sec": 2.164
+   "duration_sec": 2.254
   },
   {
    "id": "b03_s010",
@@ -3370,10 +3370,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 22.251,
-    "speech": 2.254
+    "start": 23.251,
+    "speech": 2.36
    },
-   "duration_sec": 2.554
+   "duration_sec": 2.66
   },
   {
    "id": "b03_s011",
@@ -3421,10 +3421,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 24.805,
-    "speech": 1.999
+    "start": 25.911,
+    "speech": 2.064
    },
-   "duration_sec": 2.299
+   "duration_sec": 2.364
   },
   {
    "id": "b03_s012",
@@ -3475,10 +3475,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 27.104,
-    "speech": 2.838
+    "start": 28.275,
+    "speech": 3.012
    },
-   "duration_sec": 3.138
+   "duration_sec": 3.312
   },
   {
    "id": "b03_s013",
@@ -3533,10 +3533,10 @@
    },
    "audio": {
     "beat_file": "B03.wav",
-    "start": 30.242,
-    "speech": 2.477
+    "start": 31.587,
+    "speech": 2.565
    },
-   "duration_sec": 2.777
+   "duration_sec": 2.865
   },
   {
    "id": "b03_s014",
@@ -3596,10 +3596,10 @@
    },
    "audio": {
     "beat_file": "B03.wav",
-    "start": 33.019,
-    "speech": 3.417
+    "start": 34.452,
+    "speech": 3.517
    },
-   "duration_sec": 3.717
+   "duration_sec": 3.817
   },
   {
    "id": "b03_s015",
@@ -3650,10 +3650,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 36.736,
-    "speech": 3.289
+    "start": 38.269,
+    "speech": 3.478
    },
-   "duration_sec": 3.589
+   "duration_sec": 3.778
   },
   {
    "id": "b03_s016",
@@ -3703,10 +3703,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 40.325,
-    "speech": 2.311
+    "start": 42.047,
+    "speech": 2.446
    },
-   "duration_sec": 2.611
+   "duration_sec": 2.746
   },
   {
    "id": "b03_s017",
@@ -3756,10 +3756,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 42.936,
-    "speech": 1.728
+    "start": 44.793,
+    "speech": 1.808
    },
-   "duration_sec": 2.028
+   "duration_sec": 2.108
   },
   {
    "id": "b03_s018",
@@ -3809,10 +3809,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 44.964,
-    "speech": 1.053
+    "start": 46.901,
+    "speech": 1.082
    },
-   "duration_sec": 1.353
+   "duration_sec": 1.382
   },
   {
    "id": "b03_s019",
@@ -3863,10 +3863,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 46.317,
-    "speech": 3.273
+    "start": 48.283,
+    "speech": 3.471
    },
-   "duration_sec": 3.573
+   "duration_sec": 3.771
   },
   {
    "id": "b03_s020",
@@ -3917,10 +3917,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 49.89,
-    "speech": 2.503
+    "start": 52.054,
+    "speech": 2.691
    },
-   "duration_sec": 2.803
+   "duration_sec": 2.991
   },
   {
    "id": "b03_s021",
@@ -3971,10 +3971,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 52.693,
-    "speech": 3.129
+    "start": 55.045,
+    "speech": 3.275
    },
-   "duration_sec": 3.429
+   "duration_sec": 3.575
   },
   {
    "id": "b03_s022",
@@ -4024,10 +4024,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 56.122,
-    "speech": 1.29
+    "start": 58.62,
+    "speech": 1.326
    },
-   "duration_sec": 1.59
+   "duration_sec": 1.626
   },
   {
    "id": "b03_s023",
@@ -4077,10 +4077,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 57.712,
-    "speech": 3.264
+    "start": 60.246,
+    "speech": 3.387
    },
-   "duration_sec": 3.564
+   "duration_sec": 3.687
   },
   {
    "id": "b03_s024",
@@ -4130,10 +4130,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 61.276,
-    "speech": 1.51
+    "start": 63.933,
+    "speech": 1.622
    },
-   "duration_sec": 1.81
+   "duration_sec": 1.922
   },
   {
    "id": "b03_s025",
@@ -4181,10 +4181,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 63.086,
-    "speech": 1.783
+    "start": 65.855,
+    "speech": 1.998
    },
-   "duration_sec": 2.083
+   "duration_sec": 2.298
   },
   {
    "id": "b03_s026",
@@ -4233,10 +4233,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 65.169,
-    "speech": 1.102
+    "start": 68.153,
+    "speech": 1.157
    },
-   "duration_sec": 1.852
+   "duration_sec": 1.907
   },
   {
    "id": "b03_s027",
@@ -4285,10 +4285,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 67.021,
-    "speech": 2.48
+    "start": 70.06,
+    "speech": 2.628
    },
-   "duration_sec": 2.78
+   "duration_sec": 2.928
   },
   {
    "id": "b03_s028",
@@ -4335,10 +4335,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 69.801,
-    "speech": 0.997
+    "start": 72.988,
+    "speech": 1.048
    },
-   "duration_sec": 1.297
+   "duration_sec": 1.348
   },
   {
    "id": "b03_s029",
@@ -4389,10 +4389,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 71.098,
-    "speech": 2.065
+    "start": 74.336,
+    "speech": 2.261
    },
-   "duration_sec": 2.365
+   "duration_sec": 2.561
   },
   {
    "id": "b03_s030",
@@ -4444,10 +4444,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 73.463,
-    "speech": 2.052
+    "start": 76.897,
+    "speech": 2.077
    },
-   "duration_sec": 2.352
+   "duration_sec": 2.377
   },
   {
    "id": "b03_s031",
@@ -4499,10 +4499,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 75.815,
-    "speech": 2.353
+    "start": 79.274,
+    "speech": 2.474
    },
-   "duration_sec": 2.653
+   "duration_sec": 2.774
   },
   {
    "id": "b03_s032",
@@ -4554,10 +4554,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 78.468,
-    "speech": 3.122
+    "start": 82.048,
+    "speech": 3.242
    },
-   "duration_sec": 3.422
+   "duration_sec": 3.542
   },
   {
    "id": "b03_s033",
@@ -4609,10 +4609,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 81.89,
-    "speech": 2.1
+    "start": 85.59,
+    "speech": 2.198
    },
-   "duration_sec": 2.4
+   "duration_sec": 2.498
   },
   {
    "id": "b03_s034",
@@ -4661,10 +4661,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 84.29,
-    "speech": 1.014
+    "start": 88.088,
+    "speech": 1.095
    },
-   "duration_sec": 1.314
+   "duration_sec": 1.395
   },
   {
    "id": "b03_s035",
@@ -4714,10 +4714,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 85.604,
-    "speech": 2.721
+    "start": 89.483,
+    "speech": 2.78
    },
-   "duration_sec": 3.021
+   "duration_sec": 3.08
   },
   {
    "id": "b03_s036",
@@ -4767,10 +4767,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 88.625,
-    "speech": 1.699
+    "start": 92.563,
+    "speech": 1.79
    },
-   "duration_sec": 1.999
+   "duration_sec": 2.09
   },
   {
    "id": "b03_s037",
@@ -4824,10 +4824,10 @@
    },
    "audio": {
     "beat_file": "B03.wav",
-    "start": 90.624,
-    "speech": 1.893
+    "start": 94.653,
+    "speech": 1.993
    },
-   "duration_sec": 2.193
+   "duration_sec": 2.293
   },
   {
    "id": "b03_s038",
@@ -4882,10 +4882,10 @@
    },
    "audio": {
     "beat_file": "B03.wav",
-    "start": 92.817,
-    "speech": 2.493
+    "start": 96.946,
+    "speech": 2.575
    },
-   "duration_sec": 2.793
+   "duration_sec": 2.875
   },
   {
    "id": "b03_s039",
@@ -4942,10 +4942,10 @@
    },
    "audio": {
     "beat_file": "B03.wav",
-    "start": 95.61,
-    "speech": 2.624
+    "start": 99.821,
+    "speech": 2.706
    },
-   "duration_sec": 2.924
+   "duration_sec": 3.006
   },
   {
    "id": "b03_s040",
@@ -4995,10 +4995,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 98.534,
-    "speech": 2.535
+    "start": 102.827,
+    "speech": 2.726
    },
-   "duration_sec": 2.835
+   "duration_sec": 3.026
   },
   {
    "id": "b03_s041",
@@ -5046,10 +5046,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 101.369,
-    "speech": 1.405
+    "start": 105.853,
+    "speech": 1.495
    },
-   "duration_sec": 1.705
+   "duration_sec": 1.795
   },
   {
    "id": "b03_s042",
@@ -5102,10 +5102,10 @@
    },
    "audio": {
     "beat_file": "B03.wav",
-    "start": 103.074,
-    "speech": 1.163
+    "start": 107.648,
+    "speech": 1.223
    },
-   "duration_sec": 1.463
+   "duration_sec": 1.523
   },
   {
    "id": "b03_s043",
@@ -5155,10 +5155,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B03.wav",
-    "start": 104.537,
-    "speech": 1.714
+    "start": 109.171,
+    "speech": 1.792
    },
-   "duration_sec": 2.014
+   "duration_sec": 2.092
   },
   {
    "id": "b03_s044",
@@ -5212,10 +5212,10 @@
    },
    "audio": {
     "beat_file": "B03.wav",
-    "start": 106.551,
-    "speech": 1.117
+    "start": 111.263,
+    "speech": 1.186
    },
-   "duration_sec": 2.017
+   "duration_sec": 2.686
   },
   {
    "id": "b04_s001",
@@ -5265,9 +5265,9 @@
    "audio": {
     "beat_file": "B04.wav",
     "start": 0.0,
-    "speech": 2.94
+    "speech": 3.148
    },
-   "duration_sec": 3.24
+   "duration_sec": 3.448
   },
   {
    "id": "b04_s002",
@@ -5317,10 +5317,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 3.24,
-    "speech": 2.968
+    "start": 3.448,
+    "speech": 3.111
    },
-   "duration_sec": 3.268
+   "duration_sec": 3.411
   },
   {
    "id": "b04_s003",
@@ -5375,10 +5375,10 @@
    ],
    "audio": {
     "beat_file": "B04.wav",
-    "start": 6.508,
-    "speech": 3.154
+    "start": 6.859,
+    "speech": 3.305
    },
-   "duration_sec": 3.454
+   "duration_sec": 3.605
   },
   {
    "id": "b04_s004",
@@ -5426,10 +5426,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 9.962,
-    "speech": 1.416
+    "start": 10.464,
+    "speech": 1.441
    },
-   "duration_sec": 1.716
+   "duration_sec": 1.741
   },
   {
    "id": "b04_s005",
@@ -5477,10 +5477,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 11.678,
-    "speech": 1.543
+    "start": 12.205,
+    "speech": 1.644
    },
-   "duration_sec": 1.843
+   "duration_sec": 1.944
   },
   {
    "id": "b04_s006",
@@ -5529,10 +5529,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 13.521,
-    "speech": 1.937
+    "start": 14.149,
+    "speech": 2.018
    },
-   "duration_sec": 2.237
+   "duration_sec": 2.318
   },
   {
    "id": "b04_s007",
@@ -5583,10 +5583,10 @@
    ],
    "audio": {
     "beat_file": "B04.wav",
-    "start": 15.758,
-    "speech": 2.017
+    "start": 16.467,
+    "speech": 2.114
    },
-   "duration_sec": 2.317
+   "duration_sec": 2.414
   },
   {
    "id": "b04_s008",
@@ -5636,10 +5636,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 18.075,
-    "speech": 3.496
+    "start": 18.881,
+    "speech": 3.562
    },
-   "duration_sec": 3.796
+   "duration_sec": 3.862
   },
   {
    "id": "b04_s009",
@@ -5687,10 +5687,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 21.871,
-    "speech": 1.07
+    "start": 22.743,
+    "speech": 1.094
    },
-   "duration_sec": 1.37
+   "duration_sec": 1.394
   },
   {
    "id": "b04_s010",
@@ -5748,10 +5748,10 @@
    },
    "audio": {
     "beat_file": "B04.wav",
-    "start": 23.241,
-    "speech": 1.145
+    "start": 24.137,
+    "speech": 1.244
    },
-   "duration_sec": 1.445
+   "duration_sec": 1.544
   },
   {
    "id": "b04_s011",
@@ -5806,10 +5806,10 @@
    ],
    "audio": {
     "beat_file": "B04.wav",
-    "start": 24.686,
-    "speech": 2.362
+    "start": 25.681,
+    "speech": 2.417
    },
-   "duration_sec": 2.662
+   "duration_sec": 2.717
   },
   {
    "id": "b04_s012",
@@ -5859,10 +5859,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 27.348,
-    "speech": 2.846
+    "start": 28.398,
+    "speech": 2.99
    },
-   "duration_sec": 3.146
+   "duration_sec": 3.29
   },
   {
    "id": "b04_s013",
@@ -5912,10 +5912,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 30.494,
-    "speech": 1.184
+    "start": 31.688,
+    "speech": 1.242
    },
-   "duration_sec": 1.484
+   "duration_sec": 1.542
   },
   {
    "id": "b04_s014",
@@ -5966,10 +5966,10 @@
    ],
    "audio": {
     "beat_file": "B04.wav",
-    "start": 31.978,
-    "speech": 0.959
+    "start": 33.23,
+    "speech": 1.058
    },
-   "duration_sec": 1.259
+   "duration_sec": 1.358
   },
   {
    "id": "b04_s015",
@@ -6018,10 +6018,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 33.237,
-    "speech": 1.642
+    "start": 34.588,
+    "speech": 1.779
    },
-   "duration_sec": 1.942
+   "duration_sec": 2.079
   },
   {
    "id": "b04_s016",
@@ -6074,10 +6074,10 @@
    ],
    "audio": {
     "beat_file": "B04.wav",
-    "start": 35.179,
-    "speech": 2.657
+    "start": 36.667,
+    "speech": 2.775
    },
-   "duration_sec": 2.957
+   "duration_sec": 3.075
   },
   {
    "id": "b04_s017",
@@ -6126,10 +6126,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 38.136,
-    "speech": 1.612
+    "start": 39.742,
+    "speech": 1.675
    },
-   "duration_sec": 1.912
+   "duration_sec": 1.975
   },
   {
    "id": "b04_s018",
@@ -6179,10 +6179,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 40.048,
-    "speech": 1.034
+    "start": 41.717,
+    "speech": 1.054
    },
-   "duration_sec": 1.334
+   "duration_sec": 1.354
   },
   {
    "id": "b04_s019",
@@ -6232,10 +6232,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 41.382,
-    "speech": 1.831
+    "start": 43.071,
+    "speech": 1.981
    },
-   "duration_sec": 2.131
+   "duration_sec": 2.281
   },
   {
    "id": "b04_s020",
@@ -6285,10 +6285,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B04.wav",
-    "start": 43.513,
-    "speech": 1.814
+    "start": 45.352,
+    "speech": 1.985
    },
-   "duration_sec": 2.714
+   "duration_sec": 3.485
   },
   {
    "id": "b05_s001",
@@ -6350,9 +6350,9 @@
    "audio": {
     "beat_file": "B05.wav",
     "start": 0.0,
-    "speech": 0.878
+    "speech": 0.934
    },
-   "duration_sec": 1.178
+   "duration_sec": 1.234
   },
   {
    "id": "b05_s002",
@@ -6401,10 +6401,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 1.178,
-    "speech": 1.321
+    "start": 1.234,
+    "speech": 1.39
    },
-   "duration_sec": 1.621
+   "duration_sec": 1.69
   },
   {
    "id": "b05_s003",
@@ -6455,10 +6455,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 2.799,
-    "speech": 2.08
+    "start": 2.924,
+    "speech": 2.284
    },
-   "duration_sec": 2.38
+   "duration_sec": 2.584
   },
   {
    "id": "b05_s004",
@@ -6512,10 +6512,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 5.179,
-    "speech": 4.191
+    "start": 5.508,
+    "speech": 4.456
    },
-   "duration_sec": 4.491
+   "duration_sec": 4.756
   },
   {
    "id": "b05_s005",
@@ -6567,10 +6567,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 9.67,
-    "speech": 2.893
+    "start": 10.264,
+    "speech": 3.013
    },
-   "duration_sec": 3.193
+   "duration_sec": 3.313
   },
   {
    "id": "b05_s006",
@@ -6618,10 +6618,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 12.863,
-    "speech": 1.252
+    "start": 13.577,
+    "speech": 1.279
    },
-   "duration_sec": 1.552
+   "duration_sec": 1.579
   },
   {
    "id": "b05_s007",
@@ -6671,10 +6671,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 14.415,
-    "speech": 2.925
+    "start": 15.156,
+    "speech": 3.155
    },
-   "duration_sec": 3.225
+   "duration_sec": 3.455
   },
   {
    "id": "b05_s008",
@@ -6724,10 +6724,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 17.64,
-    "speech": 2.301
+    "start": 18.611,
+    "speech": 2.47
    },
-   "duration_sec": 2.601
+   "duration_sec": 2.77
   },
   {
    "id": "b05_s009",
@@ -6777,10 +6777,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 20.241,
-    "speech": 2.544
+    "start": 21.381,
+    "speech": 2.686
    },
-   "duration_sec": 2.844
+   "duration_sec": 2.986
   },
   {
    "id": "b05_s010",
@@ -6830,10 +6830,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 23.085,
-    "speech": 2.506
+    "start": 24.367,
+    "speech": 2.708
    },
-   "duration_sec": 2.806
+   "duration_sec": 3.008
   },
   {
    "id": "b05_s011",
@@ -6881,10 +6881,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 25.891,
-    "speech": 0.975
+    "start": 27.375,
+    "speech": 1.003
    },
-   "duration_sec": 1.275
+   "duration_sec": 1.303
   },
   {
    "id": "b05_s012",
@@ -6934,10 +6934,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 27.166,
-    "speech": 2.242
+    "start": 28.678,
+    "speech": 2.311
    },
-   "duration_sec": 2.542
+   "duration_sec": 2.611
   },
   {
    "id": "b05_s013",
@@ -6988,10 +6988,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 29.708,
-    "speech": 3.914
+    "start": 31.289,
+    "speech": 4.105
    },
-   "duration_sec": 4.214
+   "duration_sec": 4.405
   },
   {
    "id": "b05_s014",
@@ -7042,10 +7042,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 33.922,
-    "speech": 2.849
+    "start": 35.694,
+    "speech": 3.047
    },
-   "duration_sec": 3.149
+   "duration_sec": 3.347
   },
   {
    "id": "b05_s015",
@@ -7094,10 +7094,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 37.071,
-    "speech": 1.477
+    "start": 39.041,
+    "speech": 1.486
    },
-   "duration_sec": 1.777
+   "duration_sec": 1.786
   },
   {
    "id": "b05_s016",
@@ -7147,10 +7147,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 38.848,
-    "speech": 3.003
+    "start": 40.827,
+    "speech": 3.091
    },
-   "duration_sec": 3.303
+   "duration_sec": 3.391
   },
   {
    "id": "b05_s017",
@@ -7200,10 +7200,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 42.151,
-    "speech": 0.964
+    "start": 44.218,
+    "speech": 0.992
    },
-   "duration_sec": 1.714
+   "duration_sec": 1.742
   },
   {
    "id": "b05_s018",
@@ -7253,10 +7253,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 43.865,
-    "speech": 2.593
+    "start": 45.96,
+    "speech": 2.73
    },
-   "duration_sec": 2.893
+   "duration_sec": 3.03
   },
   {
    "id": "b05_s019",
@@ -7304,10 +7304,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 46.758,
-    "speech": 0.96
+    "start": 48.99,
+    "speech": 1.017
    },
-   "duration_sec": 1.26
+   "duration_sec": 1.317
   },
   {
    "id": "b05_s020",
@@ -7356,10 +7356,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 48.018,
-    "speech": 1.346
+    "start": 50.307,
+    "speech": 1.414
    },
-   "duration_sec": 1.646
+   "duration_sec": 1.714
   },
   {
    "id": "b05_s021",
@@ -7418,10 +7418,10 @@
    },
    "audio": {
     "beat_file": "B05.wav",
-    "start": 49.664,
-    "speech": 3.596
+    "start": 52.021,
+    "speech": 3.84
    },
-   "duration_sec": 3.896
+   "duration_sec": 4.14
   },
   {
    "id": "b05_s022",
@@ -7472,10 +7472,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 53.56,
-    "speech": 2.897
+    "start": 56.161,
+    "speech": 3.097
    },
-   "duration_sec": 3.197
+   "duration_sec": 3.397
   },
   {
    "id": "b05_s023",
@@ -7525,10 +7525,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 56.757,
-    "speech": 2.729
+    "start": 59.558,
+    "speech": 2.835
    },
-   "duration_sec": 3.029
+   "duration_sec": 3.135
   },
   {
    "id": "b05_s024",
@@ -7576,10 +7576,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 59.786,
-    "speech": 1.267
+    "start": 62.693,
+    "speech": 1.357
    },
-   "duration_sec": 1.567
+   "duration_sec": 1.657
   },
   {
    "id": "b05_s025",
@@ -7629,10 +7629,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 61.353,
-    "speech": 2.905
+    "start": 64.35,
+    "speech": 3.034
    },
-   "duration_sec": 3.205
+   "duration_sec": 3.334
   },
   {
    "id": "b05_s026",
@@ -7680,10 +7680,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 64.558,
-    "speech": 0.767
+    "start": 67.684,
+    "speech": 0.802
    },
-   "duration_sec": 1.067
+   "duration_sec": 1.102
   },
   {
    "id": "b05_s027",
@@ -7744,10 +7744,10 @@
    },
    "audio": {
     "beat_file": "B05.wav",
-    "start": 65.625,
-    "speech": 0.882
+    "start": 68.786,
+    "speech": 0.957
    },
-   "duration_sec": 1.182
+   "duration_sec": 1.257
   },
   {
    "id": "b05_s028",
@@ -7795,10 +7795,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 66.807,
-    "speech": 0.955
+    "start": 70.043,
+    "speech": 1.015
    },
-   "duration_sec": 1.255
+   "duration_sec": 1.315
   },
   {
    "id": "b05_s029",
@@ -7849,10 +7849,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 68.062,
-    "speech": 2.139
+    "start": 71.358,
+    "speech": 2.267
    },
-   "duration_sec": 2.439
+   "duration_sec": 2.567
   },
   {
    "id": "b05_s030",
@@ -7903,10 +7903,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 70.501,
-    "speech": 3.399
+    "start": 73.925,
+    "speech": 3.586
    },
-   "duration_sec": 3.699
+   "duration_sec": 3.886
   },
   {
    "id": "b05_s031",
@@ -7957,10 +7957,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 74.2,
-    "speech": 3.062
+    "start": 77.811,
+    "speech": 3.24
    },
-   "duration_sec": 3.362
+   "duration_sec": 3.54
   },
   {
    "id": "b05_s032",
@@ -8010,10 +8010,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 77.562,
-    "speech": 2.46
+    "start": 81.351,
+    "speech": 2.688
    },
-   "duration_sec": 2.76
+   "duration_sec": 2.988
   },
   {
    "id": "b05_s033",
@@ -8063,10 +8063,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 80.322,
-    "speech": 2.201
+    "start": 84.339,
+    "speech": 2.299
    },
-   "duration_sec": 2.501
+   "duration_sec": 2.599
   },
   {
    "id": "b05_s034",
@@ -8115,10 +8115,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 82.823,
-    "speech": 1.837
+    "start": 86.938,
+    "speech": 1.928
    },
-   "duration_sec": 2.137
+   "duration_sec": 2.228
   },
   {
    "id": "b05_s035",
@@ -8169,10 +8169,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 84.96,
-    "speech": 2.384
+    "start": 89.166,
+    "speech": 2.505
    },
-   "duration_sec": 2.684
+   "duration_sec": 2.805
   },
   {
    "id": "b05_s036",
@@ -8223,10 +8223,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B05.wav",
-    "start": 87.644,
-    "speech": 2.948
+    "start": 91.971,
+    "speech": 3.163
    },
-   "duration_sec": 3.848
+   "duration_sec": 4.663
   },
   {
    "id": "b06_s001",
@@ -8288,9 +8288,9 @@
    "audio": {
     "beat_file": "B06.wav",
     "start": 0.0,
-    "speech": 0.963
+    "speech": 1.009
    },
-   "duration_sec": 1.263
+   "duration_sec": 1.309
   },
   {
    "id": "b06_s002",
@@ -8339,10 +8339,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 1.263,
-    "speech": 1.302
+    "start": 1.309,
+    "speech": 1.347
    },
-   "duration_sec": 1.602
+   "duration_sec": 1.647
   },
   {
    "id": "b06_s003",
@@ -8392,10 +8392,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 2.865,
-    "speech": 2.361
+    "start": 2.956,
+    "speech": 2.465
    },
-   "duration_sec": 2.661
+   "duration_sec": 2.765
   },
   {
    "id": "b06_s004",
@@ -8444,10 +8444,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 5.526,
-    "speech": 1.629
+    "start": 5.721,
+    "speech": 1.7
    },
-   "duration_sec": 1.929
+   "duration_sec": 2.0
   },
   {
    "id": "b06_s005",
@@ -8496,10 +8496,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 7.455,
-    "speech": 1.757
+    "start": 7.721,
+    "speech": 1.839
    },
-   "duration_sec": 2.057
+   "duration_sec": 2.139
   },
   {
    "id": "b06_s006",
@@ -8549,10 +8549,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 9.512,
-    "speech": 3.484
+    "start": 9.86,
+    "speech": 3.639
    },
-   "duration_sec": 3.784
+   "duration_sec": 3.939
   },
   {
    "id": "b06_s007",
@@ -8604,10 +8604,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 13.296,
-    "speech": 2.316
+    "start": 13.799,
+    "speech": 2.41
    },
-   "duration_sec": 2.616
+   "duration_sec": 2.71
   },
   {
    "id": "b06_s008",
@@ -8656,10 +8656,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 15.912,
-    "speech": 1.282
+    "start": 16.509,
+    "speech": 1.357
    },
-   "duration_sec": 1.582
+   "duration_sec": 1.657
   },
   {
    "id": "b06_s009",
@@ -8707,10 +8707,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 17.494,
-    "speech": 0.975
+    "start": 18.166,
+    "speech": 1.003
    },
-   "duration_sec": 1.275
+   "duration_sec": 1.303
   },
   {
    "id": "b06_s010",
@@ -8759,10 +8759,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 18.769,
-    "speech": 1.109
+    "start": 19.469,
+    "speech": 1.165
    },
-   "duration_sec": 1.409
+   "duration_sec": 1.465
   },
   {
    "id": "b06_s011",
@@ -8815,10 +8815,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 20.178,
-    "speech": 2.831
+    "start": 20.934,
+    "speech": 3.009
    },
-   "duration_sec": 3.131
+   "duration_sec": 3.309
   },
   {
    "id": "b06_s012",
@@ -8868,10 +8868,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 23.309,
-    "speech": 2.039
+    "start": 24.243,
+    "speech": 2.181
    },
-   "duration_sec": 2.339
+   "duration_sec": 2.481
   },
   {
    "id": "b06_s013",
@@ -8920,10 +8920,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 25.648,
-    "speech": 2.514
+    "start": 26.724,
+    "speech": 2.764
    },
-   "duration_sec": 2.814
+   "duration_sec": 3.064
   },
   {
    "id": "b06_s014",
@@ -8972,10 +8972,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 28.462,
-    "speech": 1.538
+    "start": 29.788,
+    "speech": 1.601
    },
-   "duration_sec": 1.838
+   "duration_sec": 1.901
   },
   {
    "id": "b06_s015",
@@ -9025,10 +9025,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 30.3,
-    "speech": 2.986
+    "start": 31.689,
+    "speech": 3.269
    },
-   "duration_sec": 3.286
+   "duration_sec": 3.569
   },
   {
    "id": "b06_s016",
@@ -9077,10 +9077,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 33.586,
-    "speech": 1.731
+    "start": 35.258,
+    "speech": 1.799
    },
-   "duration_sec": 2.031
+   "duration_sec": 2.099
   },
   {
    "id": "b06_s017",
@@ -9130,10 +9130,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 35.617,
-    "speech": 1.103
+    "start": 37.357,
+    "speech": 1.182
    },
-   "duration_sec": 1.853
+   "duration_sec": 1.932
   },
   {
    "id": "b06_s018",
@@ -9182,10 +9182,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 37.47,
-    "speech": 1.243
+    "start": 39.289,
+    "speech": 1.291
    },
-   "duration_sec": 1.543
+   "duration_sec": 1.591
   },
   {
    "id": "b06_s019",
@@ -9234,10 +9234,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 39.013,
-    "speech": 2.808
+    "start": 40.88,
+    "speech": 2.987
    },
-   "duration_sec": 3.108
+   "duration_sec": 3.287
   },
   {
    "id": "b06_s020",
@@ -9288,10 +9288,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 42.121,
-    "speech": 2.864
+    "start": 44.167,
+    "speech": 3.0
    },
-   "duration_sec": 3.164
+   "duration_sec": 3.3
   },
   {
    "id": "b06_s021",
@@ -9340,10 +9340,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 45.285,
-    "speech": 1.945
+    "start": 47.467,
+    "speech": 2.083
    },
-   "duration_sec": 2.245
+   "duration_sec": 2.383
   },
   {
    "id": "b06_s022a",
@@ -9394,10 +9394,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 47.53,
-    "speech": 5.211
+    "start": 49.85,
+    "speech": 5.478
    },
-   "duration_sec": 2.978
+   "duration_sec": 3.13
   },
   {
    "id": "b06_s022b",
@@ -9448,10 +9448,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 47.53,
-    "speech": 5.211
+    "start": 49.85,
+    "speech": 5.478
    },
-   "duration_sec": 2.533
+   "duration_sec": 2.648
   },
   {
    "id": "b06_s023",
@@ -9500,10 +9500,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 53.041,
-    "speech": 1.479
+    "start": 55.628,
+    "speech": 1.588
    },
-   "duration_sec": 1.779
+   "duration_sec": 1.888
   },
   {
    "id": "b06_s024",
@@ -9552,10 +9552,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 54.82,
-    "speech": 2.916
+    "start": 57.516,
+    "speech": 3.012
    },
-   "duration_sec": 3.216
+   "duration_sec": 3.312
   },
   {
    "id": "b06_s025",
@@ -9605,10 +9605,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 58.036,
-    "speech": 1.857
+    "start": 60.828,
+    "speech": 1.865
    },
-   "duration_sec": 2.157
+   "duration_sec": 2.165
   },
   {
    "id": "b06_s026",
@@ -9657,10 +9657,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 60.193,
-    "speech": 1.314
+    "start": 62.993,
+    "speech": 1.397
    },
-   "duration_sec": 1.614
+   "duration_sec": 1.697
   },
   {
    "id": "b06_s027",
@@ -9724,10 +9724,10 @@
    },
    "audio": {
     "beat_file": "B06.wav",
-    "start": 61.807,
-    "speech": 2.161
+    "start": 64.69,
+    "speech": 2.236
    },
-   "duration_sec": 2.461
+   "duration_sec": 2.536
   },
   {
    "id": "b06_s028",
@@ -9790,10 +9790,10 @@
    },
    "audio": {
     "beat_file": "B06.wav",
-    "start": 64.268,
-    "speech": 1.928
+    "start": 67.226,
+    "speech": 2.124
    },
-   "duration_sec": 2.228
+   "duration_sec": 2.424
   },
   {
    "id": "b06_s029",
@@ -9843,10 +9843,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 66.496,
-    "speech": 1.85
+    "start": 69.65,
+    "speech": 2.009
    },
-   "duration_sec": 2.15
+   "duration_sec": 2.309
   },
   {
    "id": "b06_s030",
@@ -9896,10 +9896,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 68.646,
-    "speech": 2.189
+    "start": 71.959,
+    "speech": 2.31
    },
-   "duration_sec": 2.489
+   "duration_sec": 2.61
   },
   {
    "id": "b06_s031",
@@ -9947,10 +9947,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 71.135,
-    "speech": 1.128
+    "start": 74.569,
+    "speech": 1.216
    },
-   "duration_sec": 1.428
+   "duration_sec": 1.516
   },
   {
    "id": "b06_s032",
@@ -9999,10 +9999,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 72.563,
-    "speech": 1.63
+    "start": 76.085,
+    "speech": 1.661
    },
-   "duration_sec": 1.93
+   "duration_sec": 1.961
   },
   {
    "id": "b06_s033",
@@ -10060,10 +10060,10 @@
    },
    "audio": {
     "beat_file": "B06.wav",
-    "start": 74.493,
-    "speech": 2.668
+    "start": 78.046,
+    "speech": 2.836
    },
-   "duration_sec": 2.968
+   "duration_sec": 3.136
   },
   {
    "id": "b06_s034",
@@ -10114,10 +10114,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 77.461,
-    "speech": 3.174
+    "start": 81.182,
+    "speech": 3.333
    },
-   "duration_sec": 3.474
+   "duration_sec": 3.633
   },
   {
    "id": "b06_s035",
@@ -10174,10 +10174,10 @@
    },
    "audio": {
     "beat_file": "B06.wav",
-    "start": 80.935,
-    "speech": 2.242
+    "start": 84.815,
+    "speech": 2.408
    },
-   "duration_sec": 2.542
+   "duration_sec": 2.708
   },
   {
    "id": "b06_s036",
@@ -10226,10 +10226,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 83.477,
-    "speech": 1.603
+    "start": 87.523,
+    "speech": 1.706
    },
-   "duration_sec": 1.903
+   "duration_sec": 2.006
   },
   {
    "id": "b06_s037",
@@ -10278,10 +10278,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 85.38,
-    "speech": 1.609
+    "start": 89.529,
+    "speech": 1.705
    },
-   "duration_sec": 1.909
+   "duration_sec": 2.005
   },
   {
    "id": "b06_s038",
@@ -10338,10 +10338,10 @@
    },
    "audio": {
     "beat_file": "B06.wav",
-    "start": 87.289,
-    "speech": 1.16
+    "start": 91.534,
+    "speech": 1.214
    },
-   "duration_sec": 1.46
+   "duration_sec": 1.514
   },
   {
    "id": "b06_s039",
@@ -10392,10 +10392,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 88.749,
-    "speech": 3.799
+    "start": 93.048,
+    "speech": 3.908
    },
-   "duration_sec": 4.099
+   "duration_sec": 4.208
   },
   {
    "id": "b06_s040",
@@ -10445,10 +10445,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 92.848,
-    "speech": 2.162
+    "start": 97.256,
+    "speech": 2.325
    },
-   "duration_sec": 2.462
+   "duration_sec": 2.625
   },
   {
    "id": "b06_s041",
@@ -10496,10 +10496,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 95.31,
-    "speech": 0.736
+    "start": 99.881,
+    "speech": 0.785
    },
-   "duration_sec": 1.036
+   "duration_sec": 1.085
   },
   {
    "id": "b06_s042",
@@ -10548,10 +10548,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 96.346,
-    "speech": 1.4
+    "start": 100.966,
+    "speech": 1.439
    },
-   "duration_sec": 1.7
+   "duration_sec": 1.739
   },
   {
    "id": "b06_s043",
@@ -10603,10 +10603,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 98.046,
-    "speech": 1.897
+    "start": 102.705,
+    "speech": 2.061
    },
-   "duration_sec": 2.197
+   "duration_sec": 2.361
   },
   {
    "id": "b06_s044",
@@ -10654,10 +10654,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B06.wav",
-    "start": 100.243,
-    "speech": 0.675
+    "start": 105.066,
+    "speech": 0.745
    },
-   "duration_sec": 1.575
+   "duration_sec": 2.245
   },
   {
    "id": "b07_s001",
@@ -10723,9 +10723,9 @@
    "audio": {
     "beat_file": "B07.wav",
     "start": 0.0,
-    "speech": 1.3
+    "speech": 1.387
    },
-   "duration_sec": 1.6
+   "duration_sec": 1.687
   },
   {
    "id": "b07_s002",
@@ -10778,10 +10778,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 1.6,
-    "speech": 1.854
+    "start": 1.687,
+    "speech": 1.978
    },
-   "duration_sec": 2.154
+   "duration_sec": 2.278
   },
   {
    "id": "b07_s003",
@@ -10834,10 +10834,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 3.754,
-    "speech": 1.578
+    "start": 3.965,
+    "speech": 1.645
    },
-   "duration_sec": 1.878
+   "duration_sec": 1.945
   },
   {
    "id": "b07_s004",
@@ -10891,10 +10891,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 5.632,
-    "speech": 2.611
+    "start": 5.91,
+    "speech": 2.863
    },
-   "duration_sec": 2.911
+   "duration_sec": 3.163
   },
   {
    "id": "b07_s005",
@@ -10948,10 +10948,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 8.543,
-    "speech": 2.111
+    "start": 9.073,
+    "speech": 2.157
    },
-   "duration_sec": 2.411
+   "duration_sec": 2.457
   },
   {
    "id": "b07_s006",
@@ -11005,10 +11005,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 10.954,
-    "speech": 2.152
+    "start": 11.53,
+    "speech": 2.312
    },
-   "duration_sec": 2.452
+   "duration_sec": 2.612
   },
   {
    "id": "b07_s007",
@@ -11061,10 +11061,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 13.406,
-    "speech": 1.45
+    "start": 14.142,
+    "speech": 1.55
    },
-   "duration_sec": 1.75
+   "duration_sec": 1.85
   },
   {
    "id": "b07_s008",
@@ -11117,10 +11117,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 15.156,
-    "speech": 1.548
+    "start": 15.992,
+    "speech": 1.671
    },
-   "duration_sec": 1.848
+   "duration_sec": 1.971
   },
   {
    "id": "b07_s009",
@@ -11176,10 +11176,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 17.004,
-    "speech": 4.438
+    "start": 17.963,
+    "speech": 4.649
    },
-   "duration_sec": 4.738
+   "duration_sec": 4.949
   },
   {
    "id": "b07_s010",
@@ -11233,10 +11233,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 21.742,
-    "speech": 2.465
+    "start": 22.912,
+    "speech": 2.644
    },
-   "duration_sec": 2.765
+   "duration_sec": 2.944
   },
   {
    "id": "b07_s011",
@@ -11292,10 +11292,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 24.507,
-    "speech": 2.357
+    "start": 25.856,
+    "speech": 2.579
    },
-   "duration_sec": 2.657
+   "duration_sec": 2.879
   },
   {
    "id": "b07_s012",
@@ -11349,10 +11349,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 27.164,
-    "speech": 3.299
+    "start": 28.735,
+    "speech": 3.453
    },
-   "duration_sec": 3.599
+   "duration_sec": 3.753
   },
   {
    "id": "b07_s013",
@@ -11406,10 +11406,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 30.763,
-    "speech": 2.064
+    "start": 32.488,
+    "speech": 2.113
    },
-   "duration_sec": 2.364
+   "duration_sec": 2.413
   },
   {
    "id": "b07_s014",
@@ -11466,10 +11466,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 33.127,
-    "speech": 3.633
+    "start": 34.901,
+    "speech": 3.889
    },
-   "duration_sec": 3.933
+   "duration_sec": 4.189
   },
   {
    "id": "b07_s015",
@@ -11523,10 +11523,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 37.06,
-    "speech": 2.018
+    "start": 39.09,
+    "speech": 2.094
    },
-   "duration_sec": 2.318
+   "duration_sec": 2.394
   },
   {
    "id": "b07_s016",
@@ -11579,10 +11579,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 39.378,
-    "speech": 1.895
+    "start": 41.484,
+    "speech": 2.065
    },
-   "duration_sec": 2.195
+   "duration_sec": 2.365
   },
   {
    "id": "b07_s017",
@@ -11634,10 +11634,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 41.573,
-    "speech": 1.044
+    "start": 43.849,
+    "speech": 1.157
    },
-   "duration_sec": 1.344
+   "duration_sec": 1.457
   },
   {
    "id": "b07_s018",
@@ -11690,10 +11690,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 42.917,
-    "speech": 1.4
+    "start": 45.306,
+    "speech": 1.487
    },
-   "duration_sec": 1.7
+   "duration_sec": 1.787
   },
   {
    "id": "b07_s019",
@@ -11747,10 +11747,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 44.617,
-    "speech": 1.888
+    "start": 47.093,
+    "speech": 2.004
    },
-   "duration_sec": 2.188
+   "duration_sec": 2.304
   },
   {
    "id": "b07_s020",
@@ -11803,10 +11803,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 46.805,
-    "speech": 1.255
+    "start": 49.397,
+    "speech": 1.346
    },
-   "duration_sec": 1.555
+   "duration_sec": 1.646
   },
   {
    "id": "b07_s021",
@@ -11858,10 +11858,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 48.36,
-    "speech": 0.975
+    "start": 51.043,
+    "speech": 1.003
    },
-   "duration_sec": 1.275
+   "duration_sec": 1.303
   },
   {
    "id": "b07_s022",
@@ -11913,10 +11913,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 49.635,
-    "speech": 0.853
+    "start": 52.346,
+    "speech": 0.96
    },
-   "duration_sec": 1.153
+   "duration_sec": 1.26
   },
   {
    "id": "b07_s023",
@@ -11970,10 +11970,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 50.788,
-    "speech": 2.255
+    "start": 53.606,
+    "speech": 2.318
    },
-   "duration_sec": 2.555
+   "duration_sec": 2.618
   },
   {
    "id": "b07_s024",
@@ -12028,10 +12028,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 53.343,
-    "speech": 3.723
+    "start": 56.224,
+    "speech": 3.885
    },
-   "duration_sec": 4.023
+   "duration_sec": 4.185
   },
   {
    "id": "b07_s025",
@@ -12086,10 +12086,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 57.366,
-    "speech": 4.139
+    "start": 60.409,
+    "speech": 4.338
    },
-   "duration_sec": 4.439
+   "duration_sec": 4.638
   },
   {
    "id": "b07_s026",
@@ -12143,10 +12143,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 61.805,
-    "speech": 1.685
+    "start": 65.047,
+    "speech": 1.81
    },
-   "duration_sec": 1.985
+   "duration_sec": 2.11
   },
   {
    "id": "b07_s027",
@@ -12200,10 +12200,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 63.79,
-    "speech": 2.284
+    "start": 67.157,
+    "speech": 2.392
    },
-   "duration_sec": 2.584
+   "duration_sec": 2.692
   },
   {
    "id": "b07_s028",
@@ -12256,10 +12256,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 66.374,
-    "speech": 1.124
+    "start": 69.849,
+    "speech": 1.188
    },
-   "duration_sec": 1.424
+   "duration_sec": 1.488
   },
   {
    "id": "b07_s029",
@@ -12313,10 +12313,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 67.798,
-    "speech": 1.224
+    "start": 71.337,
+    "speech": 1.254
    },
-   "duration_sec": 1.974
+   "duration_sec": 2.004
   },
   {
    "id": "b07_s030",
@@ -12369,10 +12369,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 69.772,
-    "speech": 1.905
+    "start": 73.341,
+    "speech": 1.98
    },
-   "duration_sec": 2.205
+   "duration_sec": 2.28
   },
   {
    "id": "b07_s031",
@@ -12425,10 +12425,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 71.977,
-    "speech": 1.4
+    "start": 75.621,
+    "speech": 1.559
    },
-   "duration_sec": 1.7
+   "duration_sec": 1.859
   },
   {
    "id": "b07_s032",
@@ -12481,10 +12481,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 73.677,
-    "speech": 1.752
+    "start": 77.48,
+    "speech": 1.861
    },
-   "duration_sec": 2.052
+   "duration_sec": 2.161
   },
   {
    "id": "b07_s033",
@@ -12539,10 +12539,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 75.729,
-    "speech": 3.517
+    "start": 79.641,
+    "speech": 3.764
    },
-   "duration_sec": 3.817
+   "duration_sec": 4.064
   },
   {
    "id": "b07_s034",
@@ -12595,10 +12595,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 79.546,
-    "speech": 2.144
+    "start": 83.705,
+    "speech": 2.284
    },
-   "duration_sec": 2.444
+   "duration_sec": 2.584
   },
   {
    "id": "b07_s035",
@@ -12660,10 +12660,10 @@
    },
    "audio": {
     "beat_file": "B07.wav",
-    "start": 81.99,
-    "speech": 2.91
+    "start": 86.289,
+    "speech": 3.014
    },
-   "duration_sec": 3.21
+   "duration_sec": 3.314
   },
   {
    "id": "b07_s036",
@@ -12716,10 +12716,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 85.2,
-    "speech": 1.732
+    "start": 89.603,
+    "speech": 1.807
    },
-   "duration_sec": 2.032
+   "duration_sec": 2.107
   },
   {
    "id": "b07_s037",
@@ -12771,10 +12771,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 87.232,
-    "speech": 1.351
+    "start": 91.71,
+    "speech": 1.412
    },
-   "duration_sec": 1.651
+   "duration_sec": 1.712
   },
   {
    "id": "b07_s038",
@@ -12828,10 +12828,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 88.883,
-    "speech": 2.113
+    "start": 93.422,
+    "speech": 2.196
    },
-   "duration_sec": 2.413
+   "duration_sec": 2.496
   },
   {
    "id": "b07_s039",
@@ -12886,10 +12886,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 91.296,
-    "speech": 2.642
+    "start": 95.918,
+    "speech": 2.865
    },
-   "duration_sec": 2.942
+   "duration_sec": 3.165
   },
   {
    "id": "b07_s040",
@@ -12942,10 +12942,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 94.238,
-    "speech": 2.335
+    "start": 99.083,
+    "speech": 2.463
    },
-   "duration_sec": 2.635
+   "duration_sec": 2.763
   },
   {
    "id": "b07_s041",
@@ -12998,10 +12998,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 96.873,
-    "speech": 1.216
+    "start": 101.846,
+    "speech": 1.291
    },
-   "duration_sec": 1.516
+   "duration_sec": 1.591
   },
   {
    "id": "b07_s042",
@@ -13054,10 +13054,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 98.389,
-    "speech": 1.48
+    "start": 103.437,
+    "speech": 1.562
    },
-   "duration_sec": 1.78
+   "duration_sec": 1.862
   },
   {
    "id": "b07_s043",
@@ -13112,10 +13112,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 100.169,
-    "speech": 2.983
+    "start": 105.299,
+    "speech": 3.136
    },
-   "duration_sec": 3.283
+   "duration_sec": 3.436
   },
   {
    "id": "b07_s044",
@@ -13170,10 +13170,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 103.452,
-    "speech": 1.396
+    "start": 108.735,
+    "speech": 1.481
    },
-   "duration_sec": 1.696
+   "duration_sec": 1.781
   },
   {
    "id": "b07_s045",
@@ -13225,10 +13225,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B07.wav",
-    "start": 105.148,
-    "speech": 0.892
+    "start": 110.516,
+    "speech": 0.94
    },
-   "duration_sec": 1.792
+   "duration_sec": 2.44
   },
   {
    "id": "b08_s001",
@@ -13294,9 +13294,9 @@
    "audio": {
     "beat_file": "B08.wav",
     "start": 0.0,
-    "speech": 1.114
+    "speech": 1.253
    },
-   "duration_sec": 1.414
+   "duration_sec": 1.553
   },
   {
    "id": "b08_s002",
@@ -13350,10 +13350,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 1.414,
-    "speech": 2.323
+    "start": 1.553,
+    "speech": 2.44
    },
-   "duration_sec": 2.623
+   "duration_sec": 2.74
   },
   {
    "id": "b08_s003",
@@ -13405,10 +13405,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 4.037,
-    "speech": 1.134
+    "start": 4.293,
+    "speech": 1.229
    },
-   "duration_sec": 1.434
+   "duration_sec": 1.529
   },
   {
    "id": "b08_s004a",
@@ -13464,10 +13464,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 5.471,
-    "speech": 4.754
+    "start": 5.822,
+    "speech": 5.072
    },
-   "duration_sec": 2.707
+   "duration_sec": 2.888
   },
   {
    "id": "b08_s004b",
@@ -13523,10 +13523,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 5.471,
-    "speech": 4.754
+    "start": 5.822,
+    "speech": 5.072
    },
-   "duration_sec": 2.347
+   "duration_sec": 2.484
   },
   {
    "id": "b08_s005",
@@ -13580,10 +13580,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 10.525,
-    "speech": 2.637
+    "start": 11.194,
+    "speech": 2.763
    },
-   "duration_sec": 2.937
+   "duration_sec": 3.063
   },
   {
    "id": "b08_s006",
@@ -13637,10 +13637,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 13.462,
-    "speech": 2.443
+    "start": 14.257,
+    "speech": 2.531
    },
-   "duration_sec": 2.743
+   "duration_sec": 2.831
   },
   {
    "id": "b08_s007",
@@ -13693,10 +13693,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 16.205,
-    "speech": 1.617
+    "start": 17.088,
+    "speech": 1.701
    },
-   "duration_sec": 1.917
+   "duration_sec": 2.001
   },
   {
    "id": "b08_s008",
@@ -13750,10 +13750,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 18.122,
-    "speech": 2.707
+    "start": 19.089,
+    "speech": 2.786
    },
-   "duration_sec": 3.007
+   "duration_sec": 3.086
   },
   {
    "id": "b08_s009",
@@ -13807,10 +13807,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 21.129,
-    "speech": 1.727
+    "start": 22.175,
+    "speech": 1.847
    },
-   "duration_sec": 2.027
+   "duration_sec": 2.147
   },
   {
    "id": "b08_s010",
@@ -13862,10 +13862,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 23.156,
-    "speech": 0.898
+    "start": 24.322,
+    "speech": 0.977
    },
-   "duration_sec": 1.198
+   "duration_sec": 1.277
   },
   {
    "id": "b08_s011",
@@ -13919,10 +13919,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 24.354,
-    "speech": 1.643
+    "start": 25.599,
+    "speech": 1.71
    },
-   "duration_sec": 1.943
+   "duration_sec": 2.01
   },
   {
    "id": "b08_s012",
@@ -13977,10 +13977,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 26.297,
-    "speech": 3.368
+    "start": 27.609,
+    "speech": 3.568
    },
-   "duration_sec": 3.668
+   "duration_sec": 3.868
   },
   {
    "id": "b08_s013",
@@ -14033,10 +14033,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 29.965,
-    "speech": 2.307
+    "start": 31.477,
+    "speech": 2.413
    },
-   "duration_sec": 2.607
+   "duration_sec": 2.713
   },
   {
    "id": "b08_s014",
@@ -14089,10 +14089,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 32.572,
-    "speech": 1.904
+    "start": 34.19,
+    "speech": 1.993
    },
-   "duration_sec": 2.204
+   "duration_sec": 2.293
   },
   {
    "id": "b08_s015",
@@ -14144,10 +14144,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 34.776,
-    "speech": 0.975
+    "start": 36.483,
+    "speech": 1.003
    },
-   "duration_sec": 1.275
+   "duration_sec": 1.303
   },
   {
    "id": "b08_s016",
@@ -14199,10 +14199,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 36.051,
-    "speech": 1.083
+    "start": 37.786,
+    "speech": 1.206
    },
-   "duration_sec": 1.383
+   "duration_sec": 1.506
   },
   {
    "id": "b08_s017",
@@ -14255,10 +14255,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 37.434,
-    "speech": 2.226
+    "start": 39.292,
+    "speech": 2.259
    },
-   "duration_sec": 2.526
+   "duration_sec": 2.559
   },
   {
    "id": "b08_s018",
@@ -14313,10 +14313,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 39.96,
-    "speech": 2.941
+    "start": 41.851,
+    "speech": 3.145
    },
-   "duration_sec": 3.241
+   "duration_sec": 3.445
   },
   {
    "id": "b08_s019",
@@ -14373,10 +14373,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 43.201,
-    "speech": 3.093
+    "start": 45.296,
+    "speech": 3.237
    },
-   "duration_sec": 3.393
+   "duration_sec": 3.537
   },
   {
    "id": "b08_s020",
@@ -14429,10 +14429,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 46.594,
-    "speech": 1.091
+    "start": 48.833,
+    "speech": 1.203
    },
-   "duration_sec": 1.391
+   "duration_sec": 1.503
   },
   {
    "id": "b08_s021",
@@ -14485,10 +14485,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 47.985,
-    "speech": 1.389
+    "start": 50.336,
+    "speech": 1.44
    },
-   "duration_sec": 1.689
+   "duration_sec": 1.74
   },
   {
    "id": "b08_s022",
@@ -14542,10 +14542,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 49.674,
-    "speech": 2.899
+    "start": 52.076,
+    "speech": 3.028
    },
-   "duration_sec": 3.199
+   "duration_sec": 3.328
   },
   {
    "id": "b08_s023",
@@ -14599,10 +14599,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 52.873,
-    "speech": 1.028
+    "start": 55.404,
+    "speech": 1.049
    },
-   "duration_sec": 1.778
+   "duration_sec": 1.799
   },
   {
    "id": "b08_s024",
@@ -14657,10 +14657,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 54.651,
-    "speech": 1.467
+    "start": 57.203,
+    "speech": 1.591
    },
-   "duration_sec": 1.767
+   "duration_sec": 1.891
   },
   {
    "id": "b08_s025",
@@ -14713,10 +14713,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 56.418,
-    "speech": 1.283
+    "start": 59.094,
+    "speech": 1.358
    },
-   "duration_sec": 1.583
+   "duration_sec": 1.658
   },
   {
    "id": "b08_s026",
@@ -14769,10 +14769,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 58.001,
-    "speech": 1.519
+    "start": 60.752,
+    "speech": 1.594
    },
-   "duration_sec": 1.819
+   "duration_sec": 1.894
   },
   {
    "id": "b08_s027",
@@ -14826,10 +14826,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 59.82,
-    "speech": 2.07
+    "start": 62.646,
+    "speech": 2.192
    },
-   "duration_sec": 2.37
+   "duration_sec": 2.492
   },
   {
    "id": "b08_s028",
@@ -14882,10 +14882,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 62.19,
-    "speech": 1.554
+    "start": 65.138,
+    "speech": 1.692
    },
-   "duration_sec": 1.854
+   "duration_sec": 1.992
   },
   {
    "id": "b08_s029",
@@ -14940,10 +14940,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 64.044,
-    "speech": 1.441
+    "start": 67.13,
+    "speech": 1.525
    },
-   "duration_sec": 1.741
+   "duration_sec": 1.825
   },
   {
    "id": "b08_s030",
@@ -14995,10 +14995,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 65.785,
-    "speech": 0.818
+    "start": 68.955,
+    "speech": 0.882
    },
-   "duration_sec": 1.118
+   "duration_sec": 1.182
   },
   {
    "id": "b08_s031",
@@ -15050,10 +15050,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 66.903,
-    "speech": 0.537
+    "start": 70.137,
+    "speech": 0.599
    },
-   "duration_sec": 0.837
+   "duration_sec": 0.899
   },
   {
    "id": "b08_s032",
@@ -15109,10 +15109,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 67.74,
-    "speech": 2.796
+    "start": 71.036,
+    "speech": 2.905
    },
-   "duration_sec": 3.096
+   "duration_sec": 3.205
   },
   {
    "id": "b08_s033",
@@ -15166,10 +15166,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 70.836,
-    "speech": 2.27
+    "start": 74.241,
+    "speech": 2.411
    },
-   "duration_sec": 2.57
+   "duration_sec": 2.711
   },
   {
    "id": "b08_s034",
@@ -15222,10 +15222,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 73.406,
-    "speech": 1.426
+    "start": 76.952,
+    "speech": 1.503
    },
-   "duration_sec": 1.726
+   "duration_sec": 1.803
   },
   {
    "id": "b08_s035",
@@ -15278,10 +15278,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 75.132,
-    "speech": 1.506
+    "start": 78.755,
+    "speech": 1.589
    },
-   "duration_sec": 1.806
+   "duration_sec": 1.889
   },
   {
    "id": "b08_s036",
@@ -15334,10 +15334,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 76.938,
-    "speech": 1.516
+    "start": 80.644,
+    "speech": 1.65
    },
-   "duration_sec": 1.816
+   "duration_sec": 1.95
   },
   {
    "id": "b08_s037",
@@ -15399,10 +15399,10 @@
    },
    "audio": {
     "beat_file": "B08.wav",
-    "start": 78.754,
-    "speech": 2.186
+    "start": 82.594,
+    "speech": 2.297
    },
-   "duration_sec": 2.486
+   "duration_sec": 2.597
   },
   {
    "id": "b08_s038",
@@ -15455,10 +15455,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 81.24,
-    "speech": 1.76
+    "start": 85.191,
+    "speech": 1.808
    },
-   "duration_sec": 2.06
+   "duration_sec": 2.108
   },
   {
    "id": "b08_s039",
@@ -15511,10 +15511,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 83.3,
-    "speech": 1.13
+    "start": 87.299,
+    "speech": 1.196
    },
-   "duration_sec": 1.43
+   "duration_sec": 1.496
   },
   {
    "id": "b08_s040",
@@ -15567,10 +15567,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B08.wav",
-    "start": 84.73,
-    "speech": 1.15
+    "start": 88.795,
+    "speech": 1.3
    },
-   "duration_sec": 2.05
+   "duration_sec": 2.8
   },
   {
    "id": "b09_s001",
@@ -15636,9 +15636,9 @@
    "audio": {
     "beat_file": "B09.wav",
     "start": 0.0,
-    "speech": 1.01
+    "speech": 1.128
    },
-   "duration_sec": 1.31
+   "duration_sec": 1.428
   },
   {
    "id": "b09_s002",
@@ -15693,10 +15693,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 1.31,
-    "speech": 2.747
+    "start": 1.428,
+    "speech": 2.961
    },
-   "duration_sec": 3.047
+   "duration_sec": 3.261
   },
   {
    "id": "b09_s003",
@@ -15751,10 +15751,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 4.357,
-    "speech": 2.022
+    "start": 4.689,
+    "speech": 2.146
    },
-   "duration_sec": 2.322
+   "duration_sec": 2.446
   },
   {
    "id": "b09_s004",
@@ -15808,10 +15808,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 6.679,
-    "speech": 2.664
+    "start": 7.135,
+    "speech": 2.749
    },
-   "duration_sec": 2.964
+   "duration_sec": 3.049
   },
   {
    "id": "b09_s005",
@@ -15864,10 +15864,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 9.643,
-    "speech": 2.511
+    "start": 10.184,
+    "speech": 2.641
    },
-   "duration_sec": 2.811
+   "duration_sec": 2.941
   },
   {
    "id": "b09_s006",
@@ -15920,10 +15920,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 12.454,
-    "speech": 1.52
+    "start": 13.125,
+    "speech": 1.565
    },
-   "duration_sec": 1.82
+   "duration_sec": 1.865
   },
   {
    "id": "b09_s007",
@@ -15976,10 +15976,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 14.274,
-    "speech": 2.285
+    "start": 14.99,
+    "speech": 2.345
    },
-   "duration_sec": 2.585
+   "duration_sec": 2.645
   },
   {
    "id": "b09_s008",
@@ -16032,10 +16032,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 16.859,
-    "speech": 1.939
+    "start": 17.635,
+    "speech": 1.999
    },
-   "duration_sec": 2.239
+   "duration_sec": 2.299
   },
   {
    "id": "b09_s009",
@@ -16091,10 +16091,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 19.098,
-    "speech": 2.458
+    "start": 19.934,
+    "speech": 2.564
    },
-   "duration_sec": 2.758
+   "duration_sec": 2.864
   },
   {
    "id": "b09_s010",
@@ -16147,10 +16147,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 21.856,
-    "speech": 1.44
+    "start": 22.798,
+    "speech": 1.513
    },
-   "duration_sec": 1.74
+   "duration_sec": 1.813
   },
   {
    "id": "b09_s011",
@@ -16204,10 +16204,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 23.596,
-    "speech": 2.414
+    "start": 24.611,
+    "speech": 2.53
    },
-   "duration_sec": 2.714
+   "duration_sec": 2.83
   },
   {
    "id": "b09_s012",
@@ -16261,10 +16261,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 26.31,
-    "speech": 2.326
+    "start": 27.441,
+    "speech": 2.46
    },
-   "duration_sec": 2.626
+   "duration_sec": 2.76
   },
   {
    "id": "b09_s013",
@@ -16321,10 +16321,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 28.936,
-    "speech": 2.984
+    "start": 30.201,
+    "speech": 3.143
    },
-   "duration_sec": 3.284
+   "duration_sec": 3.443
   },
   {
    "id": "b09_s014",
@@ -16381,10 +16381,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 32.22,
-    "speech": 3.189
+    "start": 33.644,
+    "speech": 3.377
    },
-   "duration_sec": 3.489
+   "duration_sec": 3.677
   },
   {
    "id": "b09_s015",
@@ -16437,10 +16437,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 35.709,
-    "speech": 2.477
+    "start": 37.321,
+    "speech": 2.536
    },
-   "duration_sec": 2.777
+   "duration_sec": 2.836
   },
   {
    "id": "b09_s016",
@@ -16495,10 +16495,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 38.486,
-    "speech": 3.804
+    "start": 40.157,
+    "speech": 4.048
    },
-   "duration_sec": 4.104
+   "duration_sec": 4.348
   },
   {
    "id": "b09_s017",
@@ -16552,10 +16552,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 42.59,
-    "speech": 3.076
+    "start": 44.505,
+    "speech": 3.203
    },
-   "duration_sec": 3.376
+   "duration_sec": 3.503
   },
   {
    "id": "b09_s018",
@@ -16610,10 +16610,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 45.966,
-    "speech": 1.738
+    "start": 48.008,
+    "speech": 1.809
    },
-   "duration_sec": 2.038
+   "duration_sec": 2.109
   },
   {
    "id": "b09_s019",
@@ -16665,10 +16665,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 48.004,
-    "speech": 0.913
+    "start": 50.117,
+    "speech": 0.968
    },
-   "duration_sec": 1.213
+   "duration_sec": 1.268
   },
   {
    "id": "b09_s020",
@@ -16721,10 +16721,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 49.217,
-    "speech": 1.312
+    "start": 51.385,
+    "speech": 1.412
    },
-   "duration_sec": 1.612
+   "duration_sec": 1.712
   },
   {
    "id": "b09_s021",
@@ -16779,10 +16779,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 50.829,
-    "speech": 1.716
+    "start": 53.097,
+    "speech": 1.812
    },
-   "duration_sec": 2.016
+   "duration_sec": 2.112
   },
   {
    "id": "b09_s022",
@@ -16835,10 +16835,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 52.845,
-    "speech": 1.857
+    "start": 55.209,
+    "speech": 1.974
    },
-   "duration_sec": 2.157
+   "duration_sec": 2.274
   },
   {
    "id": "b09_s023",
@@ -16891,10 +16891,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 55.002,
-    "speech": 1.988
+    "start": 57.483,
+    "speech": 2.078
    },
-   "duration_sec": 2.288
+   "duration_sec": 2.378
   },
   {
    "id": "b09_s024",
@@ -16948,10 +16948,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 57.29,
-    "speech": 3.325
+    "start": 59.861,
+    "speech": 3.542
    },
-   "duration_sec": 3.625
+   "duration_sec": 3.842
   },
   {
    "id": "b09_s025",
@@ -17004,10 +17004,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 60.915,
-    "speech": 1.543
+    "start": 63.703,
+    "speech": 1.608
    },
-   "duration_sec": 1.843
+   "duration_sec": 1.908
   },
   {
    "id": "b09_s026",
@@ -17060,10 +17060,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 62.758,
-    "speech": 1.753
+    "start": 65.611,
+    "speech": 1.822
    },
-   "duration_sec": 2.053
+   "duration_sec": 2.122
   },
   {
    "id": "b09_s027",
@@ -17116,10 +17116,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B09.wav",
-    "start": 64.811,
-    "speech": 1.275
+    "start": 67.733,
+    "speech": 1.387
    },
-   "duration_sec": 2.175
+   "duration_sec": 2.887
   },
   {
    "id": "b10_s001",
@@ -17185,9 +17185,9 @@
    "audio": {
     "beat_file": "B10.wav",
     "start": 0.0,
-    "speech": 0.949
+    "speech": 1.017
    },
-   "duration_sec": 1.249
+   "duration_sec": 1.317
   },
   {
    "id": "b10_s002",
@@ -17242,10 +17242,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 1.249,
-    "speech": 1.755
+    "start": 1.317,
+    "speech": 1.882
    },
-   "duration_sec": 2.055
+   "duration_sec": 2.182
   },
   {
    "id": "b10_s003",
@@ -17302,10 +17302,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 3.304,
-    "speech": 2.911
+    "start": 3.499,
+    "speech": 3.231
    },
-   "duration_sec": 3.211
+   "duration_sec": 3.531
   },
   {
    "id": "b10_s004",
@@ -17359,10 +17359,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 6.515,
-    "speech": 2.601
+    "start": 7.03,
+    "speech": 2.714
    },
-   "duration_sec": 2.901
+   "duration_sec": 3.014
   },
   {
    "id": "b10_s005",
@@ -17416,10 +17416,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 9.416,
-    "speech": 2.205
+    "start": 10.044,
+    "speech": 2.264
    },
-   "duration_sec": 2.505
+   "duration_sec": 2.564
   },
   {
    "id": "b10_s006",
@@ -17472,10 +17472,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 11.921,
-    "speech": 1.18
+    "start": 12.608,
+    "speech": 1.285
    },
-   "duration_sec": 1.48
+   "duration_sec": 1.585
   },
   {
    "id": "b10_s007",
@@ -17531,10 +17531,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 13.401,
-    "speech": 2.336
+    "start": 14.193,
+    "speech": 2.463
    },
-   "duration_sec": 2.636
+   "duration_sec": 2.763
   },
   {
    "id": "b10_s008",
@@ -17595,10 +17595,10 @@
    },
    "audio": {
     "beat_file": "B10.wav",
-    "start": 16.037,
-    "speech": 2.394
+    "start": 16.956,
+    "speech": 2.609
    },
-   "duration_sec": 2.694
+   "duration_sec": 2.909
   },
   {
    "id": "b10_s009",
@@ -17652,10 +17652,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 18.731,
-    "speech": 2.487
+    "start": 19.865,
+    "speech": 2.602
    },
-   "duration_sec": 2.787
+   "duration_sec": 2.902
   },
   {
    "id": "b10_s010",
@@ -17710,10 +17710,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 21.518,
-    "speech": 3.019
+    "start": 22.767,
+    "speech": 3.294
    },
-   "duration_sec": 3.319
+   "duration_sec": 3.594
   },
   {
    "id": "b10_s011",
@@ -17767,10 +17767,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 24.837,
-    "speech": 2.084
+    "start": 26.361,
+    "speech": 2.197
    },
-   "duration_sec": 2.384
+   "duration_sec": 2.497
   },
   {
    "id": "b10_s012",
@@ -17825,10 +17825,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 27.221,
-    "speech": 2.531
+    "start": 28.858,
+    "speech": 2.729
    },
-   "duration_sec": 2.831
+   "duration_sec": 3.029
   },
   {
    "id": "b10_s013",
@@ -17881,10 +17881,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 30.052,
-    "speech": 1.292
+    "start": 31.887,
+    "speech": 1.433
    },
-   "duration_sec": 1.592
+   "duration_sec": 1.733
   },
   {
    "id": "b10_s014",
@@ -17937,10 +17937,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 31.644,
-    "speech": 1.624
+    "start": 33.62,
+    "speech": 1.683
    },
-   "duration_sec": 1.924
+   "duration_sec": 1.983
   },
   {
    "id": "b10_s015",
@@ -17994,10 +17994,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 33.568,
-    "speech": 2.294
+    "start": 35.603,
+    "speech": 2.428
    },
-   "duration_sec": 2.594
+   "duration_sec": 2.728
   },
   {
    "id": "b10_s016",
@@ -18050,10 +18050,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 36.162,
-    "speech": 1.32
+    "start": 38.331,
+    "speech": 1.376
    },
-   "duration_sec": 1.62
+   "duration_sec": 1.676
   },
   {
    "id": "b10_s017",
@@ -18105,10 +18105,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 37.782,
-    "speech": 1.05
+    "start": 40.007,
+    "speech": 1.106
    },
-   "duration_sec": 1.35
+   "duration_sec": 1.406
   },
   {
    "id": "b10_s018",
@@ -18160,10 +18160,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 39.132,
-    "speech": 0.975
+    "start": 41.413,
+    "speech": 1.003
    },
-   "duration_sec": 1.275
+   "duration_sec": 1.303
   },
   {
    "id": "b10_s019",
@@ -18216,10 +18216,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 40.407,
-    "speech": 1.118
+    "start": 42.716,
+    "speech": 1.178
    },
-   "duration_sec": 1.418
+   "duration_sec": 1.478
   },
   {
    "id": "b10_s020",
@@ -18276,10 +18276,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 41.825,
-    "speech": 3.256
+    "start": 44.194,
+    "speech": 3.424
    },
-   "duration_sec": 3.556
+   "duration_sec": 3.724
   },
   {
    "id": "b10_s021",
@@ -18334,10 +18334,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 45.381,
-    "speech": 2.936
+    "start": 47.918,
+    "speech": 3.095
    },
-   "duration_sec": 3.236
+   "duration_sec": 3.395
   },
   {
    "id": "b10_s022",
@@ -18392,10 +18392,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 48.617,
-    "speech": 4.24
+    "start": 51.313,
+    "speech": 4.521
    },
-   "duration_sec": 4.54
+   "duration_sec": 4.821
   },
   {
    "id": "b10_s023",
@@ -18448,10 +18448,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 53.157,
-    "speech": 1.165
+    "start": 56.134,
+    "speech": 1.221
    },
-   "duration_sec": 1.465
+   "duration_sec": 1.521
   },
   {
    "id": "b10_s024",
@@ -18508,10 +18508,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 54.622,
-    "speech": 4.28
+    "start": 57.655,
+    "speech": 4.659
    },
-   "duration_sec": 4.58
+   "duration_sec": 4.959
   },
   {
    "id": "b10_s025",
@@ -18565,10 +18565,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 59.202,
-    "speech": 1.221
+    "start": 62.614,
+    "speech": 1.284
    },
-   "duration_sec": 1.971
+   "duration_sec": 2.034
   },
   {
    "id": "b10_s026",
@@ -18623,10 +18623,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 61.173,
-    "speech": 2.686
+    "start": 64.648,
+    "speech": 2.81
    },
-   "duration_sec": 2.986
+   "duration_sec": 3.11
   },
   {
    "id": "b10_s027",
@@ -18679,10 +18679,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 64.159,
-    "speech": 1.236
+    "start": 67.758,
+    "speech": 1.292
    },
-   "duration_sec": 1.536
+   "duration_sec": 1.592
   },
   {
    "id": "b10_s028",
@@ -18737,10 +18737,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 65.695,
-    "speech": 3.076
+    "start": 69.35,
+    "speech": 3.156
    },
-   "duration_sec": 3.376
+   "duration_sec": 3.456
   },
   {
    "id": "b10_s029",
@@ -18793,10 +18793,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 69.071,
-    "speech": 1.804
+    "start": 72.806,
+    "speech": 1.915
    },
-   "duration_sec": 2.104
+   "duration_sec": 2.215
   },
   {
    "id": "b10_s030",
@@ -18848,10 +18848,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 71.175,
-    "speech": 1.083
+    "start": 75.021,
+    "speech": 1.11
    },
-   "duration_sec": 1.383
+   "duration_sec": 1.41
   },
   {
    "id": "b10_s031",
@@ -18904,10 +18904,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 72.558,
-    "speech": 1.81
+    "start": 76.431,
+    "speech": 1.907
    },
-   "duration_sec": 2.11
+   "duration_sec": 2.207
   },
   {
    "id": "b10_s032",
@@ -18960,10 +18960,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 74.668,
-    "speech": 2.069
+    "start": 78.638,
+    "speech": 2.248
    },
-   "duration_sec": 2.369
+   "duration_sec": 2.548
   },
   {
    "id": "b10_s033",
@@ -19015,10 +19015,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 77.037,
-    "speech": 0.803
+    "start": 81.186,
+    "speech": 0.854
    },
-   "duration_sec": 1.103
+   "duration_sec": 1.154
   },
   {
    "id": "b10_s034",
@@ -19070,10 +19070,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 78.14,
-    "speech": 0.537
+    "start": 82.34,
+    "speech": 0.599
    },
-   "duration_sec": 0.837
+   "duration_sec": 0.899
   },
   {
    "id": "b10_s035",
@@ -19125,10 +19125,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B10.wav",
-    "start": 78.977,
-    "speech": 1.104
+    "start": 83.239,
+    "speech": 1.179
    },
-   "duration_sec": 2.004
+   "duration_sec": 2.679
   },
   {
    "id": "b11_s001",
@@ -19190,9 +19190,9 @@
    "audio": {
     "beat_file": "B11.wav",
     "start": 0.0,
-    "speech": 1.055
+    "speech": 1.26
    },
-   "duration_sec": 1.355
+   "duration_sec": 1.56
   },
   {
    "id": "b11_s002",
@@ -19242,10 +19242,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 1.355,
-    "speech": 3.132
+    "start": 1.56,
+    "speech": 3.234
    },
-   "duration_sec": 3.432
+   "duration_sec": 3.534
   },
   {
    "id": "b11_s003",
@@ -19295,10 +19295,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 4.787,
-    "speech": 2.687
+    "start": 5.094,
+    "speech": 2.862
    },
-   "duration_sec": 2.987
+   "duration_sec": 3.162
   },
   {
    "id": "b11_s004",
@@ -19356,10 +19356,10 @@
    },
    "audio": {
     "beat_file": "B11.wav",
-    "start": 7.774,
-    "speech": 2.208
+    "start": 8.256,
+    "speech": 2.239
    },
-   "duration_sec": 2.508
+   "duration_sec": 2.539
   },
   {
    "id": "b11_s005",
@@ -19410,10 +19410,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 10.282,
-    "speech": 1.365
+    "start": 10.795,
+    "speech": 1.476
    },
-   "duration_sec": 1.665
+   "duration_sec": 1.776
   },
   {
    "id": "b11_s006",
@@ -19464,10 +19464,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 11.947,
-    "speech": 1.899
+    "start": 12.571,
+    "speech": 1.945
    },
-   "duration_sec": 2.199
+   "duration_sec": 2.245
   },
   {
    "id": "b11_s007",
@@ -19520,10 +19520,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 14.146,
-    "speech": 2.502
+    "start": 14.816,
+    "speech": 2.689
    },
-   "duration_sec": 2.802
+   "duration_sec": 2.989
   },
   {
    "id": "b11_s008",
@@ -19575,10 +19575,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 16.948,
-    "speech": 2.495
+    "start": 17.805,
+    "speech": 2.687
    },
-   "duration_sec": 2.795
+   "duration_sec": 2.987
   },
   {
    "id": "b11_s009",
@@ -19630,10 +19630,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 19.743,
-    "speech": 2.72
+    "start": 20.792,
+    "speech": 2.936
    },
-   "duration_sec": 3.02
+   "duration_sec": 3.236
   },
   {
    "id": "b11_s010",
@@ -19685,10 +19685,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 22.763,
-    "speech": 1.737
+    "start": 24.028,
+    "speech": 1.816
    },
-   "duration_sec": 2.037
+   "duration_sec": 2.116
   },
   {
    "id": "b11_s011",
@@ -19741,10 +19741,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 24.8,
-    "speech": 2.986
+    "start": 26.144,
+    "speech": 3.159
    },
-   "duration_sec": 3.286
+   "duration_sec": 3.459
   },
   {
    "id": "b11_s012",
@@ -19795,10 +19795,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 28.086,
-    "speech": 2.168
+    "start": 29.603,
+    "speech": 2.253
    },
-   "duration_sec": 2.468
+   "duration_sec": 2.553
   },
   {
    "id": "b11_s013",
@@ -19849,10 +19849,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 30.554,
-    "speech": 1.876
+    "start": 32.156,
+    "speech": 2.005
    },
-   "duration_sec": 2.176
+   "duration_sec": 2.305
   },
   {
    "id": "b11_s014",
@@ -19910,10 +19910,10 @@
    },
    "audio": {
     "beat_file": "B11.wav",
-    "start": 32.73,
-    "speech": 1.154
+    "start": 34.461,
+    "speech": 1.23
    },
-   "duration_sec": 1.454
+   "duration_sec": 1.53
   },
   {
    "id": "b11_s015",
@@ -19971,10 +19971,10 @@
    },
    "audio": {
     "beat_file": "B11.wav",
-    "start": 34.184,
-    "speech": 1.194
+    "start": 35.991,
+    "speech": 1.254
    },
-   "duration_sec": 1.494
+   "duration_sec": 1.554
   },
   {
    "id": "b11_s016",
@@ -20024,10 +20024,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 35.678,
-    "speech": 0.976
+    "start": 37.545,
+    "speech": 1.019
    },
-   "duration_sec": 1.276
+   "duration_sec": 1.319
   },
   {
    "id": "b11_s017",
@@ -20078,10 +20078,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 36.954,
-    "speech": 1.616
+    "start": 38.864,
+    "speech": 1.655
    },
-   "duration_sec": 1.916
+   "duration_sec": 1.955
   },
   {
    "id": "b11_s018",
@@ -20131,10 +20131,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 38.87,
-    "speech": 1.03
+    "start": 40.819,
+    "speech": 1.065
    },
-   "duration_sec": 1.33
+   "duration_sec": 1.365
   },
   {
    "id": "b11_s019",
@@ -20186,10 +20186,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 40.2,
-    "speech": 2.612
+    "start": 42.184,
+    "speech": 2.803
    },
-   "duration_sec": 2.912
+   "duration_sec": 3.103
   },
   {
    "id": "b11_s020",
@@ -20240,10 +20240,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 43.112,
-    "speech": 1.904
+    "start": 45.287,
+    "speech": 1.966
    },
-   "duration_sec": 2.204
+   "duration_sec": 2.266
   },
   {
    "id": "b11_s021",
@@ -20294,10 +20294,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 45.316,
-    "speech": 2.111
+    "start": 47.553,
+    "speech": 2.301
    },
-   "duration_sec": 2.411
+   "duration_sec": 2.601
   },
   {
    "id": "b11_s022",
@@ -20348,10 +20348,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 47.727,
-    "speech": 2.044
+    "start": 50.154,
+    "speech": 2.185
    },
-   "duration_sec": 2.344
+   "duration_sec": 2.485
   },
   {
    "id": "b11_s023",
@@ -20402,10 +20402,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 50.071,
-    "speech": 2.139
+    "start": 52.639,
+    "speech": 2.222
    },
-   "duration_sec": 2.439
+   "duration_sec": 2.522
   },
   {
    "id": "b11_s024",
@@ -20457,10 +20457,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 52.51,
-    "speech": 2.324
+    "start": 55.161,
+    "speech": 2.489
    },
-   "duration_sec": 2.624
+   "duration_sec": 2.789
   },
   {
    "id": "b11_s025",
@@ -20510,10 +20510,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 55.134,
-    "speech": 0.975
+    "start": 57.95,
+    "speech": 1.003
    },
-   "duration_sec": 1.275
+   "duration_sec": 1.303
   },
   {
    "id": "b11_s026",
@@ -20563,10 +20563,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 56.409,
-    "speech": 0.597
+    "start": 59.253,
+    "speech": 0.646
    },
-   "duration_sec": 0.897
+   "duration_sec": 0.946
   },
   {
    "id": "b11_s027",
@@ -20617,10 +20617,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 57.306,
-    "speech": 3.352
+    "start": 60.199,
+    "speech": 3.588
    },
-   "duration_sec": 3.652
+   "duration_sec": 3.888
   },
   {
    "id": "b11_s028",
@@ -20670,10 +20670,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 60.958,
-    "speech": 1.703
+    "start": 64.087,
+    "speech": 1.778
    },
-   "duration_sec": 2.003
+   "duration_sec": 2.078
   },
   {
    "id": "b11_s029",
@@ -20721,10 +20721,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 62.961,
-    "speech": 0.865
+    "start": 66.165,
+    "speech": 0.904
    },
-   "duration_sec": 1.165
+   "duration_sec": 1.204
   },
   {
    "id": "b11_s030",
@@ -20776,10 +20776,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 64.126,
-    "speech": 2.487
+    "start": 67.369,
+    "speech": 2.68
    },
-   "duration_sec": 2.787
+   "duration_sec": 2.98
   },
   {
    "id": "b11_s031",
@@ -20832,10 +20832,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 66.913,
-    "speech": 2.614
+    "start": 70.349,
+    "speech": 2.678
    },
-   "duration_sec": 2.914
+   "duration_sec": 2.978
   },
   {
    "id": "b11_s032",
@@ -20887,10 +20887,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 69.827,
-    "speech": 1.146
+    "start": 73.327,
+    "speech": 1.232
    },
-   "duration_sec": 1.896
+   "duration_sec": 1.982
   },
   {
    "id": "b11_s033",
@@ -20941,10 +20941,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 71.723,
-    "speech": 1.681
+    "start": 75.309,
+    "speech": 1.743
    },
-   "duration_sec": 1.981
+   "duration_sec": 2.043
   },
   {
    "id": "b11_s034",
@@ -20995,10 +20995,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 73.704,
-    "speech": 1.776
+    "start": 77.352,
+    "speech": 1.895
    },
-   "duration_sec": 2.076
+   "duration_sec": 2.195
   },
   {
    "id": "b11_s035",
@@ -21048,10 +21048,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 75.78,
-    "speech": 1.019
+    "start": 79.547,
+    "speech": 1.091
    },
-   "duration_sec": 1.319
+   "duration_sec": 1.391
   },
   {
    "id": "b11_s036",
@@ -21103,10 +21103,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 77.099,
-    "speech": 2.925
+    "start": 80.938,
+    "speech": 3.002
    },
-   "duration_sec": 3.225
+   "duration_sec": 3.302
   },
   {
    "id": "b11_s037",
@@ -21157,10 +21157,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 80.324,
-    "speech": 2.706
+    "start": 84.24,
+    "speech": 2.942
    },
-   "duration_sec": 3.006
+   "duration_sec": 3.242
   },
   {
    "id": "b11_s038",
@@ -21209,10 +21209,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 83.33,
-    "speech": 1.818
+    "start": 87.482,
+    "speech": 1.908
    },
-   "duration_sec": 2.118
+   "duration_sec": 2.208
   },
   {
    "id": "b11_s039",
@@ -21261,10 +21261,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 85.448,
-    "speech": 1.442
+    "start": 89.69,
+    "speech": 1.528
    },
-   "duration_sec": 1.742
+   "duration_sec": 1.828
   },
   {
    "id": "b11_s040",
@@ -21312,10 +21312,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 87.19,
-    "speech": 1.099
+    "start": 91.518,
+    "speech": 1.193
    },
-   "duration_sec": 1.399
+   "duration_sec": 1.493
   },
   {
    "id": "b11_s041",
@@ -21363,10 +21363,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 88.589,
-    "speech": 1.02
+    "start": 93.011,
+    "speech": 1.044
    },
-   "duration_sec": 1.32
+   "duration_sec": 1.344
   },
   {
    "id": "b11_s042",
@@ -21417,10 +21417,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 89.909,
-    "speech": 3.59
+    "start": 94.355,
+    "speech": 3.732
    },
-   "duration_sec": 3.89
+   "duration_sec": 4.032
   },
   {
    "id": "b11_s043",
@@ -21470,10 +21470,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 93.799,
-    "speech": 2.492
+    "start": 98.387,
+    "speech": 2.557
    },
-   "duration_sec": 2.792
+   "duration_sec": 2.857
   },
   {
    "id": "b11_s044",
@@ -21524,10 +21524,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 96.591,
-    "speech": 3.297
+    "start": 101.244,
+    "speech": 3.503
    },
-   "duration_sec": 3.597
+   "duration_sec": 3.803
   },
   {
    "id": "b11_s045",
@@ -21580,10 +21580,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 100.188,
-    "speech": 3.298
+    "start": 105.047,
+    "speech": 3.451
    },
-   "duration_sec": 3.598
+   "duration_sec": 3.751
   },
   {
    "id": "b11_s046",
@@ -21631,10 +21631,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 103.786,
-    "speech": 0.953
+    "start": 108.798,
+    "speech": 0.993
    },
-   "duration_sec": 1.253
+   "duration_sec": 1.293
   },
   {
    "id": "b11_s047",
@@ -21683,10 +21683,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 105.039,
-    "speech": 1.627
+    "start": 110.091,
+    "speech": 1.681
    },
-   "duration_sec": 1.927
+   "duration_sec": 1.981
   },
   {
    "id": "b11_s048",
@@ -21735,10 +21735,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B11.wav",
-    "start": 106.966,
-    "speech": 1.52
+    "start": 112.072,
+    "speech": 1.586
    },
-   "duration_sec": 2.42
+   "duration_sec": 3.086
   },
   {
    "id": "b12_s001",
@@ -21788,9 +21788,9 @@
    "audio": {
     "beat_file": "B12.wav",
     "start": 0.0,
-    "speech": 2.64
+    "speech": 2.832
    },
-   "duration_sec": 2.94
+   "duration_sec": 3.132
   },
   {
    "id": "b12_s002",
@@ -21839,10 +21839,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 2.94,
-    "speech": 2.692
+    "start": 3.132,
+    "speech": 2.905
    },
-   "duration_sec": 2.992
+   "duration_sec": 3.205
   },
   {
    "id": "b12_s003",
@@ -21889,10 +21889,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 5.932,
-    "speech": 1.095
+    "start": 6.337,
+    "speech": 1.229
    },
-   "duration_sec": 1.395
+   "duration_sec": 1.529
   },
   {
    "id": "b12_s004",
@@ -21940,10 +21940,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 7.327,
-    "speech": 1.37
+    "start": 7.866,
+    "speech": 1.445
    },
-   "duration_sec": 1.67
+   "duration_sec": 1.745
   },
   {
    "id": "b12_s005",
@@ -21991,10 +21991,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 8.997,
-    "speech": 1.473
+    "start": 9.611,
+    "speech": 1.601
    },
-   "duration_sec": 1.773
+   "duration_sec": 1.901
   },
   {
    "id": "b12_s006",
@@ -22042,10 +22042,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 10.77,
-    "speech": 1.362
+    "start": 11.512,
+    "speech": 1.477
    },
-   "duration_sec": 1.662
+   "duration_sec": 1.777
   },
   {
    "id": "b12_s007",
@@ -22093,10 +22093,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 12.432,
-    "speech": 1.435
+    "start": 13.289,
+    "speech": 1.565
    },
-   "duration_sec": 1.735
+   "duration_sec": 1.865
   },
   {
    "id": "b12_s008",
@@ -22143,10 +22143,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 14.167,
-    "speech": 0.713
+    "start": 15.154,
+    "speech": 0.765
    },
-   "duration_sec": 1.013
+   "duration_sec": 1.065
   },
   {
    "id": "b12_s009",
@@ -22195,10 +22195,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 15.18,
-    "speech": 1.861
+    "start": 16.219,
+    "speech": 1.905
    },
-   "duration_sec": 2.161
+   "duration_sec": 2.205
   },
   {
    "id": "b12_s010",
@@ -22246,10 +22246,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 17.341,
-    "speech": 1.752
+    "start": 18.424,
+    "speech": 1.878
    },
-   "duration_sec": 2.052
+   "duration_sec": 2.178
   },
   {
    "id": "b12_s011",
@@ -22299,10 +22299,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 19.393,
-    "speech": 2.905
+    "start": 20.602,
+    "speech": 3.003
    },
-   "duration_sec": 3.205
+   "duration_sec": 3.303
   },
   {
    "id": "b12_s012",
@@ -22350,10 +22350,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 22.598,
-    "speech": 2.366
+    "start": 23.905,
+    "speech": 2.467
    },
-   "duration_sec": 2.666
+   "duration_sec": 2.767
   },
   {
    "id": "b12_s013",
@@ -22401,10 +22401,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 25.264,
-    "speech": 1.459
+    "start": 26.672,
+    "speech": 1.601
    },
-   "duration_sec": 1.759
+   "duration_sec": 1.901
   },
   {
    "id": "b12_s014",
@@ -22453,10 +22453,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 27.023,
-    "speech": 2.542
+    "start": 28.573,
+    "speech": 2.797
    },
-   "duration_sec": 2.842
+   "duration_sec": 3.097
   },
   {
    "id": "b12_s015",
@@ -22505,10 +22505,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 29.865,
-    "speech": 2.338
+    "start": 31.67,
+    "speech": 2.488
    },
-   "duration_sec": 2.638
+   "duration_sec": 2.788
   },
   {
    "id": "b12_s016",
@@ -22557,10 +22557,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 32.503,
-    "speech": 2.126
+    "start": 34.458,
+    "speech": 2.197
    },
-   "duration_sec": 2.426
+   "duration_sec": 2.497
   },
   {
    "id": "b12_s017",
@@ -22606,10 +22606,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 34.929,
-    "speech": 2.175
+    "start": 36.955,
+    "speech": 2.274
    },
-   "duration_sec": 2.475
+   "duration_sec": 2.574
   },
   {
    "id": "b12_s018",
@@ -22653,10 +22653,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 37.404,
-    "speech": 0.987
+    "start": 39.529,
+    "speech": 1.0
    },
-   "duration_sec": 1.287
+   "duration_sec": 1.3
   },
   {
    "id": "b12_s019",
@@ -22701,10 +22701,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 38.691,
-    "speech": 1.341
+    "start": 40.829,
+    "speech": 1.374
    },
-   "duration_sec": 1.641
+   "duration_sec": 1.674
   },
   {
    "id": "b12_s020",
@@ -22749,10 +22749,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 40.332,
-    "speech": 2.168
+    "start": 42.503,
+    "speech": 2.253
    },
-   "duration_sec": 2.468
+   "duration_sec": 2.553
   },
   {
    "id": "b12_s021",
@@ -22797,10 +22797,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 42.8,
-    "speech": 1.07
+    "start": 45.056,
+    "speech": 1.137
    },
-   "duration_sec": 1.37
+   "duration_sec": 1.437
   },
   {
    "id": "b12_s022",
@@ -22847,10 +22847,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 44.17,
-    "speech": 2.314
+    "start": 46.493,
+    "speech": 2.378
    },
-   "duration_sec": 2.614
+   "duration_sec": 2.678
   },
   {
    "id": "b12_s023",
@@ -22894,10 +22894,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 46.784,
-    "speech": 0.899
+    "start": 49.171,
+    "speech": 0.942
    },
-   "duration_sec": 1.199
+   "duration_sec": 1.242
   },
   {
    "id": "b12_s024",
@@ -22941,10 +22941,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 47.983,
-    "speech": 0.998
+    "start": 50.413,
+    "speech": 1.045
    },
-   "duration_sec": 1.298
+   "duration_sec": 1.345
   },
   {
    "id": "b12_s025",
@@ -22988,10 +22988,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 49.281,
-    "speech": 0.759
+    "start": 51.758,
+    "speech": 0.847
    },
-   "duration_sec": 1.059
+   "duration_sec": 1.147
   },
   {
    "id": "b12_s026",
@@ -23036,10 +23036,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 50.34,
-    "speech": 1.53
+    "start": 52.905,
+    "speech": 1.645
    },
-   "duration_sec": 1.83
+   "duration_sec": 1.945
   },
   {
    "id": "b12_s027",
@@ -23084,10 +23084,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 52.17,
-    "speech": 1.757
+    "start": 54.85,
+    "speech": 1.802
    },
-   "duration_sec": 2.057
+   "duration_sec": 2.102
   },
   {
    "id": "b12_s028",
@@ -23131,10 +23131,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 54.227,
-    "speech": 0.634
+    "start": 56.952,
+    "speech": 0.681
    },
-   "duration_sec": 0.934
+   "duration_sec": 0.981
   },
   {
    "id": "b12_s029",
@@ -23180,10 +23180,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 55.161,
-    "speech": 1.936
+    "start": 57.933,
+    "speech": 2.016
    },
-   "duration_sec": 2.236
+   "duration_sec": 2.316
   },
   {
    "id": "b12_s030",
@@ -23228,10 +23228,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 57.397,
-    "speech": 1.858
+    "start": 60.249,
+    "speech": 1.946
    },
-   "duration_sec": 2.158
+   "duration_sec": 2.246
   },
   {
    "id": "b12_s031",
@@ -23275,10 +23275,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 59.555,
-    "speech": 0.512
+    "start": 62.495,
+    "speech": 0.584
    },
-   "duration_sec": 0.812
+   "duration_sec": 0.884
   },
   {
    "id": "b12_s032",
@@ -23323,10 +23323,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 60.367,
-    "speech": 2.136
+    "start": 63.379,
+    "speech": 2.252
    },
-   "duration_sec": 2.436
+   "duration_sec": 2.552
   },
   {
    "id": "b12_s033",
@@ -23372,10 +23372,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 62.803,
-    "speech": 2.088
+    "start": 65.931,
+    "speech": 2.122
    },
-   "duration_sec": 2.388
+   "duration_sec": 2.422
   },
   {
    "id": "b12_s034",
@@ -23420,10 +23420,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 65.191,
-    "speech": 1.885
+    "start": 68.353,
+    "speech": 2.017
    },
-   "duration_sec": 2.185
+   "duration_sec": 2.317
   },
   {
    "id": "b12_s035",
@@ -23468,10 +23468,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 67.376,
-    "speech": 1.973
+    "start": 70.67,
+    "speech": 2.057
    },
-   "duration_sec": 2.273
+   "duration_sec": 2.357
   },
   {
    "id": "b12_s036",
@@ -23515,10 +23515,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 69.649,
-    "speech": 0.893
+    "start": 73.027,
+    "speech": 0.924
    },
-   "duration_sec": 1.193
+   "duration_sec": 1.224
   },
   {
    "id": "b12_s037",
@@ -23568,10 +23568,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 70.842,
-    "speech": 2.602
+    "start": 74.251,
+    "speech": 2.708
    },
-   "duration_sec": 2.902
+   "duration_sec": 3.008
   },
   {
    "id": "b12_s038",
@@ -23622,10 +23622,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 73.744,
-    "speech": 3.096
+    "start": 77.259,
+    "speech": 3.189
    },
-   "duration_sec": 3.396
+   "duration_sec": 3.489
   },
   {
    "id": "b12_s039",
@@ -23671,10 +23671,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 77.14,
-    "speech": 2.28
+    "start": 80.748,
+    "speech": 2.465
    },
-   "duration_sec": 2.58
+   "duration_sec": 2.765
   },
   {
    "id": "b12_s040",
@@ -23721,10 +23721,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 79.72,
-    "speech": 3.178
+    "start": 83.513,
+    "speech": 3.419
    },
-   "duration_sec": 3.478
+   "duration_sec": 3.719
   },
   {
    "id": "b12_s041",
@@ -23773,10 +23773,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 83.198,
-    "speech": 3.331
+    "start": 87.232,
+    "speech": 3.472
    },
-   "duration_sec": 3.631
+   "duration_sec": 3.772
   },
   {
    "id": "b12_s042",
@@ -23829,10 +23829,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 86.829,
-    "speech": 2.767
+    "start": 91.004,
+    "speech": 2.85
    },
-   "duration_sec": 3.067
+   "duration_sec": 3.15
   },
   {
    "id": "b12_s043",
@@ -23879,10 +23879,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 89.896,
-    "speech": 2.481
+    "start": 94.154,
+    "speech": 2.657
    },
-   "duration_sec": 2.781
+   "duration_sec": 2.957
   },
   {
    "id": "b12_s044",
@@ -23928,10 +23928,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 92.677,
-    "speech": 2.357
+    "start": 97.111,
+    "speech": 2.469
    },
-   "duration_sec": 2.657
+   "duration_sec": 2.769
   },
   {
    "id": "b12_s045",
@@ -23976,10 +23976,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 95.334,
-    "speech": 2.14
+    "start": 99.88,
+    "speech": 2.215
    },
-   "duration_sec": 2.44
+   "duration_sec": 2.515
   },
   {
    "id": "b12_s046",
@@ -24029,10 +24029,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 97.774,
-    "speech": 2.311
+    "start": 102.395,
+    "speech": 2.403
    },
-   "duration_sec": 2.611
+   "duration_sec": 2.703
   },
   {
    "id": "b12_s047",
@@ -24077,10 +24077,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 100.385,
-    "speech": 1.215
+    "start": 105.098,
+    "speech": 1.363
    },
-   "duration_sec": 1.515
+   "duration_sec": 1.663
   },
   {
    "id": "b12_s048",
@@ -24130,10 +24130,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 101.9,
-    "speech": 2.841
+    "start": 106.761,
+    "speech": 2.991
    },
-   "duration_sec": 3.141
+   "duration_sec": 3.291
   },
   {
    "id": "b12_s049",
@@ -24177,10 +24177,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 105.041,
-    "speech": 1.423
+    "start": 110.052,
+    "speech": 1.571
    },
-   "duration_sec": 1.723
+   "duration_sec": 1.871
   },
   {
    "id": "b12_s050",
@@ -24225,10 +24225,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 106.764,
-    "speech": 1.813
+    "start": 111.923,
+    "speech": 1.928
    },
-   "duration_sec": 2.113
+   "duration_sec": 2.228
   },
   {
    "id": "b12_s051",
@@ -24278,10 +24278,10 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B12.wav",
-    "start": 108.877,
-    "speech": 2.297
+    "start": 114.151,
+    "speech": 2.377
    },
-   "duration_sec": 3.197
+   "duration_sec": 3.877
   }
  ]
 }

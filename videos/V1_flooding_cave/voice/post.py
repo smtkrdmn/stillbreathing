@@ -1,7 +1,7 @@
 import json, re, numpy as np, soundfile as sf, copy
 O='/tmp/claude-0/s/voice/out'; SC='/mnt/project-files/videos/V1_flooding_cave/scenes/v001_scenes.json'
 T=json.load(open(f'{O}/timing.json')); d=json.load(open(SC)); S={s['id']:s for s in d['scenes']}
-sr=24000; GAP,QGAP,BGAP=0.30,0.75,0.9
+sr=24000; GAP,QGAP,BGAP=0.30,0.75,1.5
 def isq(t): w=t.split(); return len(w)<=4 and not t.lower().startswith('or ') and re.search(r'\bor\b',t,re.I)
 cache={}
 new=[]; beats={}; 
@@ -39,7 +39,7 @@ for code,items in beats.items():
         t_glob+=tot; tb+=tot
     w=np.concatenate(parts); sf.write(f'{O}/{code}.wav',w,sr); full.append(w)
 sf.write(f'{O}/full_raw.wav',np.concatenate(full),sr)
-d2=copy.deepcopy(d); d2['scenes']=scenes; d2['voice']={'engine':'Kokoro-82M (kokoro-onnx v1.0, Apache-2.0)','voice':'am_michael','speed':1.0,'gaps':{'line':GAP,'decision_question':QGAP,'beat_end':BGAP}}
+d2=copy.deepcopy(d); d2['scenes']=scenes; d2['voice']={'engine':'Kokoro-82M (kokoro-onnx v1.0, Apache-2.0)','voice':'am_michael','speed':0.93,'gaps':{'line':GAP,'decision_question':QGAP,'beat_end':BGAP}}
 json.dump(d2,open(f'{O}/v002_scenes_timed.json','w'),indent=1)
 open(f'{O}/V1_narration.srt','w').write('\n'.join(srt))
 D=[s['duration_sec'] for s in scenes]

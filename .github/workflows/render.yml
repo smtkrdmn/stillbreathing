@@ -17,6 +17,10 @@ on:
       max_sec:
         description: "Render only the first N seconds (0 = whole video)"
         default: "0"
+  # workflow_dispatch only works once this file is on the default branch.
+  # Until then: push a commit whose message contains "[render]" (whole video) or "[render 120]" (first 120 s).
+  push:
+    branches: ["claude/**"]
 permissions:
   contents: write
 concurrency:
@@ -24,25 +28,32 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[render')
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.p.outputs.matrix }}
       tag: ${{ steps.p.outputs.tag }}
       name: ${{ steps.p.outputs.name }}
+      video: ${{ steps.p.outputs.video }}
+      crf: ${{ steps.p.outputs.crf }}
     steps:
       - uses: actions/checkout@v4
       - id: p
         env:
           GH_TOKEN: ${{ github.token }}
+          MSG: ${{ github.event.head_commit.message }}
         run: |
-          out=$(python3 render/build.py "${{ inputs.video }}")
+          VIDEO="${{ inputs.video || 'videos/V1_flooding_cave' }}"; CHUNK="${{ inputs.chunk_sec || '60' }}"; CRF="${{ inputs.crf || '20' }}"; MAXS="${{ inputs.max_sec || '0' }}"
+          if [ "${{ github.event_name }}" = "push" ]; then MAXS=$(python3 -c "import os,re;m=re.search(r'\[render\s*(\d+)?\]',os.environ['MSG']);print(m.group(1) or 0)"); fi
+          echo "video=$VIDEO" >> "$GITHUB_OUTPUT"; echo "crf=$CRF" >> "$GITHUB_OUTPUT"
+          out=$(python3 render/build.py "$VIDEO")
           echo "$out"
           frames=$(echo "$out" | awk '{print $(NF-1)}')
-          max=$(python3 -c "print(int(float('${{ inputs.max_sec }}')*30))")
+          max=$(python3 -c "print(int(float('$MAXS')*30))")
           if [ "$max" -gt 0 ] && [ "$max" -lt "$frames" ]; then frames=$max; fi
-          step=$(python3 -c "print(int(float('${{ inputs.chunk_sec }}')*30))")
+          step=$(python3 -c "print(int(float('$CHUNK')*30))")
           matrix=$(python3 -c "import json;f=$frames;s=$step;print(json.dumps({'include':[{'i':k,'s':a,'e':min(a+s,f)} for k,a in enumerate(range(0,f,s))]}))")
-          name=$(basename "${{ inputs.video }}")
+          name=$(basename "$VIDEO")
           tag="render-$name-${{ github.run_number }}"
           gh release create "$tag" --draft --target "${{ github.sha }}" --title "Render $name #${{ github.run_number }}" --notes "Frames 0-$frames. Commit ${{ github.sha }}."
           echo "matrix=$matrix" >> "$GITHUB_OUTPUT"; echo "tag=$tag" >> "$GITHUB_OUTPUT"; echo "name=$name" >> "$GITHUB_OUTPUT"
@@ -66,11 +77,11 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Render chunk ${{ matrix.i }} (frames ${{ matrix.s }}-${{ matrix.e }})
         run: |
-          python3 render/build.py "${{ inputs.video }}"
+          python3 render/build.py "${{ needs.plan.outputs.video }}"
           mkdir -p frames
           node render/capture.js "$PWD/out/${{ needs.plan.outputs.name }}.html" frames ${{ matrix.s }} ${{ matrix.e }}
           n=$(printf "%03d" ${{ matrix.i }})
-          ffmpeg -loglevel error -y -framerate 30 -start_number ${{ matrix.s }} -i frames/%05d.png -c:v libx264 -preset medium -crf ${{ inputs.crf }} -pix_fmt yuv420p -r 30 -g 60 "chunk_$n.mp4"
+          ffmpeg -loglevel error -y -framerate 30 -start_number ${{ matrix.s }} -i frames/%05d.png -c:v libx264 -preset medium -crf ${{ needs.plan.outputs.crf }} -pix_fmt yuv420p -r 30 -g 60 "chunk_$n.mp4"
           ls -la "chunk_$n.mp4"
       - name: Upload chunk
         env:
@@ -90,7 +101,7 @@ jobs:
           gh release download "$tag" -p "chunk_*.mp4" -D chunks
           ls chunks | sort | sed "s#^#file 'chunks/#; s#\$#'#" > list.txt
           cat list.txt
-          ffmpeg -loglevel error -y -f concat -safe 0 -i list.txt -i "${{ inputs.video }}/voice/V1_narration_full.opus" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$name.mp4"
+          ffmpeg -loglevel error -y -f concat -safe 0 -i list.txt -i "${{ needs.plan.outputs.video }}/voice/V1_narration_full.opus" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$name.mp4"
           ls -la "$name.mp4"
           gh release upload "$tag" "$name.mp4" --clobber
           for f in chunks/*.mp4; do gh release delete-asset "$tag" "$(basename $f)" -y; done

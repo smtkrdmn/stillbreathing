@@ -1,0 +1,4 @@
+# load order for build.py
+climb.js
+toolkit.js
+shots_b01_b02.js

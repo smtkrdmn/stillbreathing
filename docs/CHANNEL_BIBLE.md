@@ -1,12 +1,12 @@
 # CHANNEL_BIBLE.md
 
-_Version 1.0 — locked 2026-11-30 in the [CHANNEL] thread. Change only by a new decision recorded here._
+_Version 1.3 — 2026-12-01 (narrator changed to Kokoro am_michael); v1.2 — 2026-12-01 (Interactive Shorts added, recap badge); v1.0 locked 2026-11-30 in the [CHANNEL] thread. Change only by a new decision recorded here._
 
 ## 1. Identity — DECIDED 2026-11-30
 
 - **Channel name:** Still Breathing
 - **Handle:** @StillBreathing (fallbacks in order: @StillBreathingTV, @StillBreathingStories). Confirm in YouTube Studio at channel creation.
-- **Format:** Long-form only. Second-person ("you") survival stories in 2D animation, one narrator voice, 20–30 minutes. **No Shorts** (owner decision, 2026-11-30).
+- **Format:** Long-form second-person ("you") survival stories in 2D animation, one narrator voice, 20–30 minutes, plus one **Interactive Shorts** series at a time (section 8). No other Shorts. (Owner decisions 2026-11-30 and 2026-12-01.)
 - **Primary audience:** US viewers, likely male, 18–44 (to verify in [ANALYTICS]).
 - **Positioning line:** Impossible situations. Real science. One way out.
 - **Signature sign-off:** every video's final narrated line is a variation of "And you're still breathing." The meaning shifts with each ending (relief, cost, irony). It is our bookend and our name, said once, never as a subscribe call.
@@ -25,17 +25,20 @@ Test sample: 30-second submarine cold open (same text for all three), model elev
 | B. Alex — Deep, warm audiobook narrator | qkEGWkCMgKgN6hNFFX4p | Warmer, friendlier, slightly slower (34 s vs 31 s). |
 | C. Adrian — Cinematic History Storyteller | eQ3CIG9xw3bKocVQVkg2 | Deeper, more cinematic gravitas and tension. |
 
-**Narrator (DECIDED 2026-11-30): A. Russ — Deep American Documentary Narrator**, voice ID t0eCaS57KWbQQc1wRkah.
+**Narrator (DECIDED 2026-12-01, replaces Russ): Kokoro-82M, preset voice `am_michael`** (American English male). Chosen by the owner after a cold-open test against Russ, Kokoro am_onyx/am_fenrir and Chatterbox (files in `voice_tests/free_tts_vs_russ/`).
 
-- Model: eleven_v4 (expressive; supports audio tags, at most one per beat).
-- Voice settings: defaults for now (stability 0.5). Raise stability toward 0.6–0.7 if takes vary too much between beats.
-- Measured pace on the casting sample: about 160–163 wpm (31.4–31.8 s for 85 words).
-- Pace target 170 wpm: reach it by tighter lines first; if still slow, apply a pitch-preserving time-stretch of about 1.04–1.05× in post. v4 has no speed control.
+- Engine: Kokoro-82M, Apache-2.0 code and weights, free for commercial use. Run locally or in the cloud via `kokoro-onnx` (model files `kokoro-v1.0.onnx` + `voices-v1.0.bin` from the kokoro-onnx GitHub releases) or the `kokoro` pip package. CPU is enough: about 7 s of compute per 25 s of audio on 4 cores.
+- Settings: `lang="en-us"`, `voice="am_michael"`, **`speed=0.93`** (owner 2026-12-01, V1: 7% slower sounded better). Gaps: 0.30 s between lines, 0.75 s after a decision question, **1.5 s at each beat end** (owner 2026-12-01). Originally tested at `speed=1.0`. Measured pace: 167 wpm on the V1 cold open with 0.35 s gaps between lines (25.9 s for 72 words). Fine-tune toward 170 wpm with `speed` (1.00–1.03), not with a time-stretch.
+- Generate line by line (one script line per call) and join with short silences (default 0.35 s); this also gives clean per-scene audio for retiming.
+- Caption sync: Kokoro gives no word timestamps out of the box. Get them with forced alignment (e.g. WhisperX or aeneas) on each beat's audio, then retime scenes as in the pipeline.
+- No expressive audio tags; delivery is controlled by punctuation and line breaks only.
+- Pronunciation: fix hard words with respelling in `tts_text` (or Kokoro's inline phoneme syntax) and keep the list in the pronunciation dictionary.
+- **Render (DECIDED 2026-12-01):** previews (cold-open 60 s, test scenes) render in the Claude cloud session (headless Chromium + ffmpeg); the **main full-video render runs on GitHub Actions** in smtkrdmn/stillbreathing, beats in parallel, MP4 downloaded from the run.
 - **Tool rule (DECIDED 2026-11-30):** ElevenLabs is used for voice only. No image, video or design generation there. Visuals are code-drawn (SVG/Remotion).
-- Alex (qkEGWkCMgKgN6hNFFX4p) is the backup voice; speed tests archived in the ElevenLabs casting flow.
+- Previous narrator Russ (ElevenLabs eleven_v4, voice ID t0eCaS57KWbQQc1wRkah) and backup Alex (qkEGWkCMgKgN6hNFFX4p) are archived; they may come back only by a new owner decision.
 - The casting sample (submarine, flooding to equalize pressure) is close to the reference's underwater-station premise. It was for casting only and must not become a video premise.
 
-**Budget note:** eleven_v4 costs about 1 credit per character. A 25-minute script (about 4,000 words) is about 22,000 characters, so one video needs about 22,000–25,000 credits including retakes. Weekly videos need roughly 100,000 credits per month.
+**Budget note (historical, ElevenLabs only):** Kokoro costs no credits. eleven_v4 costs about 1 credit per character. A 25-minute script (about 4,000 words) is about 22,000 characters, so one video needs about 22,000–25,000 credits including retakes. Weekly videos need roughly 100,000 credits per month.
 
 ### 2.2 Protagonist ("you") — hero G3
 
@@ -107,7 +110,7 @@ Every number the viewer hears or sees (distance, height, volume, weight, tempera
 
 - Spoken: the number, then the picture, in the next line or the same line. "600 cubic feet of air. A small bedroom."
 - On screen: the fact card or the HUD shows the comparison as a tiny icon or a one-word label next to the number.
-- Pick everyday American references: football fields, baseball bases (90 ft), a drag strip (a quarter mile), stories of a building, school buses, bathtubs, two-liter soda bottles, a bag of dog food, a cheeseburger.
+- Pick everyday American references: football fields, baseball bases (90 ft), one lap of a high school running track (a quarter mile; owner prefers it to a drag strip, 2026-12-01), stories of a building, school buses, bathtubs, two-liter soda bottles, a bag of dog food, a cheeseburger.
 - The comparison must be true within about 10–15%. It goes into the fact log with the number, and the math is shown there.
 - One picture per number, not two. If a number repeats, reuse the same picture (it becomes a callback), or change it only to show the change ("now a closet").
 - Thumbnails are exempt (2–4 words), but a title may use the picture instead of the number when it hits harder.
@@ -162,16 +165,18 @@ Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar
 - **Playlists:** "Start Here" (3 strongest videos), one per pillar (Apocalypse Worlds, Extreme Places, Rules Changed, Natural Disasters, Trapped Inside, Era Survival), series playlists once a Chapter 2 exists.
 - The "every Friday" lines in the banner and About are confirmed by sections 5 and 6.
 
-## 5. Cadence — DECIDED 2026-11-30 (long-form only)
+## 5. Cadence — DECIDED 2026-11-30, updated 2026-12-01
 
 - Bank 3 finished long videos before the channel goes public.
-- Then 1 long video per week. No Shorts.
-- Community posts (when the feature is available to the channel): 1–2 per week, used for real polls on future choices and behind-the-scenes frames. They replace part of the discovery and feedback role Shorts would have played.
+- Then 1 long video per week.
+- Interactive Shorts: 2 episodes per week (section 8). No other Shorts.
+- Community posts (when the feature is available to the channel): 1–2 per week, used for real polls on future choices and behind-the-scenes frames. They support the Interactive Shorts series (results, reminders) and never replace the comment vote.
 - If a week slips, publish late rather than ship a weaker video.
 
 ## 6. Publishing time — DECIDED 2026-11-30 (starting hypothesis, revisit with data)
 
 - Long videos: Friday, 1:00 PM US Eastern (21:00 Turkey time while the US is on standard time; 20:00 after US daylight saving starts on March 14, 2027). Indexed before the US evening and weekend TV peak.
+- Interactive Shorts episodes: Monday and Thursday, 12:00 PM US Eastern (votes close 48 hours later).
 - Community posts: Tuesday, 12:00 PM US Eastern.
 - Replace with "When your viewers are on YouTube" data after about 10 videos.
 
@@ -179,13 +184,13 @@ Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar
 
 **Current YPP rules (until January 31, 2027):** 1,000 subscribers plus 4,000 qualified public long-form watch hours in 12 months, or 10M qualified Shorts views in 90 days. Source: https://support.google.com/youtube/answer/72851
 
-**New rules for channels applying from February 1, 2027:** 1,000 subscribers plus 8,000 qualified public watch hours in the last 365 days, or 20M qualified Shorts views in 90 days (not a route for us: no Shorts). Fan-funding entry thresholds are unchanged. Sources: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ and https://www.digitaltrends.com/movies/youtube-just-doubled-the-grind-before-creators-can-start-making-ad-money/
+**New rules for channels applying from February 1, 2027:** 1,000 subscribers plus 8,000 qualified public watch hours in the last 365 days, or 20M qualified Shorts views in 90 days (not a realistic route for us; Interactive Shorts are for discovery and subscribers). Fan-funding entry thresholds are unchanged. Sources: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/ and https://www.digitaltrends.com/movies/youtube-just-doubled-the-grind-before-creators-can-start-making-ad-money/
 
 **Fan-funding tier (US):** 500 subscribers, 3 public uploads in 90 days, plus 3,000 qualified watch hours in 12 months or 3M qualified Shorts views in 90 days. Unlocks memberships, Super Thanks, Supers. Source: https://support.google.com/youtube/answer/13429240
 
 **Other requirements:** follow monetization policies, no active Community Guidelines strikes, 2-Step Verification, advanced features access, one linked AdSense account. Review takes about a month.
 
-**Our plan:** assume the 2027 bar (8,000 hours), because a new channel will not reach 4,000 hours before January 31, 2027. We publish no Shorts, so long-form watch hours are our only path.
+**Our plan:** assume the 2027 bar (8,000 hours), because a new channel will not reach 4,000 hours before January 31, 2027. Watch time from the Shorts feed does not count toward watch hours, so long-form (including each Interactive Shorts compilation) is our monetization path. Interactive Shorts feed subscribers and discovery.
 
 | Milestone | Target | What it means in views (at about 8 min average view duration) |
 | --- | --- | --- |
@@ -195,3 +200,39 @@ Files: `channel/channel-page/banner_2560x1440.png`, `channel/channel-page/avatar
 | M3 | 1,000 subs + 8,000 hours in 365 days | About 60,000 long-form views. Apply for full YPP. |
 
 **Policy note (July 2026 wording update):** YouTube's inauthentic content guidance now names generic/repetitive, unsatisfying/off-putting, and AI personas on sensitive topics. Every video must show a distinct story and visible creative choices. Source: https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/
+
+## 8. Interactive Shorts — DECIDED 2026-12-01
+
+A standalone, audience-steered survival story told in Shorts. Viewers pick each next step in the comments; when the story ends, the episodes are combined into one long video.
+
+**Story**
+- One series at a time, independent of the long videos (its own world, threat and premise twist; pillar and topic chosen in a [TOPIC] thread).
+- Same hero (G3), narrator (Kokoro am_michael) and story engine: each episode is one problem with two defensible options, each with a cost.
+- **Length of the series is open.** We decide when to end it as episodes are produced, based on the story and the numbers. Plan the world so it can run 12+ episodes, and keep an ending ready from about episode 8 on.
+
+**Episode structure (target 60–72 seconds, 9:16)**
+1. **0:00–0:03 recap badge (visual only, no narration):** an on-screen badge with the episode number and the previous vote result, for example "EP. 4 · YOU CHOSE: THE ROOF · 64%". If the story chose (under threshold or tie), the badge says "STORY CHOSE: THE ROOF". The narration starts straight into the new problem. Episode 1 has no badge and opens with the cold open.
+2. **Problem lands** with a number and a deadline, inside the first 8 seconds.
+3. **Story beat** with at least one science anchor (fact-checked and logged like any script).
+4. **Decision:** two options, each with its cost, then the two-word question on a choice card ("Climb or dive?") marked A and B.
+5. **Call to vote (last ~3 seconds):** "Comment A or B." Nothing else.
+
+**Voting rules (never fake a result)**
+- Pinned comment on every episode restates the choice: "A = …, B = …. Vote with a reply."
+- Vote window: 48 hours after publishing. Count A and B from top-level comments and replies to the pinned comment; one vote per account; ignore unclear comments.
+- Minimum threshold: 20 valid votes. Below it, or on a tie, the story chooses, and the next recap badge says so honestly ("STORY CHOSE").
+- Log every count (A, B, total, date) in VIDEO_LOG.md under the series. Only real results may be quoted ("Most of you chose the roof").
+
+**Production**
+- Write both branches of the next episode in advance; voice and animate only the winner, so an episode can ship within the 48-hour cycle. Unused branches can become Ghost Branch moments in the compilation.
+- Render every scene in both 9:16 (episode) and 16:9 (compilation) from the same scene JSON; keep key action inside a centered safe area that works in both crops.
+- Each episode links to episode 1 (related video) and sits in a series playlist. Title pattern: "[Series name] | Ep. N".
+- Voice budget: none (Kokoro runs locally).
+
+**Compilation long video**
+- Combine all episodes in order, published as a long video when the series ends.
+- **Remove** every episode's 3-second recap badge and closing call to vote.
+- Add value so it is not a plain stitch: smooth transitions and day stamps, the real vote results on screen at each decision, Ghost Branch moments for the paths not taken, and an opening hook and bookend ending written for long form.
+- Aim for 15 minutes or more (extend with new scenes if needed), standard long-video packaging, and chapters at each decision.
+
+**Metrics to track per episode:** views, viewed vs. swiped away, valid votes and votes per 1,000 views, subscribers gained. Review in [ANALYTICS] after episode 6.

@@ -64,7 +64,7 @@ Known limits of this pass (filled in Stage 7, when the rig exists): character `p
 | DGM-002 | Ghosted bedroom inside the dome (600 ft³) | SVG anim |
 | DGM-003 | Two-liter bottles stacking time-lapse | SVG anim |
 | DGM-004 | Ghost Branch: pencil-line hero in the filling Dip | style filter |
-| DGM-005 | Number pictures: drag strip, football field, four-story building, baseball diamond (home → first / second), swimming pool thermometer | small icon set (reusable across videos) |
+| DGM-005 | Number pictures: running track (one lap), football field, four-story building, baseball diamond (home → first / second), swimming pool thermometer | small icon set (reusable across videos) |
 
 ### Sound (licensed library, log each license)
 

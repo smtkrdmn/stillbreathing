@@ -108,7 +108,7 @@ Every number in this video is spoken with its picture. Same number, same picture
 
 | Number | Picture (spoken / on the fact card) | Math check |
 | --- | --- | --- |
-| A quarter mile to the Bell (1,320 ft) | A drag strip. "A drag race, end to end, underground." | A drag strip is a quarter mile |
+| A quarter mile to the Bell (1,320 ft) | One lap around a high school track (owner 2026-12-01: replaces the drag strip, more familiar) | A standard track lap is 400 m = 1,312 ft |
 | 550 ft to the Dip | A football field and a half | 1.5 × 360 ft = 540 ft |
 | The Dip: 300 ft long | One football field, goal line to goal line | 300 ft exactly |
 | The Dip: 3 ft high at the bottom | Kitchen-counter height | Counters are about 36 in |

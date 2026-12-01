@@ -117,8 +117,8 @@
   {
    "id": "b01_s003",
    "beat": "B01 Cold open",
-   "narration": "A drag strip of dark rock, end to end.",
-   "tts_text": "A drag strip of dark rock, end to end.",
+   "narration": "One lap around a high school track, in the dark.",
+   "tts_text": "One lap around a high school track, in the dark.",
    "shot": "WIDE",
    "set": "cave_xsec",
    "lighting": "flood_teal",
@@ -135,11 +135,11 @@
    },
    "caption": {
     "chunks": [
-     "A DRAG STRIP",
-     "OF DARK ROCK",
-     "END TO END"
+     "ONE LAP AROUND",
+     "A HIGH SCHOOL TRACK",
+     "IN THE DARK"
     ],
-    "highlight": "A DRAG STRIP"
+    "highlight": "A HIGH SCHOOL TRACK"
    },
    "hud": {
     "stamp": "10:12",
@@ -158,9 +158,9 @@
    "audio": {
     "beat_file": "B01.wav",
     "start": 5.586,
-    "speech": 2.835
+    "speech": 2.973
    },
-   "duration_sec": 3.135
+   "duration_sec": 3.273
   },
   {
    "id": "b01_s004",
@@ -205,7 +205,7 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 8.721,
+    "start": 8.859,
     "speech": 2.162
    },
    "duration_sec": 2.462
@@ -254,7 +254,7 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 11.183,
+    "start": 11.321,
     "speech": 3.558
    },
    "duration_sec": 3.858
@@ -301,7 +301,7 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 15.041,
+    "start": 15.179,
     "speech": 1.647
    },
    "duration_sec": 1.947
@@ -352,7 +352,7 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 16.988,
+    "start": 17.126,
     "speech": 3.137
    },
    "duration_sec": 3.437
@@ -398,7 +398,7 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 20.425,
+    "start": 20.563,
     "speech": 1.088
    },
    "duration_sec": 1.388
@@ -445,7 +445,7 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 21.813,
+    "start": 21.951,
     "speech": 1.241
    },
    "duration_sec": 1.541
@@ -492,7 +492,7 @@
    "transition_in": "cut",
    "audio": {
     "beat_file": "B01.wav",
-    "start": 23.354,
+    "start": 23.492,
     "speech": 1.449
    },
    "duration_sec": 2.949

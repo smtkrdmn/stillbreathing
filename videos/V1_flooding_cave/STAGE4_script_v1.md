@@ -14,7 +14,7 @@ _2026-11-30. Status: draft for owner approval (checkpoint ⏸). Built on approve
 
 The water climbs one story every ten minutes.
 You are a quarter mile from daylight.
-A drag strip of dark rock, end to end.
+One lap around a high school track, in the dark.
 And the only way out just went under.
 So you do the strangest thing a drowning person can do.
 You climb into a dead end.
@@ -514,7 +514,7 @@ Would you have let Reyes take the tank alone?
 | Threat ladder | nature → physics → cold → dark → human → air → nature (surge) → human → exit → rule. No type twice in a row |
 | Banned phrases | none found (scan: little did you know, in a world where, let's dive in, buckle up, here's the thing, imagine this, game-changer, suddenly, basically, literally, meanwhile, "!") |
 | Rhetorical questions | one, the final comment question. Decision questions are two-word statements ("Run or climb.") |
-| Number pictures (Bible 2.8) | every number has one: drag strip, football field and a half, story and a half, kitchen counter, football field, four stories, a story every ten minutes, small bedroom, eight 2-liter bottles, 100× outside air, chest freezer, 25° colder than a pool, bag of dog food, workday, home plate to second / first |
+| Number pictures (Bible 2.8) | every number has one: running-track lap, football field and a half, story and a half, kitchen counter, football field, four stories, a story every ten minutes, small bedroom, eight 2-liter bottles, 100× outside air, chest freezer, 25° colder than a pool, bag of dog food, workday, home plate to second / first |
 | Sign-off | "And you're still breathing." as the bookend line, once |
 
 ### Ledger arithmetic, line by line

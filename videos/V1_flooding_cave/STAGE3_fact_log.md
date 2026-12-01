@@ -27,7 +27,7 @@ _2026-11-30. Every anchor and every number picture (CHANNEL_BIBLE 2.8) as it wil
 
 | Number | Picture | Check | Source | Confidence |
 |---|---|---|---|---|
-| A quarter mile (1,320 ft) | A drag strip | "a quarter mile (1320 feet, 402 m) is the best known measure for a drag track" | https://en.wikipedia.org/wiki/Drag_way | High. Don't say "an NHRA run" (top classes now run 1,000 ft) |
+| A quarter mile (1,320 ft) | One lap around a high school track | Standard outdoor track: 400 m in lane 1 (1,312 ft, 8 ft short of a quarter mile; older US tracks were 440 yd = exactly a quarter mile) | https://en.wikipedia.org/wiki/Running_track | High. Changed from "drag strip" by owner 2026-12-01 |
 | 550 ft | A football field and a half | 360 ft with end zones × 1.5 = 540 ft | https://en.wikipedia.org/wiki/American_football_field | High |
 | 300 ft (the Dip / peak sump) | One football field, goal line to goal line | "300 feet … between the goal lines" | same | High |
 | 3 ft high | Kitchen-counter height | Counters ~36 in (common knowledge, not sourced) | — | Medium. Fallback: "waist high" |

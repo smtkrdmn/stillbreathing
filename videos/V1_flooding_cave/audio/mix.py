@@ -45,11 +45,9 @@ CUES = {
 }
 GENERIC = {'hud_tick': ('beep_short', .05, .4, -24), 'choice_card_thud': ('metal_thud', .05, 1, -17), 'typewriter_stamp': ('keyboard_typing', .1, .5, -19)}
 # ambience beds: (file in audio/amb, first scene id, last scene id, gain_db)
-BEDS = [  # files arrive from the owner (YouTube Audio Library ambience); missing ones are skipped
- ('cave_room', 'b01_s001', 'b01_s010', -26), ('outdoor_day', 'b02_s002', 'b02_s020', -24),
- ('cave_room', 'b02_s021', 'b02_s048', -24), ('underground_river', 'b03_s001', 'b03_s044', -22),
- ('cave_room', 'b04_s001', 'b11_s048', -26), ('underwater', 'b12_s001', 'b12_s029', -20),
- ('cave_room', 'b12_s030', 'b12_s036', -26), ('outdoor_day', 'b12_s037', 'b12_s049', -24),
+BEDS = [  # cave_room is synthesized by amb/make_cave_room.py (owner asked for quiet cave sound); other files are optional
+ ('cave_room', 'b01_s001', 'b01_s010', -30), ('cave_room', 'b02_s021', 'b11_s048', -30),
+ ('cave_room', 'b12_s030', 'b12_s036', -32),
 ]
 
 def load(path):

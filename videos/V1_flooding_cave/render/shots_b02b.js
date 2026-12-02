@@ -3,7 +3,7 @@
 // hero with world-space hand/foot targets and a body lean (deg, clockwise) around the hip
 function heroW(x,y,sc,lean,W,P,t,o){const ox=x-100*sc,oy=y-244*sc;const lr=-lean*Math.PI/180;
  const L=p=>{const dx=p[0]-x,dy=p[1]-y;const X=x+dx*Math.cos(lr)-dy*Math.sin(lr),Y=y+dx*Math.sin(lr)+dy*Math.cos(lr);return [(X-ox)/sc,(Y-oy)/sc]};
- const Q=Object.assign({},STAND,P||{});['LH','RH','LF','RF'].forEach(k=>{if(W&&W[k])Q[k]=L(W[k])});
+ const Q=Object.assign({},STAND,P||{});['LH','RH','LF','RF'].forEach(k=>{if(W&&W[k])Q[k]=W._l?W[k]:L(W[k])});
  return hero(x,y,sc,Q,t,Object.assign({lean},o||{}))}
 // crawling: body near horizontal, hands and knees alternate along the floor
 function crawl(x,gy,sc,t,dir){dir=dir||1;const ph=t*5;const s=Math.sin(ph);const hipY=gy-70*sc;const lean=dir*72;

@@ -1,0 +1,118 @@
+name: Render video
+# Main full-video render (owner decision 2026-12-01). Previews render in the Claude session.
+# Splits the video into chunks, renders them in parallel, then joins them with the narration.
+# Output: a draft GitHub Release "render-<video>-<run>" holding <video>.mp4.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder"
+        default: "videos/V1_flooding_cave"
+      chunk_sec:
+        description: "Seconds per parallel chunk"
+        default: "30"
+      crf:
+        description: "x264 CRF (lower = better, bigger)"
+        default: "20"
+      max_sec:
+        description: "Render only the first N seconds (0 = whole video)"
+        default: "0"
+  # workflow_dispatch only works once this file is on the default branch.
+  # Until then: push a commit whose message contains "[render]" (whole video) or "[render 120]" (first 120 s).
+  # Another video: "[render:videos/S1_outbreak_35000_feet]" (optionally "[render:videos/X 120]").
+  # A video folder may carry its own render/build.py (same output line format), render/VIEWPORT ("1080x1920")
+  # and render/AUDIO (path of the final mix, relative to the repo root).
+  push:
+    branches: ["claude/**"]
+permissions:
+  contents: write
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[render')
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      tag: ${{ steps.p.outputs.tag }}
+      name: ${{ steps.p.outputs.name }}
+      video: ${{ steps.p.outputs.video }}
+      crf: ${{ steps.p.outputs.crf }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          VIDEO="${{ inputs.video || 'videos/V1_flooding_cave' }}"; CHUNK="${{ inputs.chunk_sec || '30' }}"; CRF="${{ inputs.crf || '20' }}"; MAXS="${{ inputs.max_sec || '0' }}"
+          if [ "${{ github.event_name }}" = "push" ]; then
+            MAXS=$(python3 -c "import os,re;m=re.search(r'\[render(?::\S+)?\s*(\d+)?\]',os.environ['MSG']);print(m.group(1) or 0)")
+            V=$(python3 -c "import os,re;m=re.search(r'\[render:(\S+?)(?:\s+\d+)?\]',os.environ['MSG']);print(m.group(1) if m else '')"); if [ -n "$V" ]; then VIDEO="${V%/}"; fi
+          fi
+          echo "video=$VIDEO" >> "$GITHUB_OUTPUT"; echo "crf=$CRF" >> "$GITHUB_OUTPUT"
+          B=render/build.py; [ -f "$VIDEO/render/build.py" ] && B="$VIDEO/render/build.py"
+          out=$(python3 "$B" "$VIDEO")
+          echo "$out"
+          frames=$(echo "$out" | awk '{print $(NF-1)}')
+          max=$(python3 -c "print(int(float('$MAXS')*30))")
+          if [ "$max" -gt 0 ] && [ "$max" -lt "$frames" ]; then frames=$max; fi
+          step=$(python3 -c "print(int(float('$CHUNK')*30))")
+          matrix=$(python3 -c "import json;f=$frames;s=$step;print(json.dumps({'include':[{'i':k,'s':a,'e':min(a+s,f)} for k,a in enumerate(range(0,f,s))]}))")
+          name=$(basename "$VIDEO")
+          tag="render-$name-${{ github.run_number }}"
+          gh release create "$tag" --draft --target "${{ github.sha }}" --title "Render $name #${{ github.run_number }}" --notes "Frames 0-$frames. Commit ${{ github.sha }}."
+          echo "matrix=$matrix" >> "$GITHUB_OUTPUT"; echo "tag=$tag" >> "$GITHUB_OUTPUT"; echo "name=$name" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm install --no-save playwright@1.48.2
+          npx playwright install --with-deps chromium
+      - name: Render chunk ${{ matrix.i }} (frames ${{ matrix.s }}-${{ matrix.e }})
+        run: |
+          V="${{ needs.plan.outputs.video }}"; B=render/build.py; [ -f "$V/render/build.py" ] && B="$V/render/build.py"
+          python3 "$B" "$V"
+          mkdir -p frames
+          VP=1920x1080; [ -f "$V/render/VIEWPORT" ] && VP=$(tr -d ' \n' < "$V/render/VIEWPORT")
+          VIEWPORT="$VP" node render/capture.js "$PWD/out/${{ needs.plan.outputs.name }}.html" frames ${{ matrix.s }} ${{ matrix.e }}
+          n=$(printf "%03d" ${{ matrix.i }})
+          ffmpeg -loglevel error -y -framerate 30 -start_number ${{ matrix.s }} -i frames/%05d.png -c:v libx264 -preset medium -crf ${{ needs.plan.outputs.crf }} -pix_fmt yuv420p -r 30 -g 60 "chunk_$n.mp4"
+          ls -la "chunk_$n.mp4"
+      - name: Upload chunk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ needs.plan.outputs.tag }}" chunk_*.mp4 --clobber
+  assemble:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join chunks and narration
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          tag="${{ needs.plan.outputs.tag }}"; name="${{ needs.plan.outputs.name }}"
+          gh release download "$tag" -p "chunk_*.mp4" -D chunks
+          ls chunks | sort | sed "s#^#file 'chunks/#; s#\$#'#" > list.txt
+          cat list.txt
+          V="${{ needs.plan.outputs.video }}"
+          if [ -f "$V/render/AUDIO" ]; then aud=$(tr -d '\n' < "$V/render/AUDIO"); else aud="$V/audio/V1_mix.opus"; [ -f "$aud" ] || aud="$V/voice/V1_narration_full.opus"; fi; echo "audio: $aud"
+          ffmpeg -loglevel error -y -f concat -safe 0 -i list.txt -i "$aud" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$name.mp4"
+          ls -la "$name.mp4"
+          gh release upload "$tag" "$name.mp4" --clobber
+          for f in chunks/*.mp4; do gh release delete-asset "$tag" "$(basename $f)" -y; done

@@ -103,7 +103,8 @@ function mitt(x,y,ang,grip){return `<g transform="translate(${x} ${y}) rotate(${
 function boot(x,y,flip){return `<g transform="translate(${x} ${y}) scale(${flip?-1:1} 1)"><path d="M-10 -6 h20 l12 14 q2 8 -6 8 h-28 q-6 0 -4 -8Z" fill="${C.boot}" ${S(2.6)}/></g>`}
 // hero in LOCAL body space (200x380). targets in local space: LH,RH,LF,RF
 // arms: elbow hangs below the shoulder-hand line (gravity), so a raised arm never folds upward
-function ikA(sx,sy,tx,ty,l1,l2){const a=ik(sx,sy,tx,ty,l1,l2,1),b=ik(sx,sy,tx,ty,l1,l2,-1);return a[1]>=b[1]?a:b}
+// arms: hand low -> elbow points away from the body; hand raised -> elbow points down. Never a backwards bend.
+function ikA(sx,sy,tx,ty,l1,l2){const a=ik(sx,sy,tx,ty,l1,l2,1),b=ik(sx,sy,tx,ty,l1,l2,-1);if(ty>sy+25)return Math.abs(a[0]-100)>=Math.abs(b[0]-100)?a:b;return a[1]>=b[1]?a:b}
 function heroIK(P,t){
  const br=1+.012*Math.sin(t*2*Math.PI/3.2)+(P.breath||0);
  const [lex,ley,lhx,lhy]=ikA(70,134,P.LH[0],P.LH[1],56,50);const [rex,rey,rhx,rhy]=ikA(130,134,P.RH[0],P.RH[1],56,50);

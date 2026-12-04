@@ -26,17 +26,17 @@ function melt(t){const a=cl((t-16.9)/.5)*(1-cl((t-19.3)/.4));if(a<=0)return '';l
  [[452,90,1],[62,90,-1]].forEach(([x,y,s])=>{for(let k=0;k<3;k++){const ph=((t*1.4+k/3)%1);const dx=s*(46-ph*34);
   o+=`<path d="M${x+dx} ${y-6+k*6} q${-s*6} -4 ${-s*12} 0" fill="none" stroke="#e8fbff" stroke-width="4" opacity="${(a*(1-ph)).toFixed(2)}" ${NS}/>`}
   o+=`<path d="M${x+s*58} ${y} L${x+s*16} ${y}" stroke="${IK.yel}" stroke-width="6" opacity="${a.toFixed(2)}" ${NS}/><path d="M${x+s*24} ${y-5} L${x+s*14} ${y} L${x+s*24} ${y+5}" fill="none" stroke="${IK.yel}" stroke-width="6" opacity="${a.toFixed(2)}" ${NS}/>`});return o}
-function cardBerg(t){const R=rng(7);
+function cardBerg(t,under){const R=rng(7);
  const facets=['M60 130 L120 210 L90 320','M150 110 L230 230 L200 400','M300 120 L360 240 L320 420','M420 130 L470 220 L430 320','M250 250 L290 330'].map(p=>`<path d="${p}" fill="none" stroke="#d6f2fa" stroke-width="5" opacity=".5" ${NS}/>`).join('');
  const shade=Array.from({length:16},(_,i)=>{const x=90+i*22+R()*8;return `<path d="M${x} 28 L${x+3+R()*4} ${70+R()*14}" stroke="${IK.iceD}" stroke-width="3" opacity=".7" ${NS}/>`}).join('');
  return `<g transform="translate(260 0) scale(${BSX} 1) translate(-260 0)"><defs><clipPath id="bA"><rect x="-10" y="-10" width="540" height="100"/></clipPath><clipPath id="bB"><rect x="-10" y="90" width="540" height="400"/></clipPath>
  <linearGradient id="bG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${IK.glowT}"/><stop offset=".45" stop-color="#3E93BB"/><stop offset="1" stop-color="${IK.glowB}"/></linearGradient>
  <linearGradient id="bI" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="${IK.ice}"/><stop offset="1" stop-color="${IK.iceS}"/></linearGradient></defs>
  <g clip-path="url(#bB)"><path d="${BERG}" fill="url(#bG)"/>${facets}<path d="${BERG}" fill="none" stroke="${IK.ink}" stroke-width="7" ${NS}/></g>
- <g clip-path="url(#bA)"><path d="${BERG}" fill="url(#bI)"/>${shade}<path d="M66 72 Q260 66 452 74 L456 90 L58 90Z" fill="${IK.iceS}" opacity=".8"/>
+ ${under?'':`<g clip-path="url(#bA)"><path d="${BERG}" fill="url(#bI)"/>${shade}<path d="M66 72 Q260 66 452 74 L456 90 L58 90Z" fill="${IK.iceS}" opacity=".8"/>
  <path d="M80 24 L120 20 L190 22 L260 19 L330 21 L400 20 L440 24 L438 28 L80 28Z" fill="#ffffff"/>
  <path d="M318 21 q12 -2.5 24 0 q-12 2 -24 0Z" fill="#8FD0E2" stroke="${IK.ink}" stroke-width="2.5" ${NS}/>
- <path d="${BERG}" fill="none" stroke="${IK.ink}" stroke-width="7" ${NS}/></g>${melt(t)}</g>`}
+ <path d="${BERG}" fill="none" stroke="${IK.ink}" stroke-width="7" ${NS}/></g>`}${melt(t)}</g>`}
 function cardSnow(){return `<path d="M0 3 Q8 1 16 1.6 Q26 .4 34 1.2 Q46 .2 60 2.2 V3Z" fill="#ffffff" stroke="${IK.ink}" stroke-width="4" ${NS}/>`}
 function surfLine(w,t,k){let d=`M${-40+((t*12+k*7)%40)} 0`;for(let x=0;x<w+80;x+=40)d+=' q10 -1.6 20 0 q10 1.6 20 0';return `<path d="${d}" fill="none" stroke="#dff3f8" stroke-width="5" ${NS}/><path d="${d}" fill="none" stroke="#dff3f8" stroke-width="2" opacity=".4" transform="translate(0 2.5)" ${NS}/>`}
 function cardWaterNear(t,fr){return `<rect width="8000" height="2000" fill="#123a52" opacity=".28"/>${fr.cy<0?'':surfLine(8000,t,0)}`}
@@ -55,7 +55,7 @@ function plateau(fr,t,shadows,deep){const fz=deep?140:0;const pts=clipPoly(fr,[[
 // ---------- characters ----------
 function recolor(s,map){for(const [a,b] of map)s=s.split(a).join(b);return s}
 const LC={coat:'#3F6E5A',coatL:'#55876F',coatD:'#2C5041',coatM:'#36604E',hat:'#E8DCC0',hatC:'#CDBB93',hatR:'#A8946B',hair:'#4A2F1E',pant:'#5B5F52',pantD:'#4A4E43',fur:'#F3EAD6'};
-const LMAP=[[C.red,LC.coat],[C.redL,LC.coatL],[C.redD,LC.coatD],[C.redM,LC.coatM],['#7e2a27',LC.coatD],[C.bean,LC.hat],[C.cuff,LC.hatC],[C.rib,LC.hatR],['#6A6D75',LC.hatC],['#9EA1A8',LC.hat],[C.hair,LC.hair],[C.navyD,LC.pantD],[C.navy,LC.pant]];
+const LMAP=[['#93352F',LC.coatL],[C.red,LC.coat],[C.redL,LC.coatL],[C.redD,LC.coatD],[C.redM,LC.coatM],['#7e2a27',LC.coatD],[C.bean,LC.hat],[C.cuff,LC.hatC],[C.rib,LC.hatR],['#6A6D75',LC.hatC],['#9EA1A8',LC.hat],[C.hair,LC.hair],[C.navyD,LC.pantD],[C.navy,LC.pant]];
 // CHR-004 Lena: own head gear (pom-pom hat with ear flaps), braid, green parka with fur-trimmed hood, tent-pole splint when injured
 function lenaIK(P,t){
  const br=1+.012*Math.sin(t*2*Math.PI/3.2+1)+(P.breath||0);
@@ -118,11 +118,16 @@ function caption(t){const c=CAPS.filter(c=>t>=c.t0&&t<=c.t0+c.sp+.25).pop();if(!
  const pop=1+.08*(1-ease((lt-st[k])/.12));const txt=c.ch[k];const hi=txt===c.hi;
  return `<g transform="translate(960 925) scale(${pop})"><text x="0" y="0" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="92" fill="${hi?C.red:'#fff'}" stroke="${C.ink}" stroke-width="14" paint-order="stroke" stroke-linejoin="round" letter-spacing="2">${txt.replace(/&/g,'&amp;')}</text></g>`}
 // ---------- 3D stage ----------
+// seen from below, the water surface is a bright ceiling: the plane y=0, projected and near-clipped. Nothing above water shows through it.
+function surfaceUnder(fr,t){const pts=clipPoly(fr,[[-40000,0,4000],[40000,0,4000],[40000,0,-40000],[-40000,0,-40000]]);if(pts.length<3)return '';
+ const d='M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')+'Z';const hz=prj(fr,[0,0,-40000])[1];let r='';
+ for(let i=0;i<14;i++){const y=hz-8-Math.pow(i/13,1.8)*Math.max(40,hz+200);r+=`<path d="M${-100+(t*30*(1+i%3))%160} ${y.toFixed(0)} `+Array.from({length:22},()=>`q45 ${i%2?-6:6} 90 0`).join(' ')+`" fill="none" stroke="#e8fbff" stroke-width="${2+i*.3}" opacity="${(.15+i*.03).toFixed(2)}"/>`}
+ return `<defs><linearGradient id="suG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe9f4"/><stop offset=".7" stop-color="#5fb0c8"/><stop offset="1" stop-color="#2d7896"/></linearGradient><clipPath id="suC"><path d="${d}"/></clipPath></defs><path d="${d}" fill="url(#suG)"/><g clip-path="url(#suC)">${r}</g>`}
 function world(fr,t,inner){const u=fr.cy<0;const g=(k,s)=>{const m=cardM(fr,k);return m?`<g transform="${M(m)}">${s}</g>`:''};
  const sm=cardM(fr,'farSea');const sky=sm?`<g transform="${M(sm)} translate(0 -8000)">${cardFarSky(inner.sun!==false)}</g>`:'';
  return `<rect width="1920" height="1080" fill="#0a1a26"/>${u?`<rect width="1920" height="1080" fill="url(#uwG)"/>`:sky}
  ${u?'':g('farSea',cardFarSea())}${u?'':g('farBergs',cardFarBergs())}${u?'':g('fogBack',fogCard(6000,260,3,.75))}
- ${inner.noBerg?'':g('berg',cardBerg(t))}${inner.top||''}${inner.front?g('snowFront',cardSnow()):''}
+ ${u?surfaceUnder(fr,t):''}${inner.noBerg?'':g('berg',cardBerg(t,u))}${u?'':(inner.top||'')}${inner.front&&!u?g('snowFront',cardSnow()):''}
  ${g('specks',cardSpecks(t))}${g('waterNear',cardWaterNear(t,fr))}${g('fogNear',fogCard(1800,140,9,.85))}${g('surfNear',cardSurfNear(t,fr))}
  ${u?Array.from({length:5},(_,i)=>`<path d="M${300+i*330+Math.sin(t*.6+i)*40} -20 l${160+i*10} 1120 l${-90} 0Z" fill="url(#ray)" opacity=".5"/>`).join(''):''}`}
 // B01 cast (on the near rim, as in the approved F1 test)
@@ -233,7 +238,7 @@ function shotANKLE(t){const lt=t-53.76;const z=1+.04*lt/4.3;
 // S9 fine
 function shotFINE(fr,t){const lt=t-58.05;const notFine=lt>1.15;const wob=Math.sin(lt*4)*3+(notFine?-7*Math.sin(cl((lt-1.15)/.6)*Math.PI):0);
  return shot3D(fr,t,[{p:[4,70,-30],h:6,P:{expr:notFine?'worried':'calm',LH:[90,196],RH:[110,196],head:6}},
-  {lena:1,p:[15,70,-32],h:5.6,P:{expr:notFine?'worried':'smile',RH:[158,150],RG:1,LH:[46,226],splint:1,head:-4,LF:[86,338],RF:[116,330]},o:{lean:wob}}],{rpm:0,door:1,deep:1})}
+  {lena:1,p:[15,70,-32],h:5.6,P:{expr:notFine?'worried':'smile',RH:[158,150],RG:1,LH:[46,226],splint:1,head:-4,LF:[92,338],RF:[112,334]},o:{lean:wob}}],{rpm:0,door:1,deep:1})}
 // ---------- frame ----------
 const SH=TRACK.frames;let TC=12.0;for(let i=1;i<SH.length;i++){if(SH[i].shot==='B01'&&SH[i-1].cy>0&&SH[i].cy<=0){TC=SH[i].t;break}}
 function frame(t){const i=Math.min(SH.length-1,Math.round(t*TRACK.fps));const fr=SH[i];let body;

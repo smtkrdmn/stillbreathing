@@ -159,7 +159,7 @@ Before Stage 7 I'll render a short silent test of **F1** (photo → Plateau → 
 | 3,000 calories | About six cheeseburgers | ~300 cal each (plain) |
 | Calving slab | The size of a house | story number, sized on the cutaway |
 | Water 32–34°F (v) | Colder than ice water in a cooler | — |
-| Boat 40 minutes out | The length of a TV episode | ~42 min with ads… to tighten in Stage 4 |
+| Boat 40 minutes out | About one TV episode | a one-hour network show runs ~42 min without ads |
 | 1-10-1 | One minute, ten minutes, one hour | stated as times |
 
 ## 14. Production notes

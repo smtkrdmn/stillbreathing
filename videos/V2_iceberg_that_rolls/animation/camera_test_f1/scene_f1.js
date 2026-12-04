@@ -25,7 +25,7 @@ function cardBerg(t){const R=rng(7);
  <path d="M318 21 q12 -2.5 24 0 q-12 2 -24 0Z" fill="#8FD0E2" stroke="${IK.ink}" stroke-width="2.5" ${NS}/>
  <path d="M200 21 l3 4 l-2 3 l4 5" fill="none" stroke="${IK.ink}" stroke-width="3" ${NS}/>
  <path d="${BERG}" fill="none" stroke="${IK.ink}" stroke-width="7" ${NS}/></g>
- <g transform="translate(298 19)"><rect x="-1.2" y="-2.2" width="2.4" height="2.2" fill="${IK.yel}" stroke="${IK.ink}" stroke-width="2" ${NS}/><path d="M0 -2.2 V-5" stroke="${IK.ink}" stroke-width="2" ${NS}/><circle cx="0" cy="-5.2" r=".35" fill="#e0442f" opacity="${(t*2%1)<.5?1:.25}"/></g>`}
+ <g display="none" transform="translate(298 19)"><rect x="-1.2" y="-2.2" width="2.4" height="2.2" fill="${IK.yel}" stroke="${IK.ink}" stroke-width="2" ${NS}/><path d="M0 -2.2 V-5" stroke="${IK.ink}" stroke-width="2" ${NS}/><circle cx="0" cy="-5.2" r=".35" fill="#e0442f" opacity="${(t*2%1)<.5?1:.25}"/></g>`}
 function cardSnow(){return `<path d="M0 3 Q8 1 16 1.6 Q26 .4 34 1.2 Q46 .2 60 2.2 V3Z" fill="#ffffff" stroke="${IK.ink}" stroke-width="4" ${NS}/>`}
 function cardWaterNear(t,fr){return `<rect width="8000" height="2000" fill="#123a52" opacity=".28"/>${fr.camUnder?'':surfLine(8000,t,0)}`}
 function cardSurfNear(t,fr){const a=fr.camUnder?1:Math.max(0,1-fr.camY/25);return `<rect width="12000" height="2500" fill="#0d2a3c" opacity=".22"/><g opacity="${a.toFixed(2)}">${surfLine(12000,t,1)}</g>`}
@@ -38,14 +38,14 @@ function phone(x,y,sc){return `<g transform="translate(${x} ${y}) scale(${sc}) r
 function chars(fr,t){const out=[];const H=fr.C.hero,Lc=fr.C.lena;if(H.pxH<3)return '';
  const scH=H.pxH/342,scL=Lc.pxH/342;
  const snap=t>1.1&&t<1.6;const smile=t<2.6;
- const heroP={RH:[186,78],LH:[60,226],expr:snap?'smile':smile?'smile':'calm',head:-4};
- const lenaP={LH:[22,150],RH:[148,226],expr:smile?'smile':'calm',head:6};
+ const heroP={RH:[198,74],LH:[60,226],expr:snap?'smile':smile?'smile':'calm',head:-4};
+ const lenaP={LH:[50,230],RH:[150,230],expr:smile?'smile':'calm',head:6};
  // Lena (right, slightly smaller), drawn first; her raised left arm is the wave in the photo
  let lena=hero(Lc.x,Lc.y-(348-244)*scL,scL,lenaP,t+1.1,{shadow:1});lena=recolor(lena,LENA_COL);
  lena+=`<g transform="translate(${Lc.x} ${Lc.y-(348-66)*scL}) scale(${scL})"><circle cx="0" cy="-66" r="13" fill="#E2D3B0" stroke="${C.ink}" stroke-width="3"/></g>`;
  const hx=H.x,hy=H.y-(348-244)*scH;
  const hro=hero(hx,hy,scH,heroP,t,{shadow:1});
- const ph=phone(hx+(186-100)*scH,hy+(78-244)*scH-14*scH,scH);
+ const ph=phone(hx+(198-100)*scH,hy+(74-244)*scH-14*scH,scH);
  return lena+hro+ph}
 // --- frame ---
 function stage(fr,t){const L=fr.L,u=fr.camUnder;const g=(k,inner)=>L[k]?`<g transform="${M(L[k])}">${inner}</g>`:'';
@@ -63,7 +63,7 @@ function bubbles(t){const a=(t-6.55)/1.1;if(a<0||a>1)return '';const R=rng(5);le
 function flash(t){const a=t-1.2;if(a<0||a>.5)return '';return `<rect width="1920" height="1080" fill="#fff" opacity="${(.85*(1-a/.5)).toFixed(2)}"/>`}
 function photoCard(t){const a=t-1.45;if(a<0||a>2.6)return '';const ap=ease(Math.min(1,a/.35)),out=ease(Math.max(0,(a-2.0)/.6));
  return `<g transform="translate(${1500+out*40} ${720-ap*20}) rotate(${4-ap*2})" opacity="${(ap*(1-out)).toFixed(2)}"><rect width="330" height="250" fill="#EDE6D8" stroke="${C.ink}" stroke-width="5"/><rect x="18" y="18" width="294" height="176" fill="#b9cad3"/><rect x="18" y="140" width="294" height="54" fill="#ffffff"/>
- ${hero(120,146,.33,{RH:[186,78],expr:'smile'},t,{})}${recolor(hero(205,150,.31,{LH:[22,150],expr:'smile'},t,{}),LENA_COL)}
+ ${hero(120,146,.33,{RH:[198,74],expr:'smile'},t,{})}${recolor(hero(205,150,.31,{expr:'smile'},t,{}),LENA_COL)}
  <text x="22" y="230" font-family="Special Elite" font-size="22" fill="${C.ink}">DAY 1 — 10:52</text></g>`}
 function factCard(t){const a=(t-9.4)/.4;if(a<0)return '';return tag(1180,820,'90% UNDER WATER',Math.min(1,a),{src:'SOURCE: USGS',w:600})}
 function frameF1(t){const i=Math.min(TRACK.frames.length-1,Math.round(t*TRACK.fps));const fr=TRACK.frames[i];

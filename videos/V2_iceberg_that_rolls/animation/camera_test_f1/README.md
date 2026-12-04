@@ -8,4 +8,6 @@ Silent 11-second test of the "move without cuts" direction (STAGE1 section 12), 
 
 Measured: max camera turn 6.6°/s (limit 30°/s). Hero height on screen 457 px at the start, about 10 px at the end.
 
+Arms use `ikA` (elbow hangs below the shoulder–hand line) so raised arms never fold upward; legs keep the outward rule. The GPS tracker is hidden in this shot (it gets its own close-up later).
+
 Known shortcuts (test only): Lena is a recolored hero rig (draft), the sky-to-underwater background switches in one frame (hidden by bubbles), the berg is a single flat card.

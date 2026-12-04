@@ -12,7 +12,7 @@ _2026-12-04. Status: **draft for owner approval** (checkpoint ⏸). Built on the
 > F1: selfie close-up → pull back over the Plateau → dive through the waterline → the Keel.
 
 You are standing on seventy feet of ice.
-A seven-story building, floating.
+> VISUAL (no narration, 2.3 s): FLASH-FORWARD. DAY 3 stamp. From the waterline, the berg rolls over: groan, foam, spray. Hard white cut back to the selfie. (Replaced the line "A seven-story building, floating." on Samet's note: the hook had no room for a comparison.)
 You take a photo. The biggest thing you've ever stood on.
 But you're only seeing the top.
 Under the water, there's nine times more.

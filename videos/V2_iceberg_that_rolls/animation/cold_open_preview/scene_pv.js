@@ -158,7 +158,24 @@ function photoCards(t){let o='';{const a=t-6.55;if(a>=0&&a<2.3){const ap=ease(cl
 function whip(t){const a=(t-29.32)/.36;if(a<0||a>1)return '';const k=Math.sin(a*Math.PI);let o='';const R=rng(3);for(let i=0;i<26;i++){const y=R()*1080,h=6+R()*40;o+=`<rect x="${-400+a*2600-R()*600}" y="${y}" width="${700+R()*900}" height="${h}" fill="#f4fbff" opacity="${(.5*k).toFixed(2)}"/>`}
  return `<rect width="1920" height="1080" fill="#f4fbff" opacity="${(.75*k).toFixed(2)}"/>${o}`}
 function shotB01(fr,t){const tc=TC;const top=b01Chars(fr,t);
- return world(fr,t,{top,front:1})+bldgGhost(fr,t)+bubbles(t,tc)+flash(t)+storyStack(t)+whArrows(fr,t)+(t>=13.7?tag(1080,660,'90% UNDER WATER',cl((t-13.7)/.4)*(1-cl((t-16.6)/.3)),{src:'SOURCE: USGS',w:600}):'')+photoCards(t)}
+ return world(fr,t,{top,front:1})+bubbles(t,tc)+flash(t)+flashIn(t)+storyStack(t)+whArrows(fr,t)+(t>=13.7?tag(1080,660,'90% UNDER WATER',cl((t-13.7)/.4)*(1-cl((t-16.6)/.3)),{src:'SOURCE: USGS',w:600}):'')+photoCards(t)}
+// ---------- flash-forward: the roll (2.66–4.93 s) ----------
+function cardBergRoll(th){return `<g transform="translate(260 0) scale(${BSX} 1) translate(-260 0)"><defs><clipPath id="rA"><rect x="-400" y="-600" width="1400" height="690"/></clipPath><clipPath id="rB"><rect x="-400" y="90" width="1400" height="900"/></clipPath>
+ <linearGradient id="rG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${IK.glowT}"/><stop offset=".45" stop-color="#3E93BB"/><stop offset="1" stop-color="${IK.glowB}"/></linearGradient></defs>
+ <g clip-path="url(#rB)"><g transform="rotate(${th} 260 210)"><path d="${BERG}" fill="url(#rG)"/><path d="${BERG}" fill="none" stroke="${IK.ink}" stroke-width="7" ${NS}/></g></g>
+ <g clip-path="url(#rA)"><g transform="rotate(${th} 260 210)"><path d="${BERG}" fill="#f4f8fa"/><path d="M80 24 L120 20 L190 22 L260 19 L330 21 L400 20 L440 24 L438 28 L80 28Z" fill="#fff"/><path d="${BERG}" fill="none" stroke="${IK.ink}" stroke-width="7" ${NS}/></g></g></g>`}
+function shotROLL(fr,t){const lt=t-2.66,a=cl(lt/2.27);const th=-72*Math.pow(ease(a),1.3);
+ const m=cardM(fr,'berg');const wl=prj(fr,[0,0,0]),L=prj(fr,[-200,0,0]),Rr=prj(fr,[200,0,0]);const R=rng(41);
+ let foam='',spray='';for(let i=0;i<26;i++){const side=R()<.5?L[0]+(R()-.3)*90:Rr[0]+(R()-.7)*90,x=side,s=14+R()*34;foam+=`<ellipse cx="${(x+Math.sin(t*6+i)*14).toFixed(0)}" cy="${(wl[1]-4+R()*10).toFixed(0)}" rx="${(s*(1+a)).toFixed(0)}" ry="${(s*.4).toFixed(0)}" fill="#fff" stroke="${C.ink}" stroke-width="3" opacity="${(.6+.4*a).toFixed(2)}"/>`}
+ for(let i=0;i<40;i++){const x=L[0]-60+R()*(Rr[0]-L[0]+120),v=200+R()*500,ph=(lt*1.6+R())%1;spray+=`<circle cx="${(x+(R()-.5)*120*ph).toFixed(0)}" cy="${(wl[1]-v*ph+300*ph*ph).toFixed(0)}" r="${(3+R()*8).toFixed(1)}" fill="#eaf8fc" opacity="${(a*(1-ph)).toFixed(2)}"/>`}
+ const sk=(1-a*.2)*8*a;const sh=`translate(${(Math.sin(t*70)*sk).toFixed(1)} ${(Math.cos(t*63)*sk).toFixed(1)})`;
+ const g=(k,s)=>{const mm=cardM(fr,k);return mm?`<g transform="${M(mm)}">${s}</g>`:''};const sm=cardM(fr,'farSea');
+ return `<g transform="${sh}"><rect width="1920" height="1080" fill="#0a1a26"/>${sm?`<g transform="${M(sm)} translate(0 -8000)">${cardFarSky(false)}</g>`:''}${g('farSea',cardFarSea())}${g('fogBack',fogCard(6000,260,3,.75))}
+ ${m?`<g transform="${M(m)}">${cardBergRoll(th)}</g>`:''}${g('waterNear',cardWaterNear(t,fr))}${foam}${spray}</g>
+ <rect width="1920" height="1080" fill="#3a1410" opacity=".22" style="mix-blend-mode:multiply"/><rect width="1920" height="1080" fill="url(#vig)" opacity=".8"/>
+ <g transform="translate(960 120)"><rect x="-200" y="-40" width="400" height="80" rx="10" fill="${C.red}" stroke="${C.ink}" stroke-width="5"/><text x="0" y="18" text-anchor="middle" font-family="IBM Plex Mono" font-weight="600" font-size="44" fill="#fff">DAY 3</text></g>
+ ${lt<.12?`<rect width="1920" height="1080" fill="#fff" opacity="${(1-lt/.12).toFixed(2)}"/>`:''}${t>4.81?`<rect width="1920" height="1080" fill="#fff" opacity="${((t-4.81)/.12).toFixed(2)}"/>`:''}`}
+function flashIn(t){const a=t-4.93;if(a<0||a>.25)return '';return `<rect width="1920" height="1080" fill="#fff" opacity="${(1-a/.25).toFixed(2)}"/>`}
 // ---------- B02 cast & props ----------
 const HELI=[40,70,-40];
 function heliPos(t){if(t>=31.3)return HELI;const a=ease(cl((t-29.5)/1.8));return [lerp(-700,HELI[0],a),lerp(260,HELI[1],Math.pow(a,.7)),lerp(-900,HELI[2],a)]}
@@ -240,9 +257,9 @@ function shotFINE(fr,t){const lt=t-58.05;const notFine=lt>1.15;const wob=Math.si
  return shot3D(fr,t,[{p:[4,70,-30],h:6,P:{expr:notFine?'worried':'calm',LH:[90,196],RH:[110,196],head:6}},
   {lena:1,p:[15,70,-32],h:5.6,P:{expr:notFine?'worried':'smile',RH:[158,150],RG:1,LH:[46,226],splint:1,head:-4,LF:[92,338],RF:[112,334]},o:{lean:wob}}],{rpm:0,door:1,deep:1})}
 // ---------- frame ----------
-const SH=TRACK.frames;let TC=12.0;for(let i=1;i<SH.length;i++){if(SH[i].shot==='B01'&&SH[i-1].cy>0&&SH[i].cy<=0){TC=SH[i].t;break}}
+const SH=TRACK.frames;const TC=-99; // camera stays at the waterline now, so no dive bubbles
 function frame(t){const i=Math.min(SH.length-1,Math.round(t*TRACK.fps));const fr=SH[i];let body;
- switch(fr.shot){case 'B01':body=shotB01(fr,t);break;case 'S1':body=shotS1(fr,t);break;case 'MAP':body=shotMAP(t);break;case 'SUN':body=shotSUN(fr,t);break;case 'DROP':body=shotDROP(fr,t);break;
+ switch(fr.shot){case 'B01a':case 'B01b':body=shotB01(fr,t);break;case 'ROLL':body=shotROLL(fr,t);break;case 'S1':body=shotS1(fr,t);break;case 'MAP':body=shotMAP(t);break;case 'SUN':body=shotSUN(fr,t);break;case 'DROP':body=shotDROP(fr,t);break;
   case 'KIT':body=shotKIT(t);break;case 'LENA':body=shotLENA(fr,t);break;case 'LENA2':body=shotLENA2(fr,t);break;case 'FOLD':body=shotFOLD(fr,t);break;case 'ANKLE':body=shotANKLE(t);break;default:body=shotFINE(fr,t)}
  const fade=t<.25?1-t/.25:t>DUR-.5?(t-(DUR-.5))/.5:0;
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"><defs>${DEFS(t)}${VIG(.5,.5,.5)}<linearGradient id="uwG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d7896"/><stop offset=".5" stop-color="#123b52"/><stop offset="1" stop-color="#061520"/></linearGradient>

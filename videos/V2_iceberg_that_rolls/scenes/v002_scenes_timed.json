@@ -45,7 +45,7 @@
     "highlight": "ON 70 FT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -53,7 +53,7 @@
    "sfx": [],
    "music": "cold_open_pulse",
    "transition_in": "flythrough",
-   "flythrough": "F1: selfie close-up \u2192 pull back over the Plateau \u2192 dive through the waterline \u2192 the Keel.",
+   "flythrough": "F1: selfie close-up → pull back over the Plateau → dive through the waterline → the Keel.",
    "audio": {
     "beat_file": "B01.wav",
     "start": 0.0,
@@ -64,11 +64,11 @@
   {
    "id": "b01_s002",
    "beat": "B01 Cold open",
-   "narration": "A seven-story building, floating.",
-   "tts_text": "A seven-story building, floating.",
-   "shot": "MED",
-   "set": "plateau_top",
-   "lighting": "midnight_sun_gold",
+   "narration": "",
+   "tts_text": "",
+   "shot": "WIDE",
+   "set": "waterline_split",
+   "lighting": "storm_red_tint",
    "characters": [
     {
      "id": "hero",
@@ -77,23 +77,28 @@
     }
    ],
    "camera": {
-    "move": "parallax_drift",
-    "amount": 0.03
+    "move": "push_in",
+    "amount": 0.12
    },
    "caption": {
-    "chunks": [
-     "A 7-STORY",
-     "BUILDING, FLOATING"
-    ],
-    "highlight": "A 7-STORY"
+    "chunks": [],
+    "highlight": ""
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
-   "fx": [],
-   "sfx": [],
+   "fx": [
+    "foam",
+    "spray",
+    "impact_shake"
+   ],
+   "sfx": [
+    "ice_crack",
+    "deep_groan",
+    "water_churn"
+   ],
    "music": null,
    "transition_in": "cut",
    "audio": {
@@ -101,7 +106,8 @@
     "start": 2.661,
     "speech": 1.97
    },
-   "duration_sec": 2.27
+   "duration_sec": 2.27,
+   "visual_note": "Flash-forward: DAY 3 stamp, the berg rolls ~70 degrees seen from the waterline. White cuts in and out. Silent narration (voice muted, timing kept)."
   },
   {
    "id": "b01_s003",
@@ -137,7 +143,7 @@
     "highlight": "PHOTO. THE BIGGEST"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -179,7 +185,7 @@
     "highlight": "BUT YOU'RE ONLY"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -216,12 +222,12 @@
    "caption": {
     "chunks": [
      "UNDER THE WATER",
-     "THERE'S 9\u00d7 MORE"
+     "THERE'S 9× MORE"
     ],
-    "highlight": "THERE'S 9\u00d7 MORE"
+    "highlight": "THERE'S 9× MORE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -264,7 +270,7 @@
     "highlight": "9 YOU CAN'T"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -273,7 +279,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "fact card \"90% UNDER WATER \u00b7 USGS\" after the camera settles on the Keel."
+    "fact card \"90% UNDER WATER · USGS\" after the camera settles on the Keel."
    ],
    "audio": {
     "beat_file": "B01.wav",
@@ -310,7 +316,7 @@
     "highlight": "IS EATING IT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -354,7 +360,7 @@
     "highlight": "AN ICEBERG THAT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -396,7 +402,7 @@
     "highlight": "ABOUT 2 DAYS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -405,7 +411,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "Tip gauge appears top-left, needle in the green, red line at \u00be."
+    "Tip gauge appears top-left, needle in the green, red line at ¾."
    ],
    "audio": {
     "beat_file": "B01.wav",
@@ -447,7 +453,7 @@
     "highlight": "IN 2 DAYS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:52",
+    "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -494,7 +500,7 @@
     "highlight": "DAY 1. 10:40"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -506,12 +512,12 @@
    "transition_in": "whip",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 1 \u2014 10:52",
-     "to": "DAY 1 \u2014 10:40"
+     "from": "DAY 1 — 10:52",
+     "to": "DAY 1 — 10:40"
     }
    },
    "visual_note": [
-    "day stamp \"DAY 1 \u2014 10:40\". Helicopter on the Plateau, rotors slowing."
+    "day stamp \"DAY 1 — 10:40\". Helicopter on the Plateau, rotors slowing."
    ],
    "audio": {
     "beat_file": "B02.wav",
@@ -552,7 +558,7 @@
     "highlight": "NORTHWEST GREENLAND"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -601,7 +607,7 @@
     "highlight": "THE SUN HASN'T"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -653,7 +659,7 @@
     "highlight": "THE HELICOPTER DROPS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -701,7 +707,7 @@
     "highlight": "STOVES, COLD"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -749,7 +755,7 @@
     "highlight": "SCIENTIST. 24, GLACIOLOGY"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -797,7 +803,7 @@
     "highlight": "SCIENTIST. 24, GLACIOLOGY"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -845,7 +851,7 @@
     "highlight": "SHE STEPS OFF"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -894,7 +900,7 @@
     "highlight": "NOT BROKEN. YOU"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -942,7 +948,7 @@
     "highlight": "SHE SAYS SHE'S"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -991,7 +997,7 @@
     "highlight": "SOMEWHERE NORTH"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1040,7 +1046,7 @@
     "highlight": "WHEREVER THE CURRENT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1089,7 +1095,7 @@
     "highlight": "THAT'S WHY"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1139,7 +1145,7 @@
     "highlight": "3 HRS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1186,7 +1192,7 @@
     "highlight": "3 HRS. PLENTY"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1234,7 +1240,7 @@
     "highlight": "GPS TRACKER"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1282,7 +1288,7 @@
     "highlight": "NEAR THE MIDDLE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1331,7 +1337,7 @@
     "highlight": "EVERY HOUR IT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1380,7 +1386,7 @@
     "highlight": "LENA WATCHES YOU"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1430,7 +1436,7 @@
     "highlight": "NEVER STAND ON"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1479,7 +1485,7 @@
     "highlight": "THE WATERLINE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1530,7 +1536,7 @@
     "highlight": "OVER NOTHING"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1577,7 +1583,7 @@
     "highlight": "ONE DAY, IT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1624,7 +1630,7 @@
     "highlight": "ICEBERGS BREAK"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1671,7 +1677,7 @@
     "highlight": "AND WHERE THEY"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1718,7 +1724,7 @@
     "highlight": "THEN SHE TEACHES"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1765,7 +1771,7 @@
     "highlight": "THREE BLASTS. PAUSE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1813,7 +1819,7 @@
     "highlight": "HELP RESCUERS ARE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1861,7 +1867,7 @@
     "highlight": "THIS AFTERNOON"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1909,7 +1915,7 @@
     "highlight": "YOU A THUMBS-UP"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -1961,7 +1967,7 @@
     "highlight": "THE HELICOPTER"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2010,7 +2016,7 @@
     "highlight": "SHRINK OVER THE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2056,7 +2062,7 @@
     "highlight": "THEN A SOUND"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2102,7 +2108,7 @@
     "highlight": "THEN NOTHING"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2151,7 +2157,7 @@
     "highlight": "CLOSING DOOR"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 10:40",
+    "stamp": "DAY 1 — 10:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2197,7 +2203,7 @@
     "highlight": "13:40. NO HELICOPTER"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 13:40",
+    "stamp": "DAY 1 — 13:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2211,12 +2217,12 @@
    "transition_in": "whip",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 1 \u2014 10:40",
-     "to": "DAY 1 \u2014 13:40"
+     "from": "DAY 1 — 10:40",
+     "to": "DAY 1 — 13:40"
     }
    },
    "visual_note": [
-    "day stamp \"DAY 1 \u2014 13:40\". Fog; the sea only heard."
+    "day stamp \"DAY 1 — 13:40\". Fog; the sea only heard."
    ],
    "audio": {
     "beat_file": "B03.wav",
@@ -2256,7 +2262,7 @@
     "highlight": "14:40. NOTHING"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 13:40",
+    "stamp": "DAY 1 — 13:40",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2305,7 +2311,7 @@
     "highlight": "16:00, THE MESSENGER"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2317,8 +2323,8 @@
    "transition_in": "cut",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 1 \u2014 13:40",
-     "to": "DAY 1 \u2014 16:00"
+     "from": "DAY 1 — 13:40",
+     "to": "DAY 1 — 16:00"
     }
    },
    "audio": {
@@ -2361,7 +2367,7 @@
     "highlight": "GROUNDED BY FOG"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2410,7 +2416,7 @@
     "highlight": "SO YOU NEED"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2459,7 +2465,7 @@
     "highlight": "YOU COUNT WHAT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {}
    },
@@ -2512,7 +2518,7 @@
     "highlight": "20 OZ OF"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20
@@ -2572,7 +2578,7 @@
     "highlight": "3,000 CAL OF"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -2632,7 +2638,7 @@
     "highlight": "AT 41%"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -2692,7 +2698,7 @@
     "highlight": "2 FLARES"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -2755,7 +2761,7 @@
     "highlight": "AND A CHOICE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -2811,7 +2817,7 @@
     "highlight": "THE LOW SHELF"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -2866,7 +2872,7 @@
     "highlight": "PLANE, WOULD SEE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -2920,7 +2926,7 @@
     "highlight": "BUT IT'S"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -2975,7 +2981,7 @@
     "highlight": "THE HIGH MIDDLE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3030,7 +3036,7 @@
     "highlight": "THE WIND"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3085,7 +3091,7 @@
     "highlight": "AND NOBODY OUT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3139,7 +3145,7 @@
     "highlight": "BE SEEN, OR"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3197,7 +3203,7 @@
     "highlight": "YOU DIG"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3253,7 +3259,7 @@
     "highlight": "YOU CUT BLOCKS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3307,7 +3313,7 @@
     "highlight": "2 HRS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3363,7 +3369,7 @@
     "highlight": "A TRENCH AS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3418,7 +3424,7 @@
     "highlight": "A SLEEPING PAD"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3474,7 +3480,7 @@
     "highlight": "ANY DIRECTION"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3530,7 +3536,7 @@
     "highlight": "STANDS ON"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3590,7 +3596,7 @@
     "highlight": "THE MORNING, THE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3646,7 +3652,7 @@
     "highlight": "THE SHELF DROPS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3702,7 +3708,7 @@
     "highlight": "TRENCH, YOU HEAR"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3760,7 +3766,7 @@
     "highlight": "YOU DON'T KNOW"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3814,7 +3820,7 @@
     "highlight": "YOU ALIVE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3869,7 +3875,7 @@
     "highlight": "EVERYONE LOOKING"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 16:00",
+    "stamp": "DAY 1 — 16:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3924,7 +3930,7 @@
     "highlight": "23:10 AT NIGHT"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -3943,12 +3949,12 @@
    "transition_in": "whip",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 1 \u2014 16:00",
-     "to": "DAY 1 \u2014 23:10"
+     "from": "DAY 1 — 16:00",
+     "to": "DAY 1 — 23:10"
     }
    },
    "visual_note": [
-    "day stamp \"DAY 1 \u2014 23:10\". Full daylight, grey."
+    "day stamp \"DAY 1 — 23:10\". Full daylight, grey."
    ],
    "audio": {
     "beat_file": "B04.wav",
@@ -3990,7 +3996,7 @@
     "highlight": "THE MESSENGER TO"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4046,7 +4052,7 @@
     "highlight": "THE OUTSIDE POCKET"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4100,7 +4106,7 @@
     "highlight": "41% IS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4163,7 +4169,7 @@
     "highlight": "CHEMISTRY INSIDE A"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4179,7 +4185,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "fact card \"COLD CUTS LITHIUM BATTERY CAPACITY \u00b7 Battery University\"."
+    "fact card \"COLD CUTS LITHIUM BATTERY CAPACITY · Battery University\"."
    ],
    "audio": {
     "beat_file": "B04.wav",
@@ -4222,7 +4228,7 @@
     "highlight": "THE CHARGE IS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4277,7 +4283,7 @@
     "highlight": "MORE THAN 6%"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4332,7 +4338,7 @@
     "highlight": "DIE HALFWAY"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4388,7 +4394,7 @@
     "highlight": "WARM IT FIRST"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4441,7 +4447,7 @@
     "highlight": "SEND OR WARM"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4501,7 +4507,7 @@
     "highlight": "AGAINST YOUR SKIN"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4557,7 +4563,7 @@
     "highlight": "HOLDING AN ICE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4610,7 +4616,7 @@
     "highlight": "ONE HOUR"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4663,7 +4669,7 @@
     "highlight": "19%"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4687,7 +4693,7 @@
     }
    },
    "visual_note": [
-    "messenger screen 6% \u2192 19%, teal flash."
+    "messenger screen 6% → 19%, teal flash."
    ],
    "audio": {
     "beat_file": "B04.wav",
@@ -4729,7 +4735,7 @@
     "highlight": "ONCE. POSITION. TWO"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4782,7 +4788,7 @@
     "highlight": "SEND"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4836,7 +4842,7 @@
     "highlight": "THE BAR CRAWLS"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4890,7 +4896,7 @@
     "highlight": "A REPLY, 11"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4944,7 +4950,7 @@
     "highlight": "FOG. GROUNDED"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -4999,7 +5005,7 @@
     "highlight": "THEN THE SCREEN"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5061,7 +5067,7 @@
     "highlight": "LENA ASKS IF"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5115,7 +5121,7 @@
     "highlight": "YOU THINK YES"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5169,7 +5175,7 @@
     "highlight": "THEY KNOW WHERE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5224,7 +5230,7 @@
     "highlight": "DOESN'T STAY WHERE"
    },
    "hud": {
-    "stamp": "DAY 1 \u2014 23:10",
+    "stamp": "DAY 1 — 23:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5278,7 +5284,7 @@
     "highlight": "DAY 2. 03:20"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5295,11 +5301,11 @@
    ],
    "music": "tension_a_rising",
    "transition_in": "flythrough",
-   "flythrough": "F3: slow orbit around the berg, low sun circling the horizon. Day stamp \"DAY 2 \u2014 03:20\".",
+   "flythrough": "F3: slow orbit around the berg, low sun circling the horizon. Day stamp \"DAY 2 — 03:20\".",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 1 \u2014 23:10",
-     "to": "DAY 2 \u2014 03:20"
+     "from": "DAY 1 — 23:10",
+     "to": "DAY 2 — 03:20"
     }
    },
    "audio": {
@@ -5342,7 +5348,7 @@
     "highlight": "50 FT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5396,7 +5402,7 @@
     "highlight": "IT. AN ENGINE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5451,7 +5457,7 @@
     "highlight": "COLD WATER BENDS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5507,7 +5513,7 @@
     "highlight": "LONG BEFORE YOU"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5560,7 +5566,7 @@
     "highlight": "IT'S GETTING CLOSER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5615,7 +5621,7 @@
     "highlight": "HER FACE CHANGES"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5671,7 +5677,7 @@
     "highlight": "A TRAWLER, SHE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5726,7 +5732,7 @@
     "highlight": "THEY'D TAKE YOU"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5780,7 +5786,7 @@
     "highlight": "TWO FLARES"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5835,7 +5841,7 @@
     "highlight": "TOWARD THE SOUND"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5890,7 +5896,7 @@
     "highlight": "A CLEAR LOOK"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -5946,7 +5952,7 @@
     "highlight": "PASS BEFORE THE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6001,7 +6007,7 @@
     "highlight": "EAT THE LIGHT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6054,7 +6060,7 @@
     "highlight": "FIRE OR WAIT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6112,7 +6118,7 @@
     "highlight": "YOU FIRE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6167,7 +6173,7 @@
     "highlight": "CLIMBS INTO"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6230,7 +6236,7 @@
     "highlight": "TAKES IT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6285,7 +6291,7 @@
     "highlight": "CLOUD LYING ON"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6341,7 +6347,7 @@
     "highlight": "A FLARE INSIDE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6396,7 +6402,7 @@
     "highlight": "WHISTLE. THREE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6451,7 +6457,7 @@
     "highlight": "THE WHISTLE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6505,7 +6511,7 @@
     "highlight": "THE SOUND PASSES"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6558,7 +6564,7 @@
     "highlight": "1 FLARE LEFT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6614,7 +6620,7 @@
     "highlight": "YOU WATCH THE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6668,7 +6674,7 @@
     "highlight": "IT QUIETLY"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6723,7 +6729,7 @@
     "highlight": "NEXT TIME, WE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 03:20",
+    "stamp": "DAY 2 — 03:20",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6776,7 +6782,7 @@
     "highlight": "09:00"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6793,12 +6799,12 @@
    "transition_in": "whip",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 2 \u2014 03:20",
-     "to": "DAY 2 \u2014 09:00"
+     "from": "DAY 2 — 03:20",
+     "to": "DAY 2 — 09:00"
     }
    },
    "visual_note": [
-    "day stamp \"DAY 2 \u2014 09:00\"."
+    "day stamp \"DAY 2 — 09:00\"."
    ],
    "audio": {
     "beat_file": "B06.wav",
@@ -6841,7 +6847,7 @@
     "highlight": "THAN ANYTHING"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6894,7 +6900,7 @@
     "highlight": "THE COLD MAKES"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -6948,7 +6954,7 @@
     "highlight": "AND DRINK LESS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7002,7 +7008,7 @@
     "highlight": "YOU'RE STANDING ON"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7055,7 +7061,7 @@
     "highlight": "THE STOVE CAN"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7108,7 +7114,7 @@
     "highlight": "THE INSIDE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7161,7 +7167,7 @@
     "highlight": "WANT TONIGHT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7213,7 +7219,7 @@
     "highlight": "OR YOU DRINK"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7267,7 +7273,7 @@
     "highlight": "BLUE MELTWATER, IN"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7320,7 +7326,7 @@
     "highlight": "ICEBERGS ARE GLACIER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7372,7 +7378,7 @@
     "highlight": "DRINKABLE, AND FREE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7426,7 +7432,7 @@
     "highlight": "BUT IT'S ICE-COLD"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7477,7 +7483,7 @@
     "highlight": "STOVE OR POND"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7533,7 +7539,7 @@
     "highlight": "BOTH"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7587,7 +7593,7 @@
     "highlight": "DRINK. THE STOVE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 20,
@@ -7640,7 +7646,7 @@
     "highlight": "3 OZ OF"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -7666,7 +7672,7 @@
     }
    },
    "visual_note": [
-    "ledger: fuel 20 \u2192 17 oz, food 3,000 \u2192 2,400, yellow flash."
+    "ledger: fuel 20 → 17 oz, food 3,000 → 2,400, yellow flash."
    ],
    "audio": {
     "beat_file": "B06.wav",
@@ -7709,7 +7715,7 @@
     "highlight": "LENA DROPS A"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -7762,7 +7768,7 @@
     "highlight": "IT CRACKLES. IT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -7816,7 +7822,7 @@
     "highlight": "AIR WAS SQUEEZED"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -7830,7 +7836,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "fact card \"BUBBLES AT UP TO 20\u00d7 AIR PRESSURE \u00b7 UAF\"."
+    "fact card \"BUBBLES AT UP TO 20× AIR PRESSURE · UAF\"."
    ],
    "audio": {
     "beat_file": "B06.wav",
@@ -7871,7 +7877,7 @@
     "highlight": "GETTING OUT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -7923,7 +7929,7 @@
     "highlight": "FOR A MINUTE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -7977,7 +7983,7 @@
     "highlight": "THEN YOU NOTICE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -8030,7 +8036,7 @@
     "highlight": "GOING SOMEWHERE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 09:00",
+    "stamp": "DAY 2 — 09:00",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -8081,7 +8087,7 @@
     "highlight": "14:10"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -8098,12 +8104,12 @@
    "transition_in": "whip",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 2 \u2014 09:00",
-     "to": "DAY 2 \u2014 14:10"
+     "from": "DAY 2 — 09:00",
+     "to": "DAY 2 — 14:10"
     }
    },
    "visual_note": [
-    "day stamp \"DAY 2 \u2014 14:10\"."
+    "day stamp \"DAY 2 — 14:10\"."
    ],
    "audio": {
     "beat_file": "B07.wav",
@@ -8145,7 +8151,7 @@
     "highlight": "A CRACK LIKE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -8200,7 +8206,7 @@
     "highlight": "SIDE, A SLAB"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -8254,7 +8260,7 @@
     "highlight": "SECONDS. FOR MINUTES"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -8306,7 +8312,7 @@
     "highlight": "YOUR STOMACH KNOWS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "green",
     "ledger": {
      "fuel_oz": 17,
@@ -8360,7 +8366,7 @@
     "highlight": "IT NARROWER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8382,7 +8388,7 @@
     }
    },
    "visual_note": [
-    "DIAGRAM: berg cross-section, width arrow shrinks, height arrow barely moves. Tip gauge needle \u2192 amber."
+    "DIAGRAM: berg cross-section, width arrow shrinks, height arrow barely moves. Tip gauge needle → amber."
    ],
    "audio": {
     "beat_file": "B07.wav",
@@ -8422,7 +8428,7 @@
     "highlight": "NOT SHORTER. NARROWER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8475,7 +8481,7 @@
     "highlight": "ITS WIDTH, AND"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8528,7 +8534,7 @@
     "highlight": "WHERE THE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8542,7 +8548,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "fact card \"ROLLS WHEN WIDTH < ~\u00be OF HEIGHT \u00b7 Burton et al. 2012\"."
+    "fact card \"ROLLS WHEN WIDTH < ~¾ OF HEIGHT · Burton et al. 2012\"."
    ],
    "audio": {
     "beat_file": "B07.wav",
@@ -8584,7 +8590,7 @@
     "highlight": "THE HAIRLINE CRACK"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8637,7 +8643,7 @@
     "highlight": "WIDE ENOUGH TO"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8690,7 +8696,7 @@
     "highlight": "SMALLER SIDE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8744,7 +8750,7 @@
     "highlight": "STAY, AND YOU'RE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8799,7 +8805,7 @@
     "highlight": "CROSS, AND LENA"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8850,7 +8856,7 @@
     "highlight": "STAY OR CROSS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8906,7 +8912,7 @@
     "highlight": "YOU CROSS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -8960,7 +8966,7 @@
     "highlight": "YOUR SHOULDERS. YOUR"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9014,7 +9020,7 @@
     "highlight": "THE GAP BREATHES"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9068,7 +9074,7 @@
     "highlight": "SHE DOESN'T MAKE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9121,7 +9127,7 @@
     "highlight": "FOR THE STOVE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9174,7 +9180,7 @@
     "highlight": "SECOND TRIP FOR"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9227,7 +9233,7 @@
     "highlight": "THE BERG GROANS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9279,7 +9285,7 @@
     "highlight": "SECOND TRIP"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9331,7 +9337,7 @@
     "highlight": "YOU MOVED EVERYTHING"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9382,7 +9388,7 @@
     "highlight": "ALMOST"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 14:10",
+    "stamp": "DAY 2 — 14:10",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9438,7 +9444,7 @@
     "highlight": "21:30 AT NIGHT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9455,12 +9461,12 @@
    "transition_in": "whip",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 2 \u2014 14:10",
-     "to": "DAY 2 \u2014 21:30"
+     "from": "DAY 2 — 14:10",
+     "to": "DAY 2 — 21:30"
     }
    },
    "visual_note": [
-    "day stamp \"DAY 2 \u2014 21:30\"."
+    "day stamp \"DAY 2 — 21:30\"."
    ],
    "audio": {
     "beat_file": "B08.wav",
@@ -9507,7 +9513,7 @@
     "highlight": "FIRST. A WHITE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9564,7 +9570,7 @@
     "highlight": "BEAR, SWIMMING IN"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9623,7 +9629,7 @@
     "highlight": "FOR 9 DAYS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9637,7 +9643,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "fact card \"ONE BEAR SWAM 9 DAYS STRAIGHT \u00b7 USGS\"."
+    "fact card \"ONE BEAR SWAM 9 DAYS STRAIGHT · USGS\"."
    ],
    "audio": {
     "beat_file": "B08.wav",
@@ -9684,7 +9690,7 @@
     "highlight": "IT CLIMBS OUT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9742,7 +9748,7 @@
     "highlight": "TOWARD YOUR"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9798,7 +9804,7 @@
     "highlight": "TOWARD THE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9856,7 +9862,7 @@
     "highlight": "AND TOWARD YOU"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9912,7 +9918,7 @@
     "highlight": "THE INSPECTOR"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -9969,7 +9975,7 @@
     "highlight": "CRACK BETWEEN YOU"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10025,7 +10031,7 @@
     "highlight": "YOUR GROUND"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10082,7 +10088,7 @@
     "highlight": "BEAR YOU'RE SOMETHING"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10137,7 +10143,7 @@
     "highlight": "HOLD OR RUN"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10197,7 +10203,7 @@
     "highlight": "YOU HOLD"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10255,7 +10261,7 @@
     "highlight": "YOU STAND TOGETHER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10313,7 +10319,7 @@
     "highlight": "POT AGAINST THE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10371,7 +10377,7 @@
     "highlight": "AND YOU LEAVE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10428,7 +10434,7 @@
     "highlight": "THE INSPECTOR TEARS"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10484,7 +10490,7 @@
     "highlight": "1,500 CAL. GONE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10506,7 +10512,7 @@
     }
    },
    "visual_note": [
-    "ledger: food 2,400 \u2192 900, yellow flash."
+    "ledger: food 2,400 → 900, yellow flash."
    ],
    "audio": {
     "beat_file": "B08.wav",
@@ -10552,7 +10558,7 @@
     "highlight": "IT LOOKS AT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10610,7 +10616,7 @@
     "highlight": "THEN IT SLIDES"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10667,7 +10673,7 @@
     "highlight": "FOOD. IT LEFT"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10719,7 +10725,7 @@
     "highlight": "YOU HEAT WATER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 17,
@@ -10772,7 +10778,7 @@
     "highlight": "3 MORE OZ"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -10794,7 +10800,7 @@
     }
    },
    "visual_note": [
-    "ledger: fuel 17 \u2192 14 oz."
+    "ledger: fuel 17 → 14 oz."
    ],
    "audio": {
     "beat_file": "B08.wav",
@@ -10835,7 +10841,7 @@
     "highlight": "LENA TALKS TO"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -10889,7 +10895,7 @@
     "highlight": "WHY ICEBERGS. BECAUSE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -10943,7 +10949,7 @@
     "highlight": "A DIFFERENT SHAPE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -10994,7 +11000,7 @@
     "highlight": "MELTING. CRACKING. TURNING"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11047,7 +11053,7 @@
     "highlight": "YOU EXACTLY WHEN"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11100,7 +11106,7 @@
     "highlight": "THAT'S THE PART"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11153,7 +11159,7 @@
     "highlight": "SHE CAN START"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11206,7 +11212,7 @@
     "highlight": "SHE LAUGHS, AND"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11259,7 +11265,7 @@
     "highlight": "NIGHT, THE BERG"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11311,7 +11317,7 @@
     "highlight": "TIME. LONGER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11364,7 +11370,7 @@
     "highlight": "THROUGH THE PAD"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11416,7 +11422,7 @@
     "highlight": "LENA WHISPERS. THAT'S"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11468,7 +11474,7 @@
     "highlight": "THAT'S THE WHOLE"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11520,7 +11526,7 @@
     "highlight": "CLOSER TOGETHER"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11572,7 +11578,7 @@
     "highlight": "YOU DON'T SLEEP"
    },
    "hud": {
-    "stamp": "DAY 2 \u2014 21:30",
+    "stamp": "DAY 2 — 21:30",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11623,7 +11629,7 @@
     "highlight": "DAY 3. 11:00"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11640,11 +11646,11 @@
    ],
    "music": "hope_false",
    "transition_in": "flythrough",
-   "flythrough": "F3: orbit, sun low and circling. Day stamp \"DAY 3 \u2014 11:05\".",
+   "flythrough": "F3: orbit, sun low and circling. Day stamp \"DAY 3 — 11:05\".",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 2 \u2014 21:30",
-     "to": "DAY 3 \u2014 11:05"
+     "from": "DAY 2 — 21:30",
+     "to": "DAY 3 — 11:05"
     }
    },
    "audio": {
@@ -11686,7 +11692,7 @@
     "highlight": "LAST 300 CAL"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11749,7 +11755,7 @@
     "highlight": "YOU'D STOPPED HOPING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11765,7 +11771,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "ledger: food 900 \u2192 600."
+    "ledger: food 900 → 600."
    ],
    "audio": {
     "beat_file": "B09.wav",
@@ -11807,7 +11813,7 @@
     "highlight": "THE FOG THINS"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11862,7 +11868,7 @@
     "highlight": "BEEN REPORTING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "amber",
     "ledger": {
      "fuel_oz": 14,
@@ -11917,7 +11923,7 @@
     "highlight": "ONLY DRIFTING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -11981,7 +11987,7 @@
     "highlight": "SOMEBODY ON THE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12035,7 +12041,7 @@
     "highlight": "THEY'RE RIGHT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12096,7 +12102,7 @@
     "highlight": "THE HELICOPTER CIRCLES"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12150,7 +12156,7 @@
     "highlight": "THERE'S NOWHERE FLAT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12204,7 +12210,7 @@
     "highlight": "HAS NO WINCH"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12260,7 +12266,7 @@
     "highlight": "IT DROPS A"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12316,7 +12322,7 @@
     "highlight": "AND SLIDES"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12372,7 +12378,7 @@
     "highlight": "STOMACH, FLAT, SPREADING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12425,7 +12431,7 @@
     "highlight": "YOU GET IT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12481,7 +12487,7 @@
     "highlight": "MOVING ICEBERG"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12535,7 +12541,7 @@
     "highlight": "ABOUT LENA'S ANKLE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12591,7 +12597,7 @@
     "highlight": "DRIFTED FAR FROM"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12646,7 +12652,7 @@
     "highlight": "THAT'S WHY NOBODY"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12700,7 +12706,7 @@
     "highlight": "THE TRACKER"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12755,7 +12761,7 @@
     "highlight": "TO INSTALL"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12810,7 +12816,7 @@
     "highlight": "IS COMING. 40"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12864,7 +12870,7 @@
     "highlight": "TV EPISODE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12919,7 +12925,7 @@
     "highlight": "THE FOG CLOSES"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -12972,7 +12978,7 @@
     "highlight": "40 MIN"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -13027,7 +13033,7 @@
     "highlight": "THE BERG MIGHT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 11:05",
+    "stamp": "DAY 3 — 11:05",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -13082,7 +13088,7 @@
     "highlight": "18:40. THE BOAT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -13099,12 +13105,12 @@
    "transition_in": "whip",
    "ledger_changes": {
     "stamp": {
-     "from": "DAY 3 \u2014 11:05",
-     "to": "DAY 3 \u2014 18:40"
+     "from": "DAY 3 — 11:05",
+     "to": "DAY 3 — 18:40"
     }
    },
    "visual_note": [
-    "day stamp \"DAY 3 \u2014 18:40\". Note: the boat's 40 minutes became hours (it had to find the berg in fog). The radio says so in the next line."
+    "day stamp \"DAY 3 — 18:40\". Note: the boat's 40 minutes became hours (it had to find the berg in fog). The radio says so in the next line."
    ],
    "audio": {
     "beat_file": "B10.wav",
@@ -13146,7 +13152,7 @@
     "highlight": "NOW IT'S CLOSE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -13199,7 +13205,7 @@
     "highlight": "AND THE PLATEAU"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red_edge",
     "ledger": {
      "fuel_oz": 14,
@@ -13252,7 +13258,7 @@
     "highlight": "DOESN'T STOP"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13315,7 +13321,7 @@
     "highlight": "AS AN EARTHQUAKE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13329,7 +13335,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "fact card \"A ROLLING BERG CAN RELEASE THE ENERGY OF A MAGNITUDE 6\u20137 EARTHQUAKE \u00b7 AGU\"."
+    "fact card \"A ROLLING BERG CAN RELEASE THE ENERGY OF A MAGNITUDE 6–7 EARTHQUAKE · AGU\"."
    ],
    "audio": {
     "beat_file": "B10.wav",
@@ -13373,7 +13379,7 @@
     "highlight": "THE RADIO CRACKLES"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13425,7 +13431,7 @@
     "highlight": "WHERE THE BERG"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13476,7 +13482,7 @@
     "highlight": "THE EDGE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13530,7 +13536,7 @@
     "highlight": "WAIT UP HERE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13584,7 +13590,7 @@
     "highlight": "THE SHELF, AND"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13635,7 +13641,7 @@
     "highlight": "WAIT OR EDGE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13691,7 +13697,7 @@
     "highlight": "YOU GO"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13744,7 +13750,7 @@
     "highlight": "ON THE OTHER"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13802,7 +13808,7 @@
     "highlight": "THE PLATEAU BECOMES"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13858,7 +13864,7 @@
     "highlight": "HOLD. EVERYTHING YOU'D"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13914,7 +13920,7 @@
     "highlight": "BACK. DOWN THE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -13970,7 +13976,7 @@
     "highlight": "WATER. NO BOAT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14023,7 +14029,7 @@
     "highlight": "WHISTLE IN"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14074,7 +14080,7 @@
     "highlight": "THREE. THREE. THREE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14127,7 +14133,7 @@
     "highlight": "A HORN ANSWERS"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14179,7 +14185,7 @@
     "highlight": "HEAR THEM"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14231,7 +14237,7 @@
     "highlight": "YOU CAN'T"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14283,7 +14289,7 @@
     "highlight": "CAN'T WAIT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14341,7 +14347,7 @@
     "highlight": "FOG AND TOUCHES"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14404,7 +14410,7 @@
     "highlight": "RISING. SLOWLY. LIKE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14464,7 +14470,7 @@
     "highlight": "LENA ABOARD AND"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14525,7 +14531,7 @@
     "highlight": "OR JUMP FIRST"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14582,7 +14588,7 @@
     "highlight": "HER FIRST"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14644,7 +14650,7 @@
     "highlight": "HANDS REACH DOWN"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14703,7 +14709,7 @@
     "highlight": "THE SHELF TIPS"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14757,7 +14763,7 @@
     "highlight": "THE COLD HITS"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14817,7 +14823,7 @@
     "highlight": "THAT'S THE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14873,7 +14879,7 @@
     "highlight": "ROUGHLY 1 MIN"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14890,7 +14896,7 @@
    "music": null,
    "transition_in": "cut",
    "visual_note": [
-    "fact card \"COLD WATER: ~1 MIN SHOCK \u00b7 ~10 MIN TO USE YOUR HANDS \u00b7 SiriusMedx (Giesbrecht's 1-10-1)\"."
+    "fact card \"COLD WATER: ~1 MIN SHOCK · ~10 MIN TO USE YOUR HANDS · SiriusMedx (Giesbrecht's 1-10-1)\"."
    ],
    "audio": {
     "beat_file": "B11.wav",
@@ -14932,7 +14938,7 @@
     "highlight": "~10 MIN, BEFORE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -14988,7 +14994,7 @@
     "highlight": "BREATHE. SLOW"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15042,7 +15048,7 @@
     "highlight": "THEN YOU REACH"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15102,7 +15108,7 @@
     "highlight": "YOUR FINGERS FIND"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15160,7 +15166,7 @@
     "highlight": "YOU'RE OUT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15217,7 +15223,7 @@
     "highlight": "40 SEC IN"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15275,7 +15281,7 @@
     "highlight": "SOMEONE WRAPS YOU"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15332,7 +15338,7 @@
     "highlight": "YOUR TEETH CHATTER"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15388,7 +15394,7 @@
     "highlight": "LENA SAYS IT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15444,7 +15450,7 @@
     "highlight": "LENA HANDS YOU"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15502,7 +15508,7 @@
     "highlight": "SO THE HELICOPTER"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "red",
     "ledger": {
      "fuel_oz": 14,
@@ -15524,7 +15530,7 @@
     }
    },
    "visual_note": [
-    "ledger: flares 1 \u2192 0. Red light on the deck; the helicopter's searchlight turns toward it."
+    "ledger: flares 1 → 0. Red light on the deck; the helicopter's searchlight turns toward it."
    ],
    "audio": {
     "beat_file": "B11.wav",
@@ -15566,7 +15572,7 @@
     "highlight": "BERG FINISHES WHAT"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -15629,7 +15635,7 @@
     "highlight": "THE PLATEAU GOES"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -15682,7 +15688,7 @@
     "highlight": "A SMOOTH, GLOWING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -15736,7 +15742,7 @@
     "highlight": "ICE THAT HASN'T"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -15789,7 +15795,7 @@
     "highlight": "SOMEWHERE UNDER THERE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -15842,7 +15848,7 @@
     "highlight": "STILL TELLING THE"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -15896,7 +15902,7 @@
     "highlight": "2 HRS LATER"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -15948,7 +15954,7 @@
     "highlight": "THE TRACKER IS"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16001,7 +16007,7 @@
     "highlight": "KEEPS COUNTING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16055,7 +16061,7 @@
     "highlight": "DRIFTING AGAIN. SMALLER"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16108,7 +16114,7 @@
     "highlight": "IT WON'T ROLL"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16162,7 +16168,7 @@
     "highlight": "ANYONE HAS"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16215,7 +16221,7 @@
     "highlight": "YOU SAY YOU'D"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16268,7 +16274,7 @@
     "highlight": "THEN SHE SHOWS"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16321,7 +16327,7 @@
     "highlight": "THE BIGGEST THING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16373,7 +16379,7 @@
     "highlight": "UPSIDE DOWN"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16425,7 +16431,7 @@
     "highlight": "STILL BREATHING"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,
@@ -16480,7 +16486,7 @@
     "highlight": "TO SETTLE?"
    },
    "hud": {
-    "stamp": "DAY 3 \u2014 18:40",
+    "stamp": "DAY 3 — 18:40",
     "tip_gauge": "off",
     "ledger": {
      "fuel_oz": 14,

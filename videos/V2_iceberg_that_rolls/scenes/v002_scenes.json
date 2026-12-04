@@ -54,12 +54,12 @@
   {
    "id": "b01_s002",
    "beat": "B01 Cold open",
-   "narration": "A seven-story building, floating.",
-   "tts_text": "A seven-story building, floating.",
+   "narration": "",
+   "tts_text": "",
    "target_sec": 1.69,
-   "shot": "MED",
-   "set": "plateau_top",
-   "lighting": "midnight_sun_gold",
+   "shot": "WIDE",
+   "set": "waterline_split",
+   "lighting": "storm_red_tint",
    "characters": [
     {
      "id": "hero",
@@ -68,25 +68,31 @@
     }
    ],
    "camera": {
-    "move": "parallax_drift",
-    "amount": 0.03
+    "move": "push_in",
+    "amount": 0.12
    },
    "caption": {
-    "chunks": [
-     "A 7-STORY",
-     "BUILDING, FLOATING"
-    ],
-    "highlight": "A 7-STORY"
+    "chunks": [],
+    "highlight": ""
    },
    "hud": {
     "stamp": "DAY 1 — 10:52",
     "tip_gauge": "green",
     "ledger": {}
    },
-   "fx": [],
-   "sfx": [],
+   "fx": [
+    "foam",
+    "spray",
+    "impact_shake"
+   ],
+   "sfx": [
+    "ice_crack",
+    "deep_groan",
+    "water_churn"
+   ],
    "music": null,
-   "transition_in": "cut"
+   "transition_in": "cut",
+   "visual_note": "Flash-forward: DAY 3 stamp, the berg rolls ~70 degrees seen from the waterline. White cuts in and out. Silent narration (voice muted, timing kept)."
   },
   {
    "id": "b01_s003",

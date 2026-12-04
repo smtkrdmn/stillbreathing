@@ -3,1205 +3,1201 @@
 You are standing on seventy feet of ice.
 
 2
-00:00:02,661 --> 00:00:04,631
-A seven-story building, floating.
-
-3
 00:00:04,931 --> 00:00:08,378
 You take a photo. The biggest thing you've ever stood on.
 
-4
+3
 00:00:08,678 --> 00:00:10,354
 But you're only seeing the top.
 
-5
+4
 00:00:10,654 --> 00:00:13,217
 Under the water, there's nine times more.
 
-6
+5
 00:00:13,517 --> 00:00:16,391
 For every story you can see, nine you can't.
 
-7
+6
 00:00:16,691 --> 00:00:18,864
 And the sea is eating it from the sides.
 
-8
+7
 00:00:19,164 --> 00:00:22,654
 An iceberg that gets too tall for its width rolls over.
 
-9
+8
 00:00:22,954 --> 00:00:24,849
 This one has about two days.
 
-10
+9
 00:00:25,149 --> 00:00:27,996
 In two days, this photo will be upside down.
 
-11
+10
 00:00:29,496 --> 00:00:31,673
 Day one. Ten forty in the morning.
 
-12
+11
 00:00:31,973 --> 00:00:34,411
 Northwest Greenland. Late June.
 
-13
+12
 00:00:34,711 --> 00:00:38,040
 The sun hasn't set in weeks. It won't for weeks more.
 
-14
+13
 00:00:38,340 --> 00:00:41,990
 The helicopter drops two people and one yellow box.
 
-15
+14
 00:00:42,290 --> 00:00:45,281
 You're the field tech. Ropes, stoves, cold.
 
-16
+15
 00:00:45,581 --> 00:00:50,452
 Lena is the scientist. Twenty-four, glaciology, all questions.
 
-17
+16
 00:00:50,752 --> 00:00:53,460
 She steps off the skid and her ankle folds.
 
-18
+17
 00:00:53,760 --> 00:00:57,750
 A bad sprain. Not broken. You splint it with a tent pole.
 
-19
+18
 00:00:58,050 --> 00:01:00,507
 She says she's fine. She is not fine.
 
-20
+19
 00:01:00,807 --> 00:01:04,146
 This berg broke off a glacier somewhere north of here.
 
-21
+20
 00:01:04,446 --> 00:01:08,667
 Now it drifts wherever the current takes it, melting as it goes.
 
-22
+21
 00:01:08,967 --> 00:01:12,216
 Lena wants to know how fast. That's why you're here.
 
-23
+22
 00:01:12,516 --> 00:01:16,613
 The pilot will refuel on the coast and be back in three hours.
 
-24
+23
 00:01:16,913 --> 00:01:18,850
 Three hours. Plenty of time.
 
-25
+24
 00:01:19,150 --> 00:01:21,709
 The yellow box is a GPS tracker.
 
-26
+25
 00:01:22,009 --> 00:01:24,352
 You bolt it into the ice near the middle.
 
-27
+26
 00:01:24,652 --> 00:01:27,520
 Every hour it will tell the coast where this berg is.
 
-28
+27
 00:01:27,820 --> 00:01:31,189
 Lena watches you work and gives you the only rule.
 
-29
+28
 00:01:31,489 --> 00:01:33,065
 Never stand on the edge.
 
-30
+29
 00:01:33,365 --> 00:01:36,558
 The waves chew a groove into the ice at the waterline.
 
-31
+30
 00:01:36,858 --> 00:01:39,290
 The ice above it hangs out over nothing.
 
-32
+31
 00:01:39,590 --> 00:01:40,971
 One day, it lets go.
 
-33
+32
 00:01:41,271 --> 00:01:43,321
 Edges are where icebergs break.
 
-34
+33
 00:01:43,621 --> 00:01:45,162
 And where they start to roll.
 
-35
+34
 00:01:45,462 --> 00:01:47,248
 Then she teaches you her whistle.
 
-36
+35
 00:01:47,548 --> 00:01:49,769
 Three blasts. Pause. Three again.
 
-37
+36
 00:01:50,069 --> 00:01:52,886
 The call for help rescuers are trained to hear.
 
-38
+37
 00:01:53,186 --> 00:01:55,594
 You laugh. You're going home this afternoon.
 
-39
+38
 00:01:55,894 --> 00:01:58,482
 The pilot gives you a thumbs-up through the glass.
 
-40
+39
 00:01:58,782 --> 00:02:00,442
 The helicopter lifts off.
 
-41
+40
 00:02:00,742 --> 00:02:03,935
 You watch it shrink over the water until it's a dot.
 
-42
+41
 00:02:04,235 --> 00:02:05,276
 Then a sound.
 
-43
+42
 00:02:05,576 --> 00:02:06,501
 Then nothing.
 
-44
+43
 00:02:06,801 --> 00:02:10,058
 And the fog comes in behind it like a closing door.
 
-45
+44
 00:02:11,558 --> 00:02:13,788
 One forty. No helicopter.
 
-46
+45
 00:02:14,088 --> 00:02:15,587
 Two forty. Nothing.
 
-47
+46
 00:02:15,887 --> 00:02:18,204
 At four, the messenger buzzes once.
 
-48
+47
 00:02:18,504 --> 00:02:21,055
 Grounded by fog. Back when it lifts.
 
-49
+48
 00:02:21,355 --> 00:02:22,560
 So you need a camp.
 
-50
+49
 00:02:22,860 --> 00:02:24,319
 You count what you have.
 
-51
+50
 00:02:24,619 --> 00:02:28,089
 Twenty ounces of stove fuel. One soda bottle.
 
-52
+51
 00:02:28,389 --> 00:02:32,964
 Three thousand calories of food for two. About six cheeseburgers.
 
-53
+52
 00:02:33,264 --> 00:02:36,417
 One satellite messenger at forty-one percent.
 
-54
+53
 00:02:36,717 --> 00:02:37,623
 Two flares.
 
-55
+54
 00:02:37,923 --> 00:02:40,212
 And a choice about where to lie down.
 
-56
+55
 00:02:40,512 --> 00:02:44,244
 The low shelf on the north side sits right above the waves.
 
-57
+56
 00:02:44,544 --> 00:02:46,878
 Any boat, any plane, would see you there.
 
-58
+57
 00:02:47,178 --> 00:02:48,352
 But it's the edge.
 
-59
+58
 00:02:48,652 --> 00:02:50,650
 The high middle is flat and solid.
 
-60
+59
 00:02:50,950 --> 00:02:52,709
 You can dig in out of the wind.
 
-61
+60
 00:02:53,009 --> 00:02:55,296
 And nobody out there will ever see you.
 
-62
+61
 00:02:55,596 --> 00:02:57,104
 Be seen, or be safe.
 
-63
+62
 00:02:57,854 --> 00:02:58,668
 You dig.
 
-64
+63
 00:02:58,968 --> 00:03:02,325
 You cut blocks with the shovel and stack them into a wall.
 
-65
+64
 00:03:02,625 --> 00:03:04,061
 Two hours of digging.
 
-66
+65
 00:03:04,361 --> 00:03:07,699
 A trench as long as a car, as deep as your hip.
 
-67
+66
 00:03:07,999 --> 00:03:10,851
 Lena directs from a sleeping pad like a foreman.
 
-68
+67
 00:03:11,151 --> 00:03:14,233
 It's the warmest place for a mile in any direction.
 
-69
+68
 00:03:14,533 --> 00:03:17,283
 On the other path, a tent stands on the shelf.
 
-70
+69
 00:03:17,583 --> 00:03:20,454
 At three in the morning, the groove under it gives.
 
-71
+70
 00:03:20,754 --> 00:03:23,558
 The shelf drops into the sea, tent and all.
 
-72
+71
 00:03:23,858 --> 00:03:25,961
 Back in your trench, you hear a splash.
 
-73
+72
 00:03:26,261 --> 00:03:27,701
 You don't know what it was.
 
-74
+73
 00:03:28,001 --> 00:03:29,570
 The rule kept you alive.
 
-75
+74
 00:03:29,870 --> 00:03:32,154
 It also hid you from everyone looking.
 
-76
+75
 00:03:33,654 --> 00:03:36,553
 Eleven ten at night. The sun is still up.
 
-77
+76
 00:03:36,853 --> 00:03:39,093
 You reach for the messenger to check in.
 
-78
+77
 00:03:39,393 --> 00:03:42,432
 It was in the outside pocket of the pack all evening.
 
-79
+78
 00:03:42,732 --> 00:03:44,746
 Forty-one percent is now six.
 
-80
+79
 00:03:45,046 --> 00:03:48,441
 Cold slows the chemistry inside a lithium battery.
 
-81
+80
 00:03:48,741 --> 00:03:51,998
 The charge is still in there. The cold won't let it out.
 
-82
+81
 00:03:52,298 --> 00:03:55,840
 A message with your position costs more than six percent.
 
-83
+82
 00:03:56,140 --> 00:03:58,298
 Send now, and it might die halfway.
 
-84
+83
 00:03:58,598 --> 00:04:02,227
 Warm it first, and you lose an hour you might not have.
 
-85
+84
 00:04:02,527 --> 00:04:03,786
 Send or warm.
 
-86
+85
 00:04:04,536 --> 00:04:07,272
 You put it inside your shirt, against your skin.
 
-87
+86
 00:04:07,572 --> 00:04:10,718
 It feels like holding an ice cube against your heart.
 
-88
+87
 00:04:11,018 --> 00:04:11,872
 One hour.
 
-89
+88
 00:04:12,172 --> 00:04:13,441
 Nineteen percent.
 
-90
+89
 00:04:13,741 --> 00:04:16,845
 You type it once. Position. Two alive. One hurt.
 
-91
+90
 00:04:17,145 --> 00:04:17,841
 Send.
 
-92
+91
 00:04:18,141 --> 00:04:20,122
 The bar crawls. Then it's gone.
 
-93
+92
 00:04:20,422 --> 00:04:22,575
 A reply, eleven minutes later.
 
-94
+93
 00:04:22,875 --> 00:04:24,716
 Fog. Grounded. Hold on.
 
-95
+94
 00:04:25,016 --> 00:04:26,987
 Then the screen goes dark for good.
 
-96
+95
 00:04:27,287 --> 00:04:28,976
 Lena asks if they got it.
 
-97
+96
 00:04:29,276 --> 00:04:31,093
 You say yes. You think yes.
 
-98
+97
 00:04:31,393 --> 00:04:32,807
 They know where you were.
 
-99
+98
 00:04:33,107 --> 00:04:35,185
 But a berg doesn't stay where it was.
 
-100
+99
 00:04:36,685 --> 00:04:38,958
 Day two. Three twenty in the morning.
 
-101
+100
 00:04:39,258 --> 00:04:42,066
 Broad daylight, and you can't see fifty feet.
 
-102
+101
 00:04:42,366 --> 00:04:44,053
 Then you hear it. An engine.
 
-103
+102
 00:04:44,353 --> 00:04:47,523
 Warm air over cold water bends sound back down.
 
-104
+103
 00:04:47,823 --> 00:04:50,753
 You hear boats long before you could ever see them.
 
-105
+104
 00:04:51,053 --> 00:04:52,335
 It's getting closer.
 
-106
+105
 00:04:52,635 --> 00:04:55,835
 Lena sits up in the trench. Her face changes.
 
-107
+106
 00:04:56,135 --> 00:04:59,722
 A trawler, she says. They fish these waters all summer.
 
-108
+107
 00:05:00,022 --> 00:05:02,072
 They'd take you to the coast in a day.
 
-109
+108
 00:05:02,372 --> 00:05:03,665
 You have two flares.
 
-110
+109
 00:05:03,965 --> 00:05:07,091
 Fire one now, into the fog, toward the sound.
 
-111
+110
 00:05:07,391 --> 00:05:09,696
 Or wait for a gap, and a clear look.
 
-112
+111
 00:05:09,996 --> 00:05:13,386
 If you wait, the boat may pass before the fog opens.
 
-113
+112
 00:05:13,686 --> 00:05:16,208
 If you fire, the fog may eat the light.
 
-114
+113
 00:05:16,508 --> 00:05:17,689
 Fire or wait.
 
-115
+114
 00:05:18,439 --> 00:05:19,317
 You fire.
 
-116
+115
 00:05:19,617 --> 00:05:21,742
 A red glow climbs into the grey.
 
-117
+116
 00:05:22,042 --> 00:05:23,315
 And the grey takes it.
 
-118
+117
 00:05:23,615 --> 00:05:25,792
 Fog is a cloud lying on the sea.
 
-119
+118
 00:05:26,092 --> 00:05:28,847
 A flare inside it is a smear you can't aim at.
 
-120
+119
 00:05:29,147 --> 00:05:31,860
 Lena blows her whistle. Three. Three. Three.
 
-121
+120
 00:05:32,160 --> 00:05:34,338
 The engine is louder than the whistle.
 
-122
+121
 00:05:34,638 --> 00:05:36,875
 The sound passes. Then it fades.
 
-123
+122
 00:05:37,175 --> 00:05:38,283
 One flare left.
 
-124
+123
 00:05:38,583 --> 00:05:41,922
 You watch the place where the sound was for a long time.
 
-125
+124
 00:05:42,222 --> 00:05:43,776
 Lena says it quietly.
 
-126
+125
 00:05:44,076 --> 00:05:46,728
 Next time, we wait until we can see them.
 
-127
+126
 00:05:48,228 --> 00:05:49,396
 Nine in the morning.
 
-128
+127
 00:05:49,696 --> 00:05:53,246
 Lena has gone quiet. That worries you more than anything.
 
-129
+128
 00:05:53,546 --> 00:05:55,775
 The cold makes your body dump water.
 
-130
+129
 00:05:56,075 --> 00:05:58,854
 You pee more and drink less, and you don't feel it.
 
-131
+130
 00:05:59,154 --> 00:06:02,783
 You need water. You're standing on a few million tons of it.
 
-132
+131
 00:06:03,083 --> 00:06:05,696
 The stove can melt snow into warm water.
 
-133
+132
 00:06:05,996 --> 00:06:08,529
 Warm water warms Lena from the inside.
 
-134
+133
 00:06:08,829 --> 00:06:11,353
 But every pot burns fuel you'll want tonight.
 
-135
+134
 00:06:11,653 --> 00:06:13,325
 Or you drink from the pond.
 
-136
+135
 00:06:13,625 --> 00:06:17,143
 A bowl of blue meltwater, in a hollow near the middle.
 
-137
+136
 00:06:17,443 --> 00:06:20,839
 Icebergs are glacier ice. Frozen fresh water.
 
-138
+137
 00:06:21,139 --> 00:06:23,265
 That pond is drinkable, and free.
 
-139
+138
 00:06:23,565 --> 00:06:27,048
 But it's ice-cold, and it steals heat on the way down.
 
-140
+139
 00:06:27,348 --> 00:06:28,628
 Stove or pond.
 
-141
+140
 00:06:29,378 --> 00:06:30,034
 Both.
 
-142
+141
 00:06:30,334 --> 00:06:33,637
 The pond to drink. The stove for one hot meal.
 
-143
+142
 00:06:33,937 --> 00:06:38,213
 Three ounces of fuel. Six hundred calories, split two ways.
 
-144
+143
 00:06:38,513 --> 00:06:41,270
 Lena drops a chip of the berg into the pot.
 
-145
+144
 00:06:41,570 --> 00:06:43,793
 It crackles. It pops like a soda.
 
-146
+145
 00:06:44,093 --> 00:06:47,155
 Air was squeezed into this ice when it was still snow.
 
-147
+146
 00:06:47,455 --> 00:06:48,769
 Now it's getting out.
 
-148
+147
 00:06:49,069 --> 00:06:50,556
 For a minute, she smiles.
 
-149
+148
 00:06:50,856 --> 00:06:53,588
 Then you notice the pond is lower than it was.
 
-150
+149
 00:06:53,888 --> 00:06:55,915
 The water in it is going somewhere.
 
-151
+150
 00:06:57,415 --> 00:06:58,604
 Ten past two.
 
-152
+151
 00:06:58,904 --> 00:07:01,901
 A crack like a rifle shot. Then a roar.
 
-153
+152
 00:07:02,201 --> 00:07:06,100
 On the far side, a slab as big as a house falls away.
 
-154
+153
 00:07:06,400 --> 00:07:09,610
 The whole thing rocks. Not for seconds. For minutes.
 
-155
+154
 00:07:09,910 --> 00:07:11,843
 Your stomach knows before you do.
 
-156
+155
 00:07:12,143 --> 00:07:15,370
 Every slab that falls off the side makes it narrower.
 
-157
+156
 00:07:15,670 --> 00:07:17,332
 Not shorter. Narrower.
 
-158
+157
 00:07:17,632 --> 00:07:19,847
 Too tall for its width, and it rolls.
 
-159
+158
 00:07:20,147 --> 00:07:21,965
 Then you see where the pond went.
 
-160
+159
 00:07:22,265 --> 00:07:25,245
 The hairline crack across the top is open now.
 
-161
+160
 00:07:25,545 --> 00:07:27,340
 Wide enough to put your boot in.
 
-162
+161
 00:07:27,640 --> 00:07:29,819
 And your trench is on the smaller side.
 
-163
+162
 00:07:30,119 --> 00:07:32,819
 Stay, and you're camped on the half that breaks next.
 
-164
+163
 00:07:33,119 --> 00:07:37,070
 Cross, and Lena does it on one foot, over a gap that's moving.
 
-165
+164
 00:07:37,370 --> 00:07:38,546
 Stay or cross.
 
-166
+165
 00:07:39,296 --> 00:07:40,167
 You cross.
 
-167
+166
 00:07:40,467 --> 00:07:44,254
 Lena's arm over your shoulders. Your boot on the far lip.
 
-168
+167
 00:07:44,554 --> 00:07:48,344
 The gap breathes. It opens a finger. It closes a finger.
 
-169
+168
 00:07:48,644 --> 00:07:52,027
 Her good foot. Her bad foot. She doesn't make a sound.
 
-170
+169
 00:07:52,327 --> 00:07:54,544
 You go back for the stove and the pads.
 
-171
+170
 00:07:54,844 --> 00:07:57,139
 You plan a second trip for the food bag.
 
-172
+171
 00:07:57,439 --> 00:08:00,375
 The berg groans, and the crack widens a hand.
 
-173
+172
 00:08:00,675 --> 00:08:02,189
 There is no second trip.
 
-174
+173
 00:08:02,489 --> 00:08:04,452
 You moved everything that mattered.
 
-175
+174
 00:08:04,752 --> 00:08:05,560
 Almost.
 
-176
+175
 00:08:07,060 --> 00:08:09,349
 Nine thirty at night. Gold light.
 
-177
+176
 00:08:09,649 --> 00:08:12,766
 Lena sees it first. A white head in the water.
 
-178
+177
 00:08:13,066 --> 00:08:16,007
 A young polar bear, swimming in from nowhere.
 
-179
+178
 00:08:16,307 --> 00:08:20,601
 Polar bears can swim for days. One was tracked for nine straight.
 
-180
+179
 00:08:20,901 --> 00:08:24,272
 It climbs out on the low shelf. Water pours off it.
 
-181
+180
 00:08:24,572 --> 00:08:27,914
 It lifts its nose. And walks toward your old camp.
 
-182
+181
 00:08:28,214 --> 00:08:29,508
 Toward the food bag.
 
-183
+182
 00:08:29,808 --> 00:08:32,554
 And toward you, on the other side of the crack.
 
-184
+183
 00:08:32,854 --> 00:08:34,621
 Lena names it the Inspector.
 
-185
+184
 00:08:34,921 --> 00:08:37,426
 You back away, and keep the crack between you.
 
-186
+185
 00:08:37,726 --> 00:08:39,231
 Or you hold your ground.
 
-187
+186
 00:08:39,531 --> 00:08:42,056
 Running tells a bear you're something to chase.
 
-188
+187
 00:08:42,356 --> 00:08:43,548
 Hold or run.
 
-189
+188
 00:08:44,298 --> 00:08:45,141
 You hold.
 
-190
+189
 00:08:45,441 --> 00:08:49,325
 You stand together, shoulder to shoulder. One shape, not two.
 
-191
+190
 00:08:49,625 --> 00:08:53,216
 You bang the pot against the stove lid. Loud. Steady.
 
-192
+191
 00:08:53,516 --> 00:08:55,779
 And you leave it the way back to the water.
 
-193
+192
 00:08:56,079 --> 00:08:58,514
 The Inspector tears open your food bag.
 
-194
+193
 00:08:58,814 --> 00:09:01,551
 Fifteen hundred calories. Gone in a minute.
 
-195
+194
 00:09:01,851 --> 00:09:03,733
 It looks at you for a long time.
 
-196
+195
 00:09:04,033 --> 00:09:06,825
 Then it slides back into the sea and swims away.
 
-197
+196
 00:09:07,125 --> 00:09:09,764
 It came for food. It left you the night.
 
-198
+197
 00:09:10,064 --> 00:09:11,646
 You heat water for Lena.
 
-199
+198
 00:09:11,946 --> 00:09:15,453
 Three more ounces. She stops shaking around midnight.
 
-200
+199
 00:09:15,753 --> 00:09:17,516
 Lena talks to stay awake.
 
-201
+200
 00:09:17,816 --> 00:09:21,676
 She tells you why icebergs. Because they never stop changing.
 
-202
+201
 00:09:21,976 --> 00:09:25,069
 Every berg is a different shape every day, she says.
 
-203
+202
 00:09:25,369 --> 00:09:27,056
 Melting. Cracking. Turning.
 
-204
+203
 00:09:27,356 --> 00:09:30,532
 Nobody can tell you exactly when one will roll.
 
-205
+204
 00:09:30,832 --> 00:09:32,747
 That's the part she wants to solve.
 
-206
+205
 00:09:33,047 --> 00:09:35,344
 You tell her she can start with this one.
 
-207
+206
 00:09:35,644 --> 00:09:37,713
 She laughs, and it turns into a cough.
 
-208
+207
 00:09:38,013 --> 00:09:40,428
 Late in the night, the berg groans again.
 
-209
+208
 00:09:40,728 --> 00:09:42,485
 Lower this time. Longer.
 
-210
+209
 00:09:42,785 --> 00:09:45,068
 You feel it through the pad, in your spine.
 
-211
+210
 00:09:45,368 --> 00:09:47,557
 Lena whispers. That's not a crack.
 
-212
+211
 00:09:47,857 --> 00:09:49,464
 That's the whole thing moving.
 
-213
+212
 00:09:49,764 --> 00:09:51,615
 The groans come closer together.
 
-214
+213
 00:09:51,915 --> 00:09:53,253
 You don't sleep at all.
 
-215
+214
 00:09:54,753 --> 00:09:56,797
 Day three. Eleven in the morning.
 
-216
+215
 00:09:57,097 --> 00:09:59,857
 Breakfast is the last three hundred calories.
 
-217
+216
 00:10:00,157 --> 00:10:03,155
 Then a sound you'd stopped hoping for. Rotors.
 
-218
+217
 00:10:03,455 --> 00:10:05,400
 The fog thins, and there it is.
 
-219
+218
 00:10:05,700 --> 00:10:08,145
 Your tracker has been reporting all night.
 
-220
+219
 00:10:08,445 --> 00:10:11,151
 The berg isn't only drifting. It's leaning.
 
-221
+220
 00:10:11,451 --> 00:10:14,670
 Somebody on the coast saw the angle and got scared.
 
-222
+221
 00:10:14,970 --> 00:10:16,179
 They're right to be.
 
-223
+222
 00:10:16,479 --> 00:10:19,048
 The helicopter circles once. Twice.
 
-224
+223
 00:10:19,348 --> 00:10:21,314
 There's nowhere flat enough to land.
 
-225
+224
 00:10:21,614 --> 00:10:23,173
 And this one has no winch.
 
-226
+225
 00:10:23,473 --> 00:10:26,459
 It drops a bag on a long line. A radio.
 
-227
+226
 00:10:26,759 --> 00:10:29,845
 The bag lands a few steps from the crack and slides.
 
-228
+227
 00:10:30,145 --> 00:10:33,785
 You crawl after it on your stomach, flat, spreading your weight.
 
-229
+228
 00:10:34,085 --> 00:10:34,925
 You get it.
 
-230
+229
 00:10:35,225 --> 00:10:38,367
 A voice. Are you the ones on the moving iceberg.
 
-231
+230
 00:10:38,667 --> 00:10:40,717
 You tell them about Lena's ankle.
 
-232
+231
 00:10:41,017 --> 00:10:44,725
 They tell you the berg has drifted far from your last message.
 
-233
+232
 00:10:45,025 --> 00:10:47,571
 That's why nobody found you in the fog.
 
-234
+233
 00:10:47,871 --> 00:10:49,221
 The tracker found you.
 
-235
+234
 00:10:49,521 --> 00:10:51,677
 The one thing you came here to install.
 
-236
+235
 00:10:51,977 --> 00:10:54,785
 A fishing boat is coming. Forty minutes out.
 
-237
+236
 00:10:55,085 --> 00:10:56,941
 About one TV episode.
 
-238
+237
 00:10:57,241 --> 00:11:00,162
 The fog closes again, and the rotors fade.
 
-239
+238
 00:11:00,462 --> 00:11:01,488
 Forty minutes.
 
-240
+239
 00:11:01,788 --> 00:11:03,742
 The berg might not wait that long.
 
-241
+240
 00:11:05,242 --> 00:11:08,568
 Six forty. The boat lost you twice in the fog.
 
-242
+241
 00:11:08,868 --> 00:11:10,878
 Now it's close. You can hear it.
 
-243
+242
 00:11:11,178 --> 00:11:13,350
 And the plateau tilts under your boots.
 
-244
+243
 00:11:13,650 --> 00:11:15,990
 A slow lean. Then it doesn't stop.
 
-245
+244
 00:11:16,290 --> 00:11:20,459
 A rolling iceberg can let go as much energy as an earthquake.
 
-246
+245
 00:11:20,759 --> 00:11:24,972
 The radio crackles. The boat can only take you off at the water.
 
-247
+246
 00:11:25,272 --> 00:11:26,830
 Where the berg meets the sea.
 
-248
+247
 00:11:27,130 --> 00:11:27,972
 The edge.
 
-249
+248
 00:11:28,272 --> 00:11:31,178
 Wait up here, and it may roll with you on top.
 
-250
+249
 00:11:31,478 --> 00:11:34,474
 Go down to the shelf, and you break the one rule.
 
-251
+250
 00:11:34,774 --> 00:11:35,984
 Wait or edge.
 
-252
+251
 00:11:36,734 --> 00:11:37,518
 You go.
 
-253
+252
 00:11:37,818 --> 00:11:39,992
 On the other path, you wait on top.
 
-254
+253
 00:11:40,292 --> 00:11:43,277
 The plateau becomes a wall. Then a ceiling.
 
-255
+254
 00:11:43,577 --> 00:11:47,382
 There's nothing to hold. Everything you'd hold is turning too.
 
-256
+255
 00:11:47,682 --> 00:11:51,265
 Lena on your back. Down the slope that used to be flat.
 
-257
+256
 00:11:51,565 --> 00:11:54,367
 The fog is thick on the water. No boat.
 
-258
+257
 00:11:54,667 --> 00:11:56,756
 Lena puts the whistle in her mouth.
 
-259
+258
 00:11:57,056 --> 00:11:58,317
 Three. Three. Three.
 
-260
+259
 00:11:58,617 --> 00:12:01,257
 A horn answers. Close. To the left.
 
-261
+260
 00:12:01,557 --> 00:12:02,640
 You can hear them.
 
-262
+261
 00:12:02,940 --> 00:12:04,081
 You can't see them.
 
-263
+262
 00:12:04,381 --> 00:12:05,795
 And the ice can't wait.
 
-264
+263
 00:12:07,295 --> 00:12:10,158
 The bow comes out of the fog and touches the shelf.
 
-265
+264
 00:12:10,458 --> 00:12:14,219
 The shelf is rising. Slowly. Like a ramp being lifted.
 
-266
+265
 00:12:14,519 --> 00:12:17,686
 You can push Lena aboard and stay on the moving edge.
 
-267
+266
 00:12:17,986 --> 00:12:21,915
 Or jump first, and pull her. But she can't climb with one foot.
 
-268
+267
 00:12:22,215 --> 00:12:23,122
 Her first.
 
-269
+268
 00:12:23,422 --> 00:12:25,865
 Hands reach down. You lift. She's in.
 
-270
+269
 00:12:26,165 --> 00:12:28,492
 The shelf tips, and you go into the sea.
 
-271
+270
 00:12:28,792 --> 00:12:30,500
 The cold hits like a wall.
 
-272
+271
 00:12:30,800 --> 00:12:34,149
 Your lungs gasp on their own. That's the first minute.
 
-273
+272
 00:12:34,449 --> 00:12:37,089
 Roughly one minute to get your breathing back.
 
-274
+273
 00:12:37,389 --> 00:12:40,216
 Ten, roughly, before your hands stop working.
 
-275
+274
 00:12:40,516 --> 00:12:42,660
 So you don't fight. You breathe. Slow.
 
-276
+275
 00:12:42,960 --> 00:12:44,013
 Then you reach.
 
-277
+276
 00:12:44,313 --> 00:12:46,535
 Your fingers find the edge of the boat.
 
-278
+277
 00:12:46,835 --> 00:12:49,791
 Hands grab your hood and your belt, and you're out.
 
-279
+278
 00:12:50,091 --> 00:12:53,107
 Forty seconds in the water. It felt longer.
 
-280
+279
 00:12:53,407 --> 00:12:57,198
 Someone wraps you in a blanket that smells like fish and diesel.
 
-281
+280
 00:12:57,498 --> 00:13:00,019
 Your teeth chatter too hard to say thank you.
 
-282
+281
 00:13:00,319 --> 00:13:01,763
 Lena says it for you.
 
-283
+282
 00:13:02,063 --> 00:13:03,929
 Lena hands you the last flare.
 
-284
+283
 00:13:04,229 --> 00:13:07,020
 You light it so the helicopter can mark the boat.
 
-285
+284
 00:13:07,320 --> 00:13:10,085
 Behind you, the berg finishes what it started.
 
-286
+285
 00:13:10,385 --> 00:13:13,564
 The plateau goes under. The roar goes on and on.
 
-287
+286
 00:13:13,864 --> 00:13:16,445
 And up comes a smooth, glowing blue belly.
 
-288
+287
 00:13:16,745 --> 00:13:19,360
 Ice that hasn't seen the sun since it was snow.
 
-289
+288
 00:13:19,660 --> 00:13:22,683
 Somewhere under there, your tracker is still blinking.
 
-290
+289
 00:13:22,983 --> 00:13:24,915
 Still telling the coast where it is.
 
-291
+290
 00:13:25,215 --> 00:13:29,313
 Two hours later, on the dock, someone hands Lena a laptop.
 
-292
+291
 00:13:29,613 --> 00:13:31,269
 The tracker is still sending.
 
-293
+292
 00:13:31,569 --> 00:13:34,667
 Upside down, under the water, it keeps counting.
 
-294
+293
 00:13:34,967 --> 00:13:38,974
 The berg is drifting again. Smaller now. Wider than it is tall.
 
-295
+294
 00:13:39,274 --> 00:13:41,412
 It won't roll again for a long time.
 
-296
+295
 00:13:41,712 --> 00:13:45,280
 Lena says it's the best data anyone has ever gotten.
 
-297
+296
 00:13:45,580 --> 00:13:47,936
 You say you'd like to never get it again.
 
-298
+297
 00:13:48,236 --> 00:13:50,790
 Then she shows you the photo from day one.
 
-299
+298
 00:13:51,090 --> 00:13:53,030
 The biggest thing you've ever stood on.
 
-300
+299
 00:13:53,330 --> 00:13:54,834
 Now it's upside down.
 
-301
+300
 00:13:55,134 --> 00:13:56,497
 And you're still breathing.
 
-302
+301
 00:13:56,797 --> 00:14:00,201
 Would you have gone to the edge, or waited for it to settle?

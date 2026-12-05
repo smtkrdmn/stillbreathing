@@ -76,9 +76,9 @@ function heliF2(lt){if(lt<2.89)return [40,70,-40];if(lt<4.1){const a=ease((lt-2.
  const a=cl((lt-4.1)/4.9);const e=a*a*(1.6-.6*a);return [lerp(30,-1400,e),lerp(100,170,e),lerp(-40,-1200,e)]}
 SHOT.F2=(fr,t,lt,sc,gl)=>{const hp=heliF2(gl);const rpm=gl<2.89?lerp(6,30,cl(gl/2.6)):30;const ha=1-cl((-hp[2]-800)/350);
  const wave=gl>3&&gl<7;const HP={expr:gl>8.5?'calm':'smile',RH:wave?[150,110+Math.sin(gl*9)*10]:[146,232],head:-6};const LP=Object.assign({expr:'smile',LH:wave?[50,104+Math.sin(gl*9+1)*10]:[54,232],head:6},LSPL);
- let o=shot3D(fr,t,[{p:[0,70,-20],h:6,P:HP},{lena:1,p:[10,70,-22],h:5.6,P:LP}],{deep:1,door:0,rpm,heliP:hp,heliA:ha,pilot:gl<2.9?2:1});
+ let o=shot3D(fr,t,[{p:[0,70,-20],h:6,P:HP},{lena:1,p:[10,70,-22],h:5.6,P:LP}],{deep:1,walls:1,door:0,rpm,heliP:hp,heliA:ha,pilot:gl<2.9?2:1});
  const s032=SC.find(s=>s.id==='b02_s032').g0;const sa=(t-s032-.15)/1.1;if(sa>0&&sa<1){const p=prj(fr,[-1300,170,-1150]);o+=[0,1].map(k=>`<circle cx="${p[0]}" cy="${p[1]}" r="${30+(sa+k*.25)*260}" fill="none" stroke="#fff" stroke-width="4" opacity="${(.7*(1-sa)).toFixed(2)}"/>`).join('')}
  return o};
 SHOT.b02_s033=(fr,t,lt)=>`<rect width="1920" height="1080" fill="#b9c7ce"/><g filter="url(#soft2)" opacity=".7">${Array.from({length:8},(_,i)=>`<ellipse cx="${(i*300+lt*40)%2200-140}" cy="${300+(i%3)*200}" rx="420" ry="160" fill="#e8eef1"/>`).join('')}</g>`+headAt(960,600,1.55,'focused')+`<rect width="1920" height="1080" fill="url(#vig)"/>`;
 SHOT.b02_s034=(fr,t,lt)=>{const a=ease(cl(lt/4.4));let fog='';const R=rng(77);for(let i=0;i<14;i++){const x0=-900+R()*600,y=200+R()*700,rx=300+R()*400;fog+=`<ellipse cx="${(x0+a*(1600+R()*900)).toFixed(0)}" cy="${y.toFixed(0)}" rx="${rx.toFixed(0)}" ry="${(rx*.45).toFixed(0)}" fill="#e3eaee" opacity="${(.3+R()*.3).toFixed(2)}"/>`}
- return shot3D(fr,t,[{p:[0,70,-20],h:6,P:{expr:'calm'}},{lena:1,p:[10,70,-22],h:5.6,P:Object.assign({expr:'worried'},LSPL)}],{deep:1,noHeli:1})+`<g filter="url(#soft2)">${fog}</g><rect width="1920" height="1080" fill="#e3eaee" opacity="${(a*.18).toFixed(2)}"/>`};
+ return shot3D(fr,t,[{p:[0,70,-20],h:6,P:{expr:'calm'}},{lena:1,p:[10,70,-22],h:5.6,P:Object.assign({expr:'worried'},LSPL)}],{deep:1,walls:1,noHeli:1})+`<g filter="url(#soft2)">${fog}</g><rect width="1920" height="1080" fill="#e3eaee" opacity="${(a*.18).toFixed(2)}"/>`};

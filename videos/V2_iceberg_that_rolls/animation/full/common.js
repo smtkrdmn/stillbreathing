@@ -47,6 +47,14 @@ function cardSpecks(t){const R=rng(91);let o='';for(let i=0;i<260;i++){const x=R
 function clipPoly(fr,W){const w=q=>{const e=fr.vp;return e[3]*q[0]+e[7]*q[1]+e[11]*q[2]+e[15]};const out=[];
  for(let i=0;i<W.length;i++){const a=W[i],b=W[(i+1)%W.length],wa=w(a)-1,wb=w(b)-1;if(wa>0)out.push(a);if((wa>0)!==(wb>0)){const s=wa/(wa-wb);out.push([a[0]+(b[0]-a[0])*s,a[1]+(b[1]-a[1])*s,a[2]+(b[2]-a[2])*s])}}
  return out.map(q=>prj(fr,q))}
+function bergWalls(fr,t,deep){const fz=deep?140:0;const O=[[-150,fz],[-120,fz-2],[-60,fz+1],[0,fz-1],[60,fz+1],[120,fz-1],[150,fz],[140,-120],[128,-240],[90,-300],[0,-310],[-90,-296],[-130,-240],[-142,-120]];let s='';
+ for(let i=0;i<O.length;i++){const a=O[i],b=O[(i+1)%O.length];const q=clipPoly(fr,[[a[0],70,a[1]],[b[0],70,b[1]],[b[0],0,b[1]],[a[0],0,a[1]]]);if(q.length<3)continue;let ar=0;for(let k=0;k<q.length;k++){const u=q[k],v=q[(k+1)%q.length];ar+=u[0]*v[1]-v[0]*u[1]}if(ar<=0)continue;
+  const uq=clipPoly(fr,[[a[0],0,a[1]],[b[0],0,b[1]],[b[0]*1.25,-110,b[1]*1.1-10],[a[0]*1.25,-110,a[1]*1.1-10]]);if(uq.length>2)s+=`<path d="M${uq.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')}Z" fill="#3E93BB" opacity=".42"/>`;
+  const d='M'+q.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')+'Z';const lo=clipPoly(fr,[[a[0],14,a[1]],[b[0],14,b[1]],[b[0],0,b[1]],[a[0],0,a[1]]]);
+  s+=`<path d="${d}" fill="#d3e6ee" stroke="${IK.ink}" stroke-width="3" stroke-linejoin="round"/>`+(lo.length>2?`<path d="M${lo.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')}Z" fill="#8fc9de"/>`:'');
+  [30,48].forEach(y=>{const p1=prj(fr,[a[0],y,a[1]]),p2=prj(fr,[b[0],y,b[1]]);if(p1[2]>1&&p2[2]>1)s+=`<path d="M${p1[0].toFixed(1)} ${p1[1].toFixed(1)} L${p2[0].toFixed(1)} ${p2[1].toFixed(1)}" stroke="#a9c9d8" stroke-width="2"/>`});
+  const w1=prj(fr,[a[0],0,a[1]]),w2=prj(fr,[b[0],0,b[1]]);if(w1[2]>1&&w2[2]>1)s+=`<path d="M${w1[0].toFixed(1)} ${w1[1].toFixed(1)} L${w2[0].toFixed(1)} ${w2[1].toFixed(1)}" stroke="#fff" stroke-width="4"/>`}
+ return s}
 function plateau(fr,t,shadows,deep){const fz=deep?140:0;const pts=clipPoly(fr,[[-150,fz],[-120,fz-2],[-60,fz+1],[0,fz-1],[60,fz+1],[120,fz-1],[150,fz],[140,-120],[128,-240],[90,-300],[0,-310],[-90,-296],[-130,-240],[-142,-120]].map(([x,z])=>[x,70,z]));
  if(pts.length<3)return '';const d='M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')+'Z';
  const sas=[[-20,60,30,40],[40,100,90,84],[-90,-40,-40,-60],[-20,-90,40,-110],[50,-30,100,-50],[-110,-160,-50,-190],[20,-200,90,-220],[-60,-120,0,-140],[70,-140,120,-170],[-30,-250,40,-265]].map(([a,b,c,e])=>{const p=prj(fr,[a,70,b]),q=prj(fr,[c,70,e]);if(p[2]<=1||q[2]<=1)return '';return `<path d="M${p[0].toFixed(0)} ${p[1].toFixed(0)} Q${((p[0]+q[0])/2).toFixed(0)} ${((p[1]+q[1])/2-4).toFixed(0)} ${q[0].toFixed(0)} ${q[1].toFixed(0)}" stroke="#b9d3df" stroke-width="3" fill="none" stroke-linecap="round"/>`}).join('');
@@ -185,7 +193,7 @@ function cast(fr,t,list){return list.map(c=>({c,p:place(fr,c.p,c.h)})).filter(o=
  let s=(c.lena?lena:hero)(p.x,p.y,p.sc,c.P,t+(c.lena?1.1:0),Object.assign({shadow:1},c.o||{}));if(c.box)s+=box(p.x,p.y-44*p.sc,p.sc*1.1);if(c.after)s+=c.after(p);return s}).join('')}
 function shot3D(fr,t,cs,o){o=o||{};const hp=o.heliP||HELI;const hz=hp[2];
  const ch=cs.filter(c=>c.p[2]>hz),chB=cs.filter(c=>c.p[2]<=hz);
- const top=(o.under||'')+(o.noPlat?'':plateau(fr,t,o.shadows,o.deep))+(o.pre||'')+cast(fr,t,chB)+(o.noHeli?'':`<g opacity="${o.heliA==null?1:o.heliA}">${heliAt(fr,hp,t,o.rpm||0,o.door,o.pilot)}</g>`)+cast(fr,t,ch)+(o.top||'');
+ const top=(o.under||'')+(o.walls?bergWalls(fr,t,o.deep):'')+(o.noPlat?'':plateau(fr,t,o.shadows,o.deep))+(o.pre||'')+cast(fr,t,chB)+(o.noHeli?'':`<g opacity="${o.heliA==null?1:o.heliA}">${heliAt(fr,hp,t,o.rpm||0,o.door,o.pilot)}</g>`)+cast(fr,t,ch)+(o.top||'');
  return world(fr,t,{top,sun:o.sun,noBerg:o.deep,noNear:o.noNear})}
 function shake(t,t0,d,amp){const a=(t-t0)/d;if(a<0||a>1)return '';const k=(1-a)*amp;return `translate(${(Math.sin(t*90)*k).toFixed(1)} ${(Math.cos(t*77)*k).toFixed(1)})`}
 // S1 time-lapse arrival

@@ -1,7 +1,7 @@
 // ===== B08 The Inspector (487.1 s – 594.8 s) =====
 // ---------- CHR-005 polar bear rig (side view, faces right, origin = ground under the body, 1 ft = 50 units) ----------
 const BW='#F3EEDF',BS='#D9CFB6';
-function bearSVG(P,t){const pose=P.pose||'stand',ph=P.ph||0;const walk=pose==='walk';
+function bearSVG(P,t){const pose=P.pose||'stand',ph=P.ph||0;const walk=pose==='walk'||pose==='climb';
  const sA=walk?22*Math.sin(ph):0,sB=walk?22*Math.sin(ph+Math.PI):0;const bob=walk?-4*Math.abs(Math.sin(ph)):0;
  const tearA=pose==='tear'?-38*Math.abs(Math.sin(t*4.2)):0;
  const leg=(hx,a,col)=>`<g transform="translate(${hx} ${-100-bob}) rotate(${a.toFixed(1)})"><path d="M-30 -24 Q-34 50 -28 92 Q-28 104 -14 104 L22 104 Q34 104 32 92 Q30 50 28 -24Z" fill="${col}" stroke="${C.ink}" stroke-width="5" stroke-linejoin="round"/><path d="M-20 100 h44" stroke="${C.ink}" stroke-width="3"/></g>`;
@@ -25,7 +25,7 @@ function bearFace(x,y,s,t,o){o=o||{};const bl=((t*.4)%1)<.04;return `<g transfor
 const BR={top:[-147,70,-45],stop:[-20,70,-93],bag:[-3,70,-101]};
 function bearState(t){const s5=sid('b08_s005'),s6e=sid('b08_s007'),s16=sid('b08_s016'),s17=sid('b08_s017'),s18=sid('b08_s018'),s20=sid('b08_s020');
  const g=t-s5;if(g<0)return null;
- if(g<1.4)return {p:[lerp(-178,-168,g/1.4),lerp(1,5,ease(g/1.4)),lerp(-128,-120,g/1.4)],hd:[1,0,.6],P:{pose:'climb',wet:1}};
+ if(g<1.4)return {p:[lerp(-178,-168,g/1.4),lerp(1,5,ease(g/1.4)),lerp(-128,-120,g/1.4)],hd:[1,0,.6],P:{pose:'climb',wet:1,ph:g*6}};
  if(g<6){const a=(g-1.4)/4.6;return {p:[lerp(-166,-149,a),lerp(5,70,a),lerp(-118,-47,a)],hd:[.2,0,1],P:{pose:'climb',wet:1,ph:g*5}}}
  const walkTo=(a,b,f,ph)=>({p:[lerp(a[0],b[0],f),70,lerp(a[2],b[2],f)],hd:[b[0]-a[0],0,b[2]-a[2]],P:{pose:'walk',ph,wet:t<s6e+2}});
  if(t<s6e)return walkTo(BR.top,BR.stop,(t-s5-6)/(s16-s5-6)*1,(t-s5)*4.4);
@@ -70,9 +70,13 @@ function flankL(fr,t){const poly=(pts,f,sw)=>{const q=clipPoly(fr,pts);if(q.leng
  s+=poly([[-170,5,-114],[-152,70,-40],[-152,0,-40],[-170,0,-114]],'#bcd6e2');
  s+=poly([[-142.5,5,-110],[-170,5,-114],[-152,70,-40],[-145.8,70,-42]],'#eef5f8');
  s+=poly([[-146,4,-104],[-185,4,-110],[-188,4,-142],[-146,4,-148]],'#f4f8fa')+poly([[-185,4,-110],[-188,4,-142],[-188,0,-142],[-185,0,-110]],'#9fd0e4',3);
+ for(let i=0;i<9;i++){const z=-50-i*9;s+=line([[-146.5+i*.05,68,z+4],[-160+i*1.6,6,z-60]],'#c7dde6',3,.8)}
+ [[-147,60,-120],[-140,40,-150],[-136,24,-200],[-149,52,40],[-146,30,0]].forEach(([x,y,z],k)=>s+=line([[x,y,z],[x+.2,y-14,z-12],[x,y-26,z-4]],'#7fa9bb',3,.9));
  const R=rng(11);for(let i=0;i<14;i++){const z=-104-R()*44,ph=(t*.9+R())%1;const p=prj(fr,[-187-ph*6,.2,z]);if(p[2]>1)s+=`<ellipse cx="${p[0].toFixed(0)}" cy="${p[1].toFixed(0)}" rx="${(10+ph*20).toFixed(0)}" ry="4" fill="none" stroke="#fff" stroke-width="3" opacity="${(1-ph).toFixed(2)}"/>`}
  return s}
-SHOT.F6=(fr,t,lt,sc,gl)=>{const b=bearState(t);const bear=b?bearAt(fr,b.p,b.hd,b.P,t):'';
+SHOT.F6=(fr,t,lt,sc,gl)=>{const b=bearState(t);let bear=b?bearAt(fr,b.p,b.hd,b.P,t):'';
+ if(b&&b.P.pose==='climb'){const R=rng(Math.floor(t*8));for(let i=0;i<6;i++){const ph=(t*3+i/6)%1;const q=prj(fr,[b.p[0]+(R()-.5)*3,b.p[1]-ph*4,b.p[2]-ph*2]);if(q[2]>1)bear+=`<circle cx="${q[0].toFixed(0)}" cy="${q[1].toFixed(0)}" r="${(4-ph*3).toFixed(1)}" fill="#fff" stroke="#9fc6d6" stroke-width="1.5" opacity="${(1-ph).toFixed(2)}"/>`}}
+ if(gl<1.8){const q=prj(fr,[-178,.2,-128]);if(q[2]>1)for(let k=0;k<3;k++){const ph=(gl*.9+k/3)%1;bear=`<ellipse cx="${q[0].toFixed(0)}" cy="${q[1].toFixed(0)}" rx="${(30+ph*160).toFixed(0)}" ry="${(6+ph*24).toFixed(0)}" fill="none" stroke="#fff" stroke-width="4" opacity="${(1-ph).toFixed(2)}"/>`+bear}}
  const top=flankL(fr,t)+bear;return shot3D(fr,t,[HN({expr:'worried'}),LN({expr:'worried'})],{deep:1,noHeli:1,noNear:1,noPlat:fr.cy<70.5,pre:pondD(fr,t)+trench(fr,t,1)+crack(fr,t,crackW(t))+bagAt(fr,BAG,{},t)+newCamp(fr,t,{}),top})+G8(t)};
 SHOT.b08_s007=(fr,t,lt)=>W8(fr,t,[],{})+`<rect width="1920" height="1080" fill="#000" opacity="${(.04*lt).toFixed(2)}"/>`;
 SHOT.b08_s008=(fr,t,lt)=>W8(fr,t,[HN({expr:'worried',head:-6}),LN({expr:'worried',head:6})],{});
@@ -84,7 +88,7 @@ SHOT.b08_s012=(fr,t,lt)=>{let s=paperBg();const a=cl(lt/2.6);const rx=lerp(1100,
  return s+label(160,220,'RUN = PREY',ease(cl((lt-.4)/.3)),64,C.red).replace(/stroke="#1E1B18" stroke-width="4"/,'')+tag(1180,150,"DON'T RUN",cl((lt-.6)/.3),{src:'US FWS · PARKS CANADA',w:520})};
 SHOT.b08_s013=(fr,t,lt)=>choiceCard(lt,'HOLD','RUN',`<g transform="translate(478 760) scale(1.4)"><circle cx="-30" cy="-150" r="30" fill="#EDE6D8" stroke="${C.ink}" stroke-width="6"/><circle cx="30" cy="-150" r="30" fill="#EDE6D8" stroke="${C.ink}" stroke-width="6"/><path d="M-30 -120 V0 M30 -120 V0 M-30 -90 L30 -90" stroke="${C.ink}" stroke-width="12" stroke-linecap="round"/></g>`,`<g transform="translate(1442 760) scale(1.4)"><circle cx="0" cy="-150" r="30" fill="#EDE6D8" stroke="${C.ink}" stroke-width="6"/><path d="M0 -120 L-10 -40 L-50 20 M-10 -40 L30 20 M-4 -100 L-50 -70 M-4 -100 L40 -80" fill="none" stroke="${C.ink}" stroke-width="12" stroke-linecap="round"/></g>`);
 SHOT.b08_s014=(fr,t,lt)=>W8(fr,t,[HN({expr:'determined',p:0}),LN({expr:'determined'})],{})+`<g transform="translate(960 300) scale(${1+.3*(1-ease(cl(lt/.3)))})"><text text-anchor="middle" font-family="Anton" font-size="150" fill="#fff" stroke="${C.ink}" stroke-width="14" paint-order="stroke">HOLD</text></g>`;
-const SHB=(P)=>({p:[-6.6,70,-140.5],h:6,P:Object.assign({expr:'determined',LH:[40,200]},P||{})}),SLB=(P)=>({lena:1,p:[-3.6,70,-141],h:5.6,P:LS(Object.assign({expr:'determined',RH:[170,190]},P||{}))});
+const SHB=(P)=>({p:[-6.6,70,-140.5],h:6,P:Object.assign({expr:'determined'},P||{})}),SLB=(P)=>({lena:1,p:[-3.6,70,-141],h:5.6,P:LS(Object.assign({expr:'determined'},P||{}))});
 SHOT.b08_s015=(fr,t,lt)=>W8(fr,t,[SHB(),SLB()],{})+label(1240,900,'ONE SHAPE, NOT TWO',ease(cl((lt-1)/.4)),48,'#fff');
 SHOT.b08_s016=(fr,t,lt)=>{const hit=Math.abs(Math.sin(lt*Math.PI*1.6));let s=`<rect width="1920" height="1080" fill="#d7c9a8"/>`+G8(t);
  s+=`<g transform="translate(860 640)"><rect x="-200" y="-40" width="400" height="60" rx="14" fill="#AEB6BD" stroke="${C.ink}" stroke-width="9"/><rect x="-130" y="20" width="260" height="160" rx="20" fill="#4f7d93" stroke="${C.ink}" stroke-width="9"/></g>`;

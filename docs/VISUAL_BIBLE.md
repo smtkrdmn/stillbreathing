@@ -1,6 +1,6 @@
 # VISUAL_BIBLE.md
 
-_Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing._
+_Version 1.4 — 2026-12-12 (long-form refresh: hero body G4.1, hand-painted fill, world palettes, loud thumbnails); v1.3 — 2026-12-01 (Shorts cover added); v1.2 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing._
 
 ## 1. Style
 
@@ -8,7 +8,7 @@ _Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 - Shelters, bases and vehicles in cross-section (dollhouse) view.
 - Each story world adds one environment hue and one danger hue on top of the brand palette.
 - Threats get their own simplified, desaturated design per world. No gore.
-- All visuals are code-drawn SVG (React components in Remotion). ElevenLabs is used for voice only.
+- Characters, props and HUD are code-drawn SVG. Long-form backgrounds may be AI-generated (Nano Banana) and graded to the world palette (section 3b); 3–5 layers, textured.
 
 ## 2. Protagonist "you" — hero G3 (APPROVED 2026-11-30)
 
@@ -49,6 +49,19 @@ _Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 
 **Owner decision:** the beanie and blank round head follow the niche look on purpose.
 
+## 2b. Long-form hero body G4.1 (APPROVED 2026-12-12, owner)
+
+Applies to **long-form videos** from the next video on. Interactive Shorts keep G3 and their current look (owner, 2026-12-12).
+
+- **Same identity:** head features, beanie, face, expressions and parka colors are unchanged from G3.
+- **Head:** slimmer and slightly taller (scale 0.205 wide × 0.232 tall on the 200-unit body, was 0.165 round), so the cheeks don't read as puffy. Head about 40% of total height.
+- **Body:** shorter, boxy parka (shoulders y 150 → hem y 240), thin parallel navy legs (hips at x 89 / 111, legs 106 units), bigger boots.
+- **Straight limbs:** arms and legs are straight lines at rest. Two-segment IK bends them only when the pose needs it (walk, reach, climb); a bend is a sharp joint, never a curve. Limb lengths equal the rest distance, so standing never bows the knees or elbows (the G3 "curved limbs" fix).
+- **Hand-painted fill (filter `hp`):** slightly wobbly ink, vertical marker streaks inside the fills (darken only, never lighten), light paper grain, hatch shading on the shadow side (parka right, back leg; light from upper left), saturation +8%. Parka stays close to #A63A35.
+- **Source:** `assets/hero/g4_body/g4.js` (`heroG4`, `heroG4P`, `PAINT_DEFS`, `walkP4`). Test sheets: `hero_G4.1_hand_painted_test_v2.png`, `hero_G4.1_hand_painted_closeup_v2.png`.
+- **To build next:** side view, walk cycle, climb and swim poses on the G4.1 body.
+- **Differentiation guard:** this body type is close to the genre norm and to a competitor's cast. Our identifiers stay mandatory: brick-red parka, cross-section cutaways, Breath Ledger HUD. Never copy a competitor character's hat, glasses or outfit.
+
 ## 3. Brand palette
 
 | Role | Hex |
@@ -59,6 +72,10 @@ _Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 | Air / breath (HUD air, gains) | #4FB3BF |
 | Danger: hazard yellow with ink stripes (alarms, losses) | #F2C230 |
 | Night base | #2C3A47 |
+
+## 3b. In-video world palettes (long-form, 2026-12-12)
+
+Thumbnails are loud; the video is calm. World colors are muted (saturation ≤ 40%), but lighter and layered: no crushed blacks (darkest world color about 8% brightness; only ink is true dark), three value bands per frame, hero on the light band. Saturated color only for the parka, hazard yellow, the world's one danger hue, the HUD teal and the caption key word. Ramps per world (Cave, Ice, new worlds) and the grade tool for AI and code-drawn backgrounds: `assets/palette/WORLD_PALETTES.md`, `assets/palette/world_grade.py`. Characters and HUD are never graded.
 
 ## 4. Fonts (free for commercial use)
 
@@ -79,9 +96,25 @@ _Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 - **Choice card:** split screen, brick red left, teal right, two words each.
 - **Length badge options:** lung icon + DAY count tag, or our own "FULL STORY" tag. Never a "What If" title together with a "FULL STORY" badge.
 
+## 5b. Interactive Shorts layout (added 2026-12-01)
+
+- 1080×1920 episodes rendered from the same scene JSON as the 16:9 compilation; key action inside a centered 1080×1080 safe square.
+- **Recap badge (first 3 seconds, no narration):** a paper tag at the top center in Special Elite: "EP. 4", then the previous result, "YOU CHOSE: THE ROOF", with a small chip in the winning option's color (first option brick red, second teal) and the vote share ("64%"). Variant when under threshold or tied: "STORY CHOSE: THE ROOF", no percentage. It slides in, holds, then shrinks to a small "EP. 4" tag in the corner for the rest of the episode.
+- Bottom third free for YouTube's Shorts UI; captions sit just above it.
+- Choice card: stacked vertically, first option (brick red) on top, second (teal) below, an "OR" disc on the divider, no A/B letters; the closing card adds "MAKE YOUR CHOICE" on top and "COMMENT HIDE OR RUN" (the two words) at the bottom.
+
+**Shorts cover (decided 2026-12-01, owner; layout adapted from a reference grid, drawn in our brand):**
+- 1080×1920, background is a real frame from that episode's animation (the key moment), darkened at the top for the title.
+- Top: series title in Anton, all caps, white with an ink outline, 2–3 lines; the key word in white on the brick-red box (thumbnail pattern, tilted about −2°). Same title on every episode so the grid reads as one series.
+- Under the title: a paper tag in Special Elite with the previous real vote result, e.g. "64% OF YOU CHOSE TO RUN". "STORY CHOSE: …" when under threshold or tied. Episode 1 has no result tag (never invent a number).
+- Bottom: "EP. N" in Anton, white on a brick-red box with a thick ink border, tilted about −2°, in the lower fifth of the frame (about 85–90% height), may overlap the art but never a face.
+- Hero G3 visible in the frame whenever the moment allows; one clear danger.
+
 ## 6. Thumbnails
 
 1280×720. Hero face at least a quarter of the frame height with one clear emotion, one visible danger, 2–4 words in Anton on two lines (white, ink outline; the key word in white on a solid brick-red box with a thick ink border, tilted about −2°; decided 2026-11-30, see CHANNEL_BIBLE 2.7), readable at 160 px wide. Warm light against a cool world.
+
+**Long-form look (2026-12-12):** Thumbnails are loud (bright, warm, saturated, big face + one prop + a number); the video is calm (section 3b). Hero face 45–60% of frame height. Thumbnail art may be painted with Nano Banana from the code-drawn layout, hero on model; fix any misspelled text in Canva (Anton). First refresh: `analytics/LONGFORM_refresh_package_2026-12-12.md`.
 
 ## 7. Asset library index
 
@@ -91,3 +124,5 @@ _Version 1.0 — 2026-11-30, from the [CHANNEL] thread. Channel: Still Breathing
 | CHR-000 | Hero G2 (superseded) | Archive | channel/hero/hero_G2_sheet.html |
 | BRD-001 | Channel avatar (G3, code-drawn) | Final | channel/channel-page/avatar_final_1024.png |
 | BRD-002 | Channel banner 2560×1440 (hero G3) | Final | channel/channel-page/banner_2560x1440.png |
+| CHR-002 | Hero G4.1 long-form body: straight limbs, slimmer head, hand-painted fill | Approved 2026-12-12, side view and walk cycle to build | assets/hero/g4_body/g4.js |
+| PAL-001 | World palettes + grade tool (long-form) | v1 | channel/palette/ |
